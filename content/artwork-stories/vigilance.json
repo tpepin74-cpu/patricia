@@ -1,0 +1,27 @@
+{
+  "slug": "vigilance",
+  "kicker": "La présence frontale",
+  "deck": "À l’échelle d’un mètre vingt, le visage du zèbre devient un paysage de lignes. Entre l’alternance des rayures et la douceur sombre du mufle, deux yeux donnent à cette architecture sa présence vivante.",
+  "statement": "Dans la puissance du motif, un regard demeure singulier.",
+  "reading_title": "Un visage au-delà des rayures",
+  "reading": [
+    "Le cadrage rapproche le zèbre jusqu’à faire disparaître presque tout espace autour de lui. Les rayures traversent la surface, se resserrent sur le chanfrein et s’élargissent sur les côtés. Leur rythme pourrait absorber le visage dans une composition abstraite. Pourtant, les deux yeux interrompent cette lecture : leur profondeur, leurs contours irréguliers et leurs touches brunes réintroduisent la présence précise d’un animal dans ce réseau presque graphique.",
+    "La frontalité n’aboutit pas à une symétrie parfaite. Chaque bande possède son épaisseur, sa courbe, son interruption. Les plis autour des yeux et les passages du blanc au noir empêchent le motif de devenir un simple décor. En bas, le mufle sombre rassemble ces mouvements dans une masse plus douce. La peinture invite ainsi à passer de l’impact immédiat des contrastes à une attention plus lente aux différences."
+  ],
+  "details": [
+    {"title": "L’œil dans la trame", "text": "Autour de l’œil situé à gauche de l’image, les rayures changent de direction et épousent le relief de l’orbite. Une petite zone brune suffit à déplacer l’équilibre d’une palette dominée par le noir et l’ivoire. Ce point discret devient un repère : le visage possède une profondeur que la force du dessin ne peut réduire à sa surface.", "focus": [43, 32], "zoom": 1.9},
+    {"title": "Le rythme s’adoucit", "text": "À l’approche du mufle, les lignes longues et nettes laissent place à des passages plus flous, à des bruns et à des gris serrés. Les poils y donnent une impression de matière courte et dense. Ce changement de texture est décisif : il introduit une sensation presque tactile dans une œuvre dont la première impression est puissamment visuelle.", "focus": [70, 88], "zoom": 1.7}
+  ],
+  "process_title": "Du motif au portrait",
+  "process": [
+    {"label": "Observer", "title": "Reconnaître les différences", "text": "La démarche de Patricia Lustre accorde une place centrale au regard animal. Ici, cette attention peut se lire dans les irrégularités conservées : le dessin des paupières, les différences entre les rayures, les petites variations de teinte. Le sujet ne se résume jamais à son motif reconnaissable."},
+    {"label": "Composer", "title": "Remplir le carré", "text": "Le format de 120 × 120 cm soutient une rencontre frontale. La tête déborde presque du champ ; les yeux occupent la partie haute et le mufle stabilise le bas. Sans paysage pour situer la scène, les lignes du pelage organisent à elles seules la circulation du regard."},
+    {"label": "Peindre", "title": "Nuancer le contraste", "text": "Cette huile sur toile de lin naturel fait coexister deux exigences visibles : la lisibilité des rayures et la souplesse du poil. Les zones claires contiennent des nuances chaudes ; les zones sombres gardent du relief. Le réalisme repose autant sur ces transitions que sur la précision des contours."}
+  ],
+  "context_title": "L’individu dans le signe",
+  "context": ["Le zèbre est immédiatement identifiable par ses rayures. Vigilance déplace cette reconnaissance vers une rencontre plus personnelle : un visage occupe tout le champ et soutient notre attention. Cette lecture rejoint l’importance que Patricia Lustre donne au face-à-face avec le vivant. Le titre peut évoquer un état d’attention, mais l’image ne raconte aucun danger précis. Sa force tient à cette présence ouverte, intense et dépourvue de scénario imposé."],
+  "palette": [{"name": "Ivoire du pelage", "hex": "#DDDCC8"}, {"name": "Noir des rayures", "hex": "#272C29"}, {"name": "Brun de l’iris", "hex": "#90724A"}],
+  "related": ["loeil-du-silence", "ancrage"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : zèbre frontal serré, deux yeux visibles, rayures noir et ivoire, mufle sombre en bas ; cadrage asymétrique."
+}

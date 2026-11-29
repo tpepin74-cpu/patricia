@@ -1,0 +1,27 @@
+{
+  "slug": "loeil-sauvage",
+  "kicker": "Vers le hors-champ",
+  "deck": "Un félin tacheté tourne la tête vers un point qui nous échappe. Le regard oblique, les moustaches et l’avancée du museau construisent une direction. Le tableau fait sentir une présence attentive à son propre monde.",
+  "statement": "Ce regard nous conduit vers ce que nous ignorons.",
+  "reading_title": "L’espace commence au bord",
+  "reading": [
+    "La tête se détache sur un fond calme, tandis que le cou tacheté se prolonge vers la droite. Le museau et le regard sont orientés vers la gauche. Cette direction commune donne à la composition une ouverture qui dépasse ses limites : l’animal semble attentif à quelque chose que la peinture ne montre pas. Le spectateur partage sa proximité sans occuper nécessairement le centre de son attention.",
+    "Le pelage articule plusieurs échelles de motifs. Les marques serrées du front deviennent plus larges sur la joue et le cou ; des zones crème allègent la mâchoire. Les moustaches tracent de longues courbes blanches au-dessus du fond uni. Ce contraste entre la densité du visage et l’espace libre autour de ses lignes les plus fines donne au portrait une respiration particulière, à la fois précise et discrètement mobile."
+  ],
+  "details": [
+    {"title": "Le regard orienté", "text": "L’œil le plus proche du spectateur est pris entre une arcade sombre et une joue dorée. Son éclat clair se lit dans une forme allongée, dirigée vers la gauche. La peinture n’a pas besoin de montrer un événement pour suggérer l’attention : quelques inclinaisons dans les paupières, le front et le museau suffisent à ouvrir un espace hors du cadre.", "focus": [31, 47], "zoom": 1.9},
+    {"title": "Les lignes du museau", "text": "La truffe rosée, les taches noires de la moustache et le blanc sous la bouche composent un petit ensemble très contrasté. Les longues vibrisses s’en détachent avec une finesse qui tranche sur les masses du pelage. Elles prolongent la tête dans le fond et donnent une mesure sensible de la distance entre l’animal et l’espace qui l’entoure.", "focus": [22, 73], "zoom": 1.8}
+  ],
+  "process_title": "Peindre une direction",
+  "process": [
+    {"label": "Observer", "title": "Saisir un accord de formes", "text": "L’attention au regard, centrale dans la démarche de l’artiste, trouve ici un prolongement dans toute la posture de la tête. L’œil, le museau et l’oreille ne sont pas des détails séparés. Ensemble, ils rendent perceptible une orientation, sans livrer la nature de ce qui retient l’animal."},
+    {"label": "Composer", "title": "Laisser une issue au regard", "text": "Le cadrage rapproche le visage mais conserve du fond devant le museau et au-dessus du crâne. Cette réserve fait respirer la composition. Dans le format de 73 × 60 cm, le cou apporte une masse stable à droite, en équilibre avec la direction du regard vers la gauche."},
+    {"label": "Peindre", "title": "Passer du dense au fin", "text": "L’huile sur toile de lin naturel décrit les taches du pelage, les poils clairs de la mâchoire et les moustaches avec des rythmes distincts. Les formes noires ancrent le visage ; les lignes blanches en prolongent les contours. Leur coexistence maintient la douceur du corps malgré le contraste du motif."}
+  ],
+  "context_title": "Accepter de ne pas tout voir",
+  "context": ["L’œil sauvage ne propose pas un face-à-face frontal. Cette différence est féconde dans un ensemble consacré au regard animal : elle rappelle que l’animal existe aussi dans une attention qui lui appartient. Nous pouvons lire la direction de son regard, jamais en connaître ici l’objet. Le portrait rejoint ainsi, par sa réserve même, une sensibilité au vivant qui laisse place à la distance, au silence et à ce qui demeure hors de notre perception."],
+  "palette": [{"name": "Or fauve", "hex": "#B5A268"}, {"name": "Noir des taches", "hex": "#393B2C"}, {"name": "Crème du museau", "hex": "#E1DDC8"}],
+  "related": ["patience", "impulsion"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : félin tacheté de trois quarts, regard dirigé à gauche hors champ, cou à droite, moustaches blanches ; espèce non affirmée."
+}

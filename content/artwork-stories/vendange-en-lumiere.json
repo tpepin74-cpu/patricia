@@ -1,0 +1,76 @@
+{
+  "slug": "vendange-en-lumiere",
+  "kicker": "L’éclat entre les feuilles",
+  "deck": "Une grappe jaune surgit d’un feuillage vert, dans une composition dense où chaque intervalle compte. Le petit format rapproche le visiteur d’une lumière qui circule entre feuilles, tiges et peaux du raisin.",
+  "statement": "La lumière traverse la grappe et réveille le feuillage.",
+  "reading_title": "Un petit format, une lumière ample",
+  "reading": [
+    "Vendange en lumière concentre le regard dans un espace rempli de végétation. Une grande feuille verte occupe le haut gauche, tandis que les grains jaunes s’accumulent vers la droite et le bas. Entre eux, de minces passages sombres creusent la profondeur. L’image n’isole pas le raisin sur un fond neutre : elle le maintient dans un voisinage de feuilles et de tiges qui rend la sensation de proximité particulièrement vive.",
+    "La feuille et les fruits captent la clarté de façons différentes. Sur le vert, les nervures dessinent un réseau ramifié ; sur le jaune, les reflets tournent autour des volumes et se mêlent à des marques brunes. Le regard passe donc d’une surface déployée à des formes bombées. Dans cette huile sur papier de 24 × 30 cm, la richesse de ces écarts donne au motif une présence qui dépasse la modestie du format."
+  ],
+  "details": [
+    {
+      "title": "La feuille comme dessin de lumière",
+      "text": "Dans le quart supérieur gauche, les nervures claires partent d’un même point et se divisent à travers le vert. Le bord découpé de la feuille se détache du fond sombre. Ce réseau accompagne l’œil vers la grappe : il prolonge la circulation de la composition tout en apportant une géométrie différente de celle des grains.",
+      "focus": [
+        29,
+        24
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "La chaleur sous la peau",
+      "text": "À droite, les fruits jaunes se touchent et se recouvrent. Les plus clairs paraissent avancer ; ceux qui passent derrière leurs voisins se chargent d’ombre. De petites traces brunes ponctuent leurs surfaces. Ce mélange d’éclat et d’irrégularité retient l’attention sur la peau réelle du raisin, bien au-delà de sa seule couleur séduisante.",
+      "focus": [
+        74,
+        57
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Réunir le fruit et son environnement",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Lire plusieurs textures",
+      "text": "Le feuillage invite à comparer des surfaces plutôt qu’à chercher un seul point spectaculaire. Le dessin des nervures, les marques du raisin et les tiges plus sombres donnent des repères distincts. Chacun rend visible un aspect différent de la plante."
+    },
+    {
+      "label": "Composer",
+      "title": "Ménager des passages",
+      "text": "Les zones sombres entre les éléments jouent un rôle essentiel : elles séparent ce que le cadrage rapproche. La grande feuille à gauche équilibre la masse jaune à droite. Cet agencement garde la composition lisible malgré la densité du motif."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire vibrer le papier",
+      "text": "Le support référencé est un papier peint à l’huile. La précision des petits détails dialogue avec de larges zones de couleur, en particulier le vert de la feuille. À cette échelle, la variété des lumières devient une invitation à s’approcher de l’œuvre."
+    }
+  ],
+  "context_title": "Une vigne encore habitée par ses feuilles",
+  "context": [
+    "À côté des grands cadrages où Patricia Lustre détache le raisin sur le lin, Vendange en lumière conserve une densité végétale enveloppante. Cette différence élargit la lecture de sa série viticole : le fruit peut devenir un volume presque isolé ou rester lié à tout un feuillage. Ici, la lumière fait communiquer ces éléments. Elle transforme un fragment de vigne en une scène intime, riche de distances très courtes."
+  ],
+  "palette": [
+    {
+      "name": "Jaune de raisin",
+      "hex": "#D9CE56"
+    },
+    {
+      "name": "Vert de feuille",
+      "hex": "#4D7D36"
+    },
+    {
+      "name": "Brun dans l’ombre",
+      "hex": "#44372D"
+    }
+  ],
+  "related": [
+    "lumiere-de-vigne",
+    "palette-naturelle"
+  ],
+  "visual_notes": "Image locale inspectée : huile sur papier, grande feuille verte nervurée en haut à gauche, grappe jaune à droite et en bas, intervalles sombres, tige rouge-brun centrale. Aucun cépage ni moment précis de récolte attribué.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

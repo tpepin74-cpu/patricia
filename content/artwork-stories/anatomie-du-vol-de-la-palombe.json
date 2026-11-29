@@ -1,0 +1,27 @@
+{
+  "slug": "anatomie-du-vol-de-la-palombe",
+  "kicker": "Déployer le mouvement",
+  "deck": "Portrait, ailes ouvertes, plumes isolées : la palombe apparaît sous plusieurs angles sur un même fond de lin. La composition rapproche l’intimité du détail et l’amplitude du vol, comme les pages réunies d’une étude.",
+  "statement": "Le vol se découvre par fragments, puis se recompose.",
+  "reading_title": "Une constellation de gestes",
+  "reading": [
+    "Un grand portrait occupe la partie gauche. Autour de lui, trois oiseaux en vol changent de position et d’échelle. Cette coexistence donne à la toile une logique de planche d’observation : aucun ciel ne sépare les apparitions, aucun horizon ne fixe leur distance. Le fond brun assure leur continuité. Les plumes isolées et les petites annotations manuscrites ajoutent une autre mesure, celle de l’examen rapproché.",
+    "Le regard circule du volume tranquille du buste aux ailes en éventail. Le gris bleuté de la tête, la poitrine rosée et les plages blanches permettent de reconnaître une même présence à travers des configurations différentes. Chaque aile propose un rythme particulier de pointes et de courbes. L’ensemble n’impose pas une chronologie ; il offre plusieurs façons de comprendre comment le corps de l’oiseau prend place dans l’air."
+  ],
+  "details": [
+    {"title": "Le portrait comme point d’appui", "text": "Le grand oiseau à gauche apporte une proximité que les figures en vol ne pourraient offrir seules. La rondeur de la tête, le petit œil clair et la transition entre le cou ardoise et la poitrine rosée ancrent la composition. Le blanc du collier constitue un repère lumineux, repris ailleurs dans le dessin des ailes et des queues.", "focus": [26, 40], "zoom": 1.8},
+    {"title": "L’éventail des rémiges", "text": "L’oiseau situé à droite ouvre ses ailes et sa queue en plusieurs directions. Les grandes plumes forment une suite de lames souples, délimitées par des passages gris et noirs. Les plages blanches en soulignent le déploiement. Ce détail rend sensible la construction du mouvement sans effacer la légèreté de la silhouette ni la délicatesse de ses extrémités.", "focus": [73, 51], "zoom": 1.9}
+  ],
+  "process_title": "Réunir les échelles du regard",
+  "process": [
+    {"label": "Observer", "title": "Approcher et suivre", "text": "Les photographies prises au fil des promenades et des voyages nourrissent la démarche générale de l’artiste. La toile montre ce que permettent des échelles d’observation complémentaires : distinguer une texture de plumage, puis considérer l’ouverture d’une aile. Aucune référence photographique particulière n’est toutefois identifiée pour cette œuvre."},
+    {"label": "Composer", "title": "Distribuer sans enfermer", "text": "Sur ce format de 80 × 80 cm, les figures ne s’alignent pas en cases. Leur répartition laisse au regard plusieurs trajets. Le portrait forme une base stable, tandis que les silhouettes plus petites et les plumes ponctuent le fond et maintiennent une impression d’espace disponible."},
+    {"label": "Peindre", "title": "Faire tenir l’ensemble", "text": "L’huile sur toile de lin naturel permet ici une lecture commune de motifs très différents par leur taille. La précision du portrait répond à celle des plumes ouvertes. Le fond apparent et les reprises de gris, de rose et de blanc relient les études en une seule composition."}
+  ],
+  "context_title": "La peinture comme attention",
+  "context": ["Anatomie du vol de la Palombe appartient à un versant analytique du travail animalier de Patricia Lustre. L’oiseau n’est pas seulement rencontré par son regard ; il est envisagé dans l’articulation de ses formes. Le vocabulaire de la planche naturaliste devient ici une proposition picturale. Les annotations participent à cette atmosphère d’étude, sans que la reproduction permette de leur attribuer un contenu précis ou une fonction scientifique particulière."],
+  "palette": [{"name": "Lin brun", "hex": "#9B896E"}, {"name": "Ardoise du cou", "hex": "#657883"}, {"name": "Rose du poitrail", "hex": "#AD8984"}],
+  "related": ["anatomie-du-vol", "columbus-palumbus"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : grand buste à gauche, trois palombes en vol, plumes et annotations sur fond de lin ; aucune annotation retranscrite."
+}

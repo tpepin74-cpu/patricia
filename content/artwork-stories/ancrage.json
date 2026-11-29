@@ -1,0 +1,77 @@
+{
+  "slug": "ancrage",
+  "kicker": "Le poids du vivant",
+  "deck": "Le portrait d’un buffle se construit autour de ses cornes massives et d’un visage sombre. Sur le fond de lin, les reliefs clairs, les plis et la barbe composent une présence presque sculpturale.",
+  "statement": "La masse du corps se concentre dans un visage.",
+  "reading_title": "Une architecture de corne et d’ombre",
+  "reading": [
+    "Le buffle présente sa tête légèrement tournée. La base épaisse des cornes occupe la partie haute ; leur arc conduit le regard vers l’extrémité relevée à droite. Sous cette structure claire, le visage semble se resserrer dans une succession de plis, de creux et de surfaces sombres. Le fond neutre ne fournit aucun paysage. Toute l’échelle de la présence se mesure dans cette construction compacte.",
+    "La lumière distingue des matières qui pourraient se confondre dans les bruns : les cornes striées, la peau du museau et les poils plus longs sous la mâchoire. L’œil reste petit à côté de ces volumes imposants. Cette disproportion donne au portrait son équilibre singulier. La puissance est immédiatement perceptible, mais le point d’attention demeure une zone fragile, brillante, presque enfouie dans la densité du visage."
+  ],
+  "details": [
+    {
+      "title": "Les reliefs de la corne",
+      "text": "La large masse claire au-dessus du front est traversée de sillons et de changements de valeur. Leur irrégularité fait sentir l’épaisseur plutôt qu’une surface lisse. À droite, le prolongement recourbé se détache du fond avec une teinte plus froide. Cette transition transforme les cornes en une véritable armature visuelle, à la fois pesante à la base et élancée à son extrémité.",
+      "focus": [
+        54,
+        24
+      ],
+      "zoom": 1.7
+    },
+    {
+      "title": "Un éclat dans les plis",
+      "text": "L’œil visible à gauche du visage se tient au milieu de rides et de poils sombres. Son reflet, de très petite taille, suffit à créer un foyer de présence. Les courbes qui l’entourent reprennent à une autre échelle celles des cornes : l’organisation générale de la tête trouve ainsi un écho dans ce détail resserré et lumineux.",
+      "focus": [
+        25,
+        43
+      ],
+      "zoom": 2.0
+    }
+  ],
+  "process_title": "Construire une densité",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Ne pas confondre les surfaces",
+      "text": "Le portrait demande de distinguer la corne, la peau et le poil, même lorsque leurs couleurs se rapprochent. Cette attention aux différences rejoint la précision revendiquée par Patricia Lustre dans sa pratique. L’œil introduit un autre type de surface : un petit éclat au sein d’un ensemble mat et rugueux."
+    },
+    {
+      "label": "Composer",
+      "title": "Maintenir l’équilibre",
+      "text": "Le visage occupe largement la toile de 73 × 60 cm. L’arc de la corne laisse cependant une réserve de fond à droite, qui empêche la masse de se fermer complètement. Le léger angle de la tête ajoute une profondeur que la frontalité seule n’aurait pas produite."
+    },
+    {
+      "label": "Peindre",
+      "title": "Ouvrir les valeurs sombres",
+      "text": "Dans cette huile sur toile de lin naturel, les noirs contiennent des gris chauds et des bruns. Ces écarts font émerger les plis, les narines et la barbe. Les cornes, plus lumineuses, mettent cette gamme sombre en relief sans effacer les nuances fines qui décrivent le visage."
+    }
+  ],
+  "context_title": "Une présence sans démonstration",
+  "context": [
+    "Ancrage peut se lire comme une étude de stabilité. Le buffle n’est représenté ni en mouvement ni dans une confrontation : la tête seule suffit à faire sentir sa force. Le titre résonne avec la densité des volumes et leur assise dans le cadre. Cette lecture reste ouverte ; elle n’attribue pas un sentiment à l’animal. La rencontre passe par l’attention portée à sa forme particulière et par la discrétion de son regard."
+  ],
+  "palette": [
+    {
+      "name": "Corne grisée",
+      "hex": "#B3AD94"
+    },
+    {
+      "name": "Brun du lin",
+      "hex": "#8B816B"
+    },
+    {
+      "name": "Ombre chaude",
+      "hex": "#302D24"
+    }
+  ],
+  "related": [
+    "vigilance",
+    "lappel-du-majestueux"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ],
+  "visual_notes": "Reproduction inspectée : buffle de trois quarts, cornes massives claires, corne relevée à droite, œil à gauche, fond de lin neutre."
+}

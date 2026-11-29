@@ -1,0 +1,76 @@
+{
+  "slug": "loeil-de-lynx",
+  "kicker": "L’attention hors du cadre",
+  "deck": "Le lynx relève le visage vers un point qui nous échappe. Un œil doré, des oreilles prolongées de pinceaux noirs et une barbe claire composent un portrait tendu vers l’extérieur de l’image.",
+  "statement": "Le regard poursuit quelque chose que nous ne voyons pas.",
+  "reading_title": "L’espace invisible du portrait",
+  "reading": [
+    "Le visage est présenté de trois quarts, orienté vers la droite et légèrement relevé. Cette direction ouvre un espace hors du cadre : quelque chose retient le lynx, sans que le tableau nous le montre. Le museau avance dans une zone sombre, tandis que les oreilles dessinent deux pointes dans la partie haute. Tout le portrait semble rassemblé dans cette attention, ferme mais dépourvue de geste brusque.",
+    "La barbe claire donne au bas du visage une grande souplesse. Ses longues mèches descendent et s’écartent, en contraste avec la ligne tendue de la paupière. Les tons crème et fauves du pelage se détachent sur un fond qui passe du brun violacé au bleu sombre. Ce voisinage enrichit les blancs : ils prennent des nuances froides, tout en conservant la chaleur discrète des poils voisins."
+  ],
+  "details": [
+    {
+      "title": "Un œil qui indique une direction",
+      "text": "L’iris doré apparaît dans une ouverture étroite, soulignée par des contours sombres. La paupière supérieure suit une oblique qui renforce l’orientation du visage. Ce détail ne cherche pas le face-à-face avec le visiteur. Il fait de nous le témoin d’une attention dirigée ailleurs et donne au vide situé devant le museau une fonction essentielle.",
+      "focus": [
+        45,
+        43
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "La barbe et ses courbes ouvertes",
+      "text": "Les poils clairs sous la mâchoire sont longs, fins et orientés en plusieurs courbes. Ils laissent passer des bruns et des gris qui donnent du volume à la barbe. À proximité de la bouche, un trait sombre ferme nettement le museau ; plus bas, les limites se défont en filaments. Le portrait associe ainsi fermeté du dessin et souplesse de la matière.",
+      "focus": [
+        43,
+        73
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Peindre une attention dirigée",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Relier les signes distinctifs",
+      "text": "Les pinceaux noirs des oreilles, le profil du museau et la barbe claire permettent de reconnaître le lynx. Le tableau les relie à la direction de l’œil. L’identité de l’animal repose donc à la fois sur des caractères précis et sur la tenue générale de sa tête."
+    },
+    {
+      "label": "Composer",
+      "title": "Laisser de l’espace au regard",
+      "text": "La tête occupe largement le cadre, mais le fond sombre devant le museau reste ouvert. Cet intervalle prolonge la direction du regard. Les pointes des oreilles répondent à l’élévation du visage, tandis que la masse de l’épaule stabilise la partie inférieure de la composition."
+    },
+    {
+      "label": "Peindre",
+      "title": "Nuancer un pelage clair",
+      "text": "Le catalogue décrit une huile sur papier de 24 × 30 cm. Dans la reproduction, les blancs du pelage accueillent des gris bleutés, des beiges et des passages fauves. Cette diversité empêche les parties claires de s’aplatir et distingue les mèches longues des poils plus courts."
+    }
+  ],
+  "context_title": "Une présence qui garde sa distance",
+  "context": [
+    "Le portrait approche l’animal sans prétendre tout nous livrer de lui. Le lynx regarde au-delà de notre position ; l’objet de son attention demeure absent. Cette réserve donne au tableau sa tension particulière. À côté de Force silencieuse, où un œil isolé semble nous retenir, L’œil de lynx propose une autre relation : accompagner une vigilance dont nous ne possédons ni la cause ni la destination."
+  ],
+  "palette": [
+    {
+      "name": "Ivoire froid",
+      "hex": "#CDD4CA"
+    },
+    {
+      "name": "Fauve du pelage",
+      "hex": "#AA9374"
+    },
+    {
+      "name": "Bleu du fond",
+      "hex": "#202D3D"
+    }
+  ],
+  "related": [
+    "force-silencieuse",
+    "loeil-du-predateur"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : lynx de trois quarts regardant vers la droite et légèrement vers le haut, œil vers 45/43, oreilles à pinceaux noirs, barbe claire, fond brun violacé puis bleu sombre. Aucun objet hors cadre inventé."
+}

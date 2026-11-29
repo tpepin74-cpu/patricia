@@ -1,0 +1,221 @@
+{
+  "retrievedAt": "2026-11-24",
+  "artist": "Patricia Lustre",
+  "artworkCredit": "Œuvres et photographies des œuvres : © Patricia Lustre.",
+  "artworkSource": {
+    "url": "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "count": 40,
+    "note": "Images et données publiques du catalogue de Patricia Lustre. sourceStatus conserve uniquement l’indication relevée à la date de récupération ; la disponibilité doit être confirmée directement auprès de l’artiste."
+  },
+  "portrait": {
+    "sourcePage": "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/",
+    "sourceUrl": "https://www.fina-hautjura.fr/wp-content/uploads/2026/10/IMG_4915-scaled.jpeg",
+    "image": "/assets/patricia-lustre.webp",
+    "width": 1050,
+    "height": 1400,
+    "alt": "Patricia Lustre à l’atelier, peignant le regard d’un zèbre",
+    "credit": "Portrait publié sur la fiche de Patricia Lustre par le Festival Inter’Nature du Haut-Jura ; photographe non indiqué."
+  },
+  "works": [
+    {
+      "title": "Palette naturelle",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/55b638e921e6bc6da4e04c8a62ec862e4dd211e0.jpeg",
+      "localImage": "/assets/artworks/palette-naturelle.webp"
+    },
+    {
+      "title": "Au delà du rouge",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/51da80745b420b5663b3af0c7ab7533e9881f042.jpeg",
+      "localImage": "/assets/artworks/au-dela-du-rouge.webp"
+    },
+    {
+      "title": "Equinoxe",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/97428f0f0344f5fdc44069c06799ee91a9f64e06.jpeg",
+      "localImage": "/assets/artworks/equinoxe.webp"
+    },
+    {
+      "title": "Véraison",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/6079c383dacbe948b67248b7bb10361835f03d41.jpeg",
+      "localImage": "/assets/artworks/veraison.webp"
+    },
+    {
+      "title": "Cœur de vendange",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/65d41d4a2855858c09120a3f91a24c89addfa844.jpeg",
+      "localImage": "/assets/artworks/coeur-de-vendange.webp"
+    },
+    {
+      "title": "Vendange en lumière",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/d28aa7cfbfeaad7a301e64045d85bedcf994a9bf.jpeg",
+      "localImage": "/assets/artworks/vendange-en-lumiere.webp"
+    },
+    {
+      "title": "L’ascension silencieuse",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/62509c04d8cd3b4136c6916a8cd4fb22d4638173.jpg",
+      "localImage": "/assets/artworks/lascension-silencieuse.webp"
+    },
+    {
+      "title": "L’œil du prédateur",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/442cb5e639e8e189ba54d1943e72bbb29c58b117.jpeg",
+      "localImage": "/assets/artworks/loeil-du-predateur.webp"
+    },
+    {
+      "title": "L’appel du majestueux",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/311bd69728c801524f32f0c67e82a9d62b9b6684.jpeg",
+      "localImage": "/assets/artworks/lappel-du-majestueux.webp"
+    },
+    {
+      "title": "L’œil du silence",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/e26376b6cefc15b7b184c113312cc66ab8cd715e.jpg",
+      "localImage": "/assets/artworks/loeil-du-silence.webp"
+    },
+    {
+      "title": "Force silencieuse",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/a72aed32547006c210d41417a668e9f68ed42a18.jpeg",
+      "localImage": "/assets/artworks/force-silencieuse.webp"
+    },
+    {
+      "title": "L’œil de la terre",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/1f5a7bbf8f1b450b936819291d279302441ff8a4.jpeg",
+      "localImage": "/assets/artworks/loeil-de-la-terre.webp"
+    },
+    {
+      "title": "Reflets d’horizon",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/9f4ba64b6e3695b18076102b5f0f869a04204810.jpeg",
+      "localImage": "/assets/artworks/reflets-dhorizon.webp"
+    },
+    {
+      "title": "Entre force et douceur",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/fd5b08ba05c0393c542059e8f143516d10168830.jpeg",
+      "localImage": "/assets/artworks/entre-force-et-douceur.webp"
+    },
+    {
+      "title": "Discrétion",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/e0ceb6b70073dfd19f6fbf33e7ce433f0559aff5.jpeg",
+      "localImage": "/assets/artworks/discretion.webp"
+    },
+    {
+      "title": "L’œil de l’instinct",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/deb368fa0a43c6717724b7e3fd4273169c20ef01.jpg",
+      "localImage": "/assets/artworks/loeil-de-linstinct.webp"
+    },
+    {
+      "title": "Petit prince",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/f57172b35414ede880496026d69e49b0996e8795.jpeg",
+      "localImage": "/assets/artworks/petit-prince.webp"
+    },
+    {
+      "title": "Regard d’altitude",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/a4f30edfc1fb2c180dbc6768e17dc3e5aca6704e.jpeg",
+      "localImage": "/assets/artworks/regard-daltitude.webp"
+    },
+    {
+      "title": "L’œil de lynx",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/bbdfff83b025c6d2e5ac541181250298f0a797bb.jpeg",
+      "localImage": "/assets/artworks/loeil-de-lynx.webp"
+    },
+    {
+      "title": "Chrome",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/1d3ba272d927fac2cc56d30e66dc0d3af4e04ae3.jpeg",
+      "localImage": "/assets/artworks/chrome.webp"
+    },
+    {
+      "title": "L’apparition",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/1a0ceb583499b0ea7163213b62e1e8646c302e35.jpeg",
+      "localImage": "/assets/artworks/lapparition.webp"
+    },
+    {
+      "title": "Vigilance",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/6d2fd0ce924eb0eb0c59d23e9e00d8be99cb529b.jpeg",
+      "localImage": "/assets/artworks/vigilance.webp"
+    },
+    {
+      "title": "Anatomie du vol de la Palombe",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/e505572e86268ec90611c08eee40c236699b818a.jpeg",
+      "localImage": "/assets/artworks/anatomie-du-vol-de-la-palombe.webp"
+    },
+    {
+      "title": "Patience",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/ed05baca8c2106d7468c87459116a019fc2bfd61.jpeg",
+      "localImage": "/assets/artworks/patience.webp"
+    },
+    {
+      "title": "Ancrage",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/b64d0fc1ead98aa6492d2afc64e36fd0e0f538d6.jpeg",
+      "localImage": "/assets/artworks/ancrage.webp"
+    },
+    {
+      "title": "Impulsion",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/6dfa363f4f8093423085f6a0cf58cc410b7d8876.jpeg",
+      "localImage": "/assets/artworks/impulsion.webp"
+    },
+    {
+      "title": "Anatomie du vol",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/41c668d5f59acfaf6df258a2908f1c6ea662de62.jpeg",
+      "localImage": "/assets/artworks/anatomie-du-vol.webp"
+    },
+    {
+      "title": "L’œil sauvage",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/ada328b681a366d826f29cc6044d1f70eeccf72c.jpeg",
+      "localImage": "/assets/artworks/loeil-sauvage.webp"
+    },
+    {
+      "title": "Fierté",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/5be3e5dfe264cf3b106ccf3bed7b5fa3b2942acd.jpeg",
+      "localImage": "/assets/artworks/fierte.webp"
+    },
+    {
+      "title": "Regard de feu",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/3e40b93ba64cc48936d73dc0ccc9e7e6aa6f2c4d.jpeg",
+      "localImage": "/assets/artworks/regard-de-feu.webp"
+    },
+    {
+      "title": "Vision nocturne",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/ff7022c86bd2746b04b1557431e302ae8031d275.jpeg",
+      "localImage": "/assets/artworks/vision-nocturne.webp"
+    },
+    {
+      "title": "Prédation",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/ccbad62b0142ca519dfd5c98e56fa9dd705f7b71.jpeg",
+      "localImage": "/assets/artworks/predation.webp"
+    },
+    {
+      "title": "Prédateur",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/8dbcd819a0be7c6b5a05265277f5162b649eff8a.jpeg",
+      "localImage": "/assets/artworks/predateur.webp"
+    },
+    {
+      "title": "Le témoin invisible",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/c5e34540a267c0d4e16643c3ba9171d747e2cf30.jpeg",
+      "localImage": "/assets/artworks/le-temoin-invisible.webp"
+    },
+    {
+      "title": "Columbus Palumbus",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/87d0ab100cb11233edcc90f634651e961e80e99a.jpeg",
+      "localImage": "/assets/artworks/columbus-palumbus.webp"
+    },
+    {
+      "title": "Lumière de vigne",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/e57dbf7c1d9566959461db3ee20880052aee2725.jpeg",
+      "localImage": "/assets/artworks/lumiere-de-vigne.webp"
+    },
+    {
+      "title": "L’Elue",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/ca8d68e55bf737c4160d6c635c5a3f84cc2af302.jpeg",
+      "localImage": "/assets/artworks/lelue.webp"
+    },
+    {
+      "title": "Les courbes du vivant",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/3f911b73198d94ff4e63626f17081477a151cb81.jpeg",
+      "localImage": "/assets/artworks/les-courbes-du-vivant.webp"
+    },
+    {
+      "title": "Abondance",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/3148a6f1617da6800ed55057b842e646a92ac704.jpeg",
+      "localImage": "/assets/artworks/abondance.webp"
+    },
+    {
+      "title": "Les joyaux du cep",
+      "sourceUrl": "https://www.i-cac.fr/upload/medias/lustre-patricia/4e79697ae0d1511e670016bab4b47edb5fb56602.jpeg",
+      "localImage": "/assets/artworks/les-joyaux-du-cep.webp"
+    }
+  ]
+}

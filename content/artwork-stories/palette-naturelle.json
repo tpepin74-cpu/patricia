@@ -1,0 +1,76 @@
+{
+  "slug": "palette-naturelle",
+  "kicker": "La couleur en partage",
+  "deck": "Une grappe traverse le jaune, le rose, le rouge et le bleu profond. Dans ce petit format, chaque grain possède sa lumière ; leur proximité compose une présence étonnamment ample.",
+  "statement": "Une grappe suffit à ouvrir tout un monde de couleurs.",
+  "reading_title": "Des couleurs qui se répondent",
+  "reading": [
+    "Palette naturelle se construit comme une cascade de formes rondes. Les grains se pressent au centre, se recouvrent et dessinent une silhouette légèrement oblique, portée par un fond chaud. Le jaune presque lumineux situé dans la partie haute attire d’abord l’œil. Plus bas, les bleus et les violets donnent du poids à la grappe. Entre ces deux pôles, les rouges et les roses assurent une circulation continue.",
+    "La diversité des teintes ne gomme jamais l’identité du fruit. De petites marques, des zones mates et des points de lumière différencient les surfaces. Le grain rose n’a pas la même présence que son voisin sombre : l’un semble recevoir la lumière, l’autre la concentrer sur son bord. Cette variation rend le groupe vivant. À l’échelle de 24 × 30 cm, la peinture invite à une rencontre rapprochée, presque à hauteur de main."
+  ],
+  "details": [
+    {
+      "title": "Le jaune comme point d’appui",
+      "text": "Dans la partie supérieure, un grain jaune orangé laisse apparaître de fines lignes et quelques marques brunes. Sa clarté tranche avec les grains rouges et violets voisins. Le contour reste précis, tandis que l’intérieur se nuance. Cette différence entre bord et profondeur suffit à faire sentir une peau, une épaisseur, un fruit traversé de lumière.",
+      "focus": [
+        55,
+        15
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "La profondeur des bleus",
+      "text": "Au bas de la grappe, les fruits bleus portent des reflets plus froids, parfois presque blancs. Des irrégularités claires interrompent leur surface. L’alternance entre zones éclairées et passages très sombres crée une profondeur qui empêche ces formes serrées de se confondre. La couleur devient ici une manière de donner du relief à l’ensemble.",
+      "focus": [
+        62,
+        76
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Faire tenir une palette dans une grappe",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Retenir les différences",
+      "text": "Les petites variations de peau donnent à chaque grain son identité. La lecture de ce tableau commence par ces écarts de teinte et de lumière : ils comptent autant que la forme générale et préservent la singularité du sujet."
+    },
+    {
+      "label": "Composer",
+      "title": "Relier les contrastes",
+      "text": "Le fond clair rassemble des couleurs très différentes sans rivaliser avec elles. Dans la grappe, les chevauchements assurent la continuité : aucune teinte ne reste isolée. Les transitions passent d’un fruit à l’autre plutôt que par un dégradé uniforme."
+    },
+    {
+      "label": "Peindre",
+      "title": "Nuancer le petit format",
+      "text": "La fiche de l’œuvre indique une huile sur papier. Sur cette surface de 24 × 30 cm, les reflets et les petites marques restent déterminants. La précision du rendu donne au visiteur de multiples points d’arrêt à l’intérieur d’une composition compacte."
+    }
+  ],
+  "context_title": "Le familier devient une expérience de couleur",
+  "context": [
+    "Le raisin appartient au quotidien viticole dans lequel s’inscrit le travail de Patricia Lustre. Palette naturelle en propose une lecture particulièrement vive : le fruit familier devient un ensemble de rapports colorés. Cette œuvre dialogue avec les compositions plus retenues d’Equinoxe et de Chrome. Le sujet reste proche, mais la place donnée à la couleur transforme profondément la sensation de la peinture."
+  ],
+  "palette": [
+    {
+      "name": "Jaune lumineux",
+      "hex": "#E5D84F"
+    },
+    {
+      "name": "Rose de raisin",
+      "hex": "#D77F79"
+    },
+    {
+      "name": "Bleu profond",
+      "hex": "#394D79"
+    }
+  ],
+  "related": [
+    "equinoxe",
+    "chrome"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ],
+  "visual_notes": "Image locale inspectée : grappe multicolore sur fond beige chaud, grain jaune en haut, grains bleus dominants en bas ; peinture sur papier. Aucun cépage identifié."
+}

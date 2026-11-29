@@ -1,0 +1,76 @@
+{
+  "slug": "patience",
+  "kicker": "La tension du repos",
+  "deck": "Un félin tacheté repose contre une branche, le visage tourné vers nous. La détente du corps contraste avec la netteté du regard. La peinture retient ce fragile équilibre entre abandon physique et attention intacte.",
+  "statement": "Le corps se repose, la présence reste entière.",
+  "reading_title": "Habiter l’immobilité",
+  "reading": [
+    "La branche traverse obliquement la partie basse de l’image et offre au corps une assise visible. Le pelage s’étend vers la gauche ; la tête revient vers le spectateur. Cette différence de direction suffit à animer une scène pourtant immobile. La patte posée près du visage prolonge le repos, tandis que les yeux clairs retiennent une vigilance que le titre laisse ouverte à notre interprétation.",
+    "Les taches du pelage forment un réseau dense, mais leur dessin change avec les volumes. Plus serrées sur le front, plus larges sur le corps, elles accompagnent les contours sans les dissimuler. Face à cette surface vibrante, la branche propose des lignes plus longues et plus rugueuses. Le fond uni calme l’ensemble : aucune végétation supplémentaire ne détourne l’attention de cette relation entre un corps, son appui et son regard."
+  ],
+  "details": [
+    {
+      "title": "Deux yeux dans un champ de taches",
+      "text": "Le visage associe de petites marques sombres, des zones dorées et un museau plus clair. Au milieu de ce dessin serré, les deux yeux sont nettement individualisés. Leur légère différence d’orientation évite la rigidité d’une face parfaitement symétrique. Ils donnent au repos une qualité active : l’animal paraît disponible à ce qui se déroule hors du tableau.",
+      "focus": [
+        66,
+        43
+      ],
+      "zoom": 1.9
+    },
+    {
+      "title": "Le poids confié au bois",
+      "text": "À droite du visage, la patte rejoint le relief brun de la branche. Les poils clairs et les formes arrondies contrastent avec les fibres plus anguleuses du bois. Cette rencontre de matières donne une mesure concrète de l’appui. Elle fait percevoir le poids du corps sans mouvement spectaculaire, à travers le simple contact entre deux surfaces très différentes.",
+      "focus": [
+        82,
+        63
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Donner une forme à l’attente",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Lire une posture",
+      "text": "L’attention portée au vivant se manifeste ici à travers une posture entière, et pas seulement dans un détail d’œil. La tête relevée, la patte rapprochée du visage et le corps allongé forment plusieurs indices complémentaires. Leur réunion autorise une lecture du repos sans inventer une scène de chasse."
+    },
+    {
+      "label": "Composer",
+      "title": "Le retour du visage",
+      "text": "La composition horizontale oppose l’étirement du corps au retour frontal du visage. La diagonale du bois les relie. Dans ce format de 81 × 60 cm, le fond sobre laisse assez d’espace autour de la tête pour que le regard demeure immédiatement accessible au spectateur."
+    },
+    {
+      "label": "Peindre",
+      "title": "Distinguer les matières",
+      "text": "Sur cette huile sur toile de lin naturel, le pelage et le bois ne produisent pas le même rythme visuel. Les petites marques souples du premier rencontrent les stries du second. La précision du rendu sert cette distinction tactile tout en maintenant l’unité des bruns et des ors."
+    }
+  ],
+  "context_title": "Une autre intensité animale",
+  "context": [
+    "Patience propose une intensité sans action visible. Cette possibilité élargit le portrait animalier : la présence d’un félin ne dépend ni de sa course ni de sa puissance montrée. Dans le travail de Patricia Lustre, l’importance du regard permet précisément de tenir cette proximité. Le titre oriente vers l’attente, mais ne précise ni son objet ni sa durée. Le tableau conserve ainsi la part d’inconnu propre à la rencontre avec un animal."
+  ],
+  "palette": [
+    {
+      "name": "Or du pelage",
+      "hex": "#B8A36D"
+    },
+    {
+      "name": "Brun du bois",
+      "hex": "#82634E"
+    },
+    {
+      "name": "Noir des rosettes",
+      "hex": "#35382E"
+    }
+  ],
+  "related": [
+    "loeil-sauvage",
+    "impulsion"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Reproduction inspectée : félin tacheté allongé, visage frontal, patte près de la tête, branche oblique. Espèce volontairement non affirmée."
+}

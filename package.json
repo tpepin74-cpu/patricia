@@ -1,0 +1,22 @@
+{
+  "name": "patricia-lustre-atelier",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python generate.py && python scripts/build-gallery-knowledge.py && node scripts/build-motion.mjs",
+    "test:guide": "node scripts/test-gallery-guide.mjs",
+    "test:mobile": "node scripts/test-mobile-app.mjs",
+    "build:pages": "python scripts/build-github-pages.py",
+    "test:pages": "python scripts/check-github-pages.py && node scripts/test-pages-runtime.mjs",
+    "preview:pages": "python scripts/preview-github-pages.py"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "framer-motion": "14.14.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

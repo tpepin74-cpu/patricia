@@ -1,0 +1,76 @@
+{
+  "slug": "lumiere-de-vigne",
+  "kicker": "Une lumière en hauteur",
+  "deck": "Sur une toile étroite et verticale, les grains jaunes descendent le long du bord gauche. Un sarment sombre et une large feuille verte accompagnent ce mouvement, en laissant respirer le lin.",
+  "statement": "La vigne se découvre comme une lumière qui descend.",
+  "reading_title": "Une présence verticale",
+  "reading": [
+    "Lumière de vigne organise son motif dans un format de 40 × 120 cm. Un sarment brun traverse la partie haute, tandis que les raisins apparaissent le long du côté gauche, souvent coupés par le bord. Une grande feuille se déploie plus bas, vers la droite. Cette dissymétrie libère un espace de lin au centre : le regard ne rencontre pas une masse compacte, mais une succession de présences végétales.",
+    "Le cheminement est lent, fait de glissements entre des matières différentes. Le bois introduit une densité sombre ; les fruits donnent au jaune des profondeurs changeantes ; la feuille étend une surface verte parcourue de nervures. La coupe des grains par le cadre suggère une plante qui se poursuit ailleurs. L’œuvre offre ainsi un fragment très proche, sans enfermer la vigne dans une silhouette entièrement délimitée."
+  ],
+  "details": [
+    {
+      "title": "Le grain au bord du cadre",
+      "text": "Dans la partie basse à gauche, un gros raisin jaune laisse apparaître de fines lignes et quelques petits points plus sombres. Son volume est interrompu par la limite de la toile. Cette coupe rapproche physiquement le sujet : le visiteur n’en reçoit pas une vue générale, mais rencontre la lumière sur une surface qui semble continuer hors du champ.",
+      "focus": [
+        27,
+        76
+      ],
+      "zoom": 1.9
+    },
+    {
+      "title": "La feuille qui ouvre l’espace",
+      "text": "À droite, la feuille introduit des directions anguleuses dans un ensemble dominé par les rondeurs. Ses nervures claires rayonnent et son bord irrégulier se détache du fond. Des passages plus sombres modulent le vert. Elle occupe une place ample, tout en conservant autour d’elle assez de lin visible pour laisser respirer la composition.",
+      "focus": [
+        65,
+        72
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Composer avec la hauteur et le vide",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Suivre les différences de surface",
+      "text": "L’œil peut passer du bois sombre à la peau des raisins, puis au réseau de la feuille. Ce parcours rapproche trois textures d’un même végétal. Il rejoint une pratique attentive aux détails de la vigne, sans réduire celle-ci à son seul fruit."
+    },
+    {
+      "label": "Composer",
+      "title": "Laisser une zone ouverte",
+      "text": "L’étroitesse du format donne de l’importance au moindre déplacement latéral. Les fruits serrés à gauche trouvent un contrepoids dans la feuille de droite. Entre eux, le lin maintient un espace calme et rend perceptible la construction verticale du tableau."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire jouer le lin",
+      "text": "Le support est une toile de lin naturel peinte à l’huile. Sa tonalité visible accompagne les jaunes et les verts sans leur imposer un décor. Les zones minutieusement décrites se détachent ainsi sur une surface plus retenue, qui participe pleinement à l’équilibre de l’œuvre."
+    }
+  ],
+  "context_title": "Le fragment devient un parcours",
+  "context": [
+    "La série viticole de Patricia Lustre transforme fréquemment un détail en présence ample. Lumière de vigne en propose une version particulièrement étirée : la découverte se fait du haut vers le bas, à travers plusieurs éléments de la plante. Cette organisation dialogue avec Les courbes du vivant, plus densément occupé par les grains. Les deux formats verticaux donnent des rythmes différents à une même attention portée au raisin et à ses attaches."
+  ],
+  "palette": [
+    {
+      "name": "Jaune traversé de lumière",
+      "hex": "#D9CE6D"
+    },
+    {
+      "name": "Vert de feuille",
+      "hex": "#7D843F"
+    },
+    {
+      "name": "Brun de bois",
+      "hex": "#4D3B2C"
+    }
+  ],
+  "related": [
+    "les-courbes-du-vivant",
+    "coeur-de-vendange"
+  ],
+  "visual_notes": "Photographie du tableau vertical avec mince marge de mur clair autour. Raisins jaunes coupés par le bord gauche, sarment brun en haut, grande feuille verte en bas à droite et fond de lin visible. Focus calculés dans le fichier complet, non dans une découpe.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

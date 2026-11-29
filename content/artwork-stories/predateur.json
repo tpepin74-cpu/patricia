@@ -1,0 +1,27 @@
+{
+  "slug": "predateur",
+  "kicker": "Une proximité sans détour",
+  "deck": "Deux yeux d’or apparaissent dans un visage qui déborde du cadre. Les blancs du pelage, les marques sombres et la truffe dessinent une rencontre directe. La présence naît de la proximité, sans action spectaculaire.",
+  "statement": "Le portrait approche jusqu’à faire oublier toute distance.",
+  "reading_title": "L’or dans la matière claire",
+  "reading": [
+    "Le visage est presque frontal, mais le cadrage le déplace vers la droite. Un œil demeure entièrement visible ; l’autre est interrompu par le bord. Cette coupe introduit une tension légère dans une organisation très stable. Le chanfrein descend vers une truffe sombre et une bouche fermée. Les zones blanches de la joue et du museau éclaircissent le portrait, tout en accentuant la profondeur des iris dorés.",
+    "Les lignes du pelage suivent plusieurs mouvements. Elles s’ouvrent sur le front, descendent le long du nez et se déploient autour des joues. Les marques noires participent à ces directions au lieu de les interrompre. La peinture donne ainsi au visage une continuité tactile. Malgré le titre, aucune attitude de poursuite n’est montrée : l’intensité tient à cette confrontation calme avec deux yeux et à la richesse de ce qui les entoure."
+  ],
+  "details": [
+    {"title": "L’iris dans son cadre blanc", "text": "L’œil entier, à gauche de l’image, est souligné par une zone blanche qui rejoint l’arête du nez. Son iris contient des ors sombres et clairs, tandis qu’un reflet pâle occupe la partie haute. Le contraste rend la forme immédiatement lisible. À proximité, les poils fins et les marques brunes empêchent cette netteté de prendre la rigidité d’un simple contour graphique.", "focus": [45, 26], "zoom": 1.9},
+    {"title": "Le centre tactile du visage", "text": "La truffe rassemble les directions du chanfrein et des moustaches. Ses creux noirs voisinent avec des reflets plus chauds ; autour, de petits points sombres rythment le museau clair. La bouche demeure fermée. Ce détail apporte une densité corporelle au portrait : le visage n’est pas seulement un regard, mais un ensemble de surfaces, de volumes et de contacts possibles.", "focus": [68, 68], "zoom": 1.8}
+  ],
+  "process_title": "Tenir le face-à-face",
+  "process": [
+    {"label": "Observer", "title": "Relier l’œil à la tête", "text": "Le rôle central du regard dans la démarche de Patricia Lustre ne conduit pas ici à isoler l’œil. Le front, la joue et le museau restent pleinement décrits. Leur précision donne aux iris un environnement crédible : l’intensité du portrait dépend de cette continuité entre le détail et le volume."},
+    {"label": "Composer", "title": "Trouver une juste dissymétrie", "text": "Le format de 24 × 30 cm concentre un grand visage dans une petite surface. Le décalage vers la droite évite une disposition parfaitement symétrique. La joue claire à gauche équilibre le bord coupé à droite, tandis que la truffe et la bouche assurent une assise dans la partie basse."},
+    {"label": "Peindre", "title": "Faire vibrer les blancs", "text": "L’huile sur papier distingue plusieurs blancs : ceux des poils longs, ceux qui cernent l’œil et ceux du museau. Leurs nuances grises ou chaudes les relient au reste du pelage. Les traits sombres et les moustaches très fines ajoutent des repères sans transformer les surfaces claires en aplats."}
+  ],
+  "context_title": "Au-delà d’un rôle attribué",
+  "context": ["Le mot Prédateur désigne une place dans le monde vivant. La peinture, elle, nous présente un individu de très près. Cet écart permet une lecture plus attentive que celle d’un simple symbole de puissance. La douceur apparente de certaines matières coexiste avec la netteté du regard. Dans cet ensemble animalier, l’œuvre fait sentir combien une présence peut rester complexe, même lorsqu’un titre semble lui donner une identité immédiatement reconnaissable."],
+  "palette": [{"name": "Or de l’iris", "hex": "#B28A35"}, {"name": "Brun du museau", "hex": "#8E7045"}, {"name": "Blanc du pelage", "hex": "#D5D9D2"}],
+  "related": ["predation", "le-temoin-invisible"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée en détail : félin frontal décentré, iris dorés, second œil coupé à droite, pelage brun et blanc marqué de noir, bouche fermée. Espèce non affirmée."
+}

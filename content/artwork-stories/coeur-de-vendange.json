@@ -1,0 +1,76 @@
+{
+  "slug": "coeur-de-vendange",
+  "kicker": "La force des attaches",
+  "deck": "Des grains jaunes occupent la partie basse du tableau, soutenus par une architecture de tiges et de bois. Entre douceur du fruit et vigueur du sarment, la lumière fait sentir les attaches du vivant.",
+  "statement": "La douceur du fruit tient à la force du bois.",
+  "reading_title": "Une lumière qui prend appui",
+  "reading": [
+    "Cœur de vendange associe deux présences très différentes. Les grains clairs, arrondis, se rassemblent dans la moitié inférieure ; un puissant sarment brun traverse la partie droite. Une ligne grise presque horizontale coupe cette diagonale. Ce croisement donne une assise à la composition, tandis que les fruits débordent vers le bas. Le fond de lin, largement visible en haut à gauche, ménage une respiration au milieu de ces formes rapprochées.",
+    "Le jaune varie du presque blanc au doré soutenu. Quelques marques rousses interrompent la peau et empêchent les volumes de devenir des sphères parfaites. Le grain situé en haut du groupe concentre cette tension entre éclat et irrégularité. Sur la photographie présentée ici, la toile est installée devant un mur de pierres : ce cadre de présentation reste distinct du tableau, dont le sujet est bien la vigne agrandie."
+  ],
+  "details": [
+    {
+      "title": "Les marques dans la lumière",
+      "text": "Le gros grain situé à gauche, au-dessus du groupe, porte des traces brunes aux contours irréguliers. Une zone presque blanche en souligne le sommet ; le jaune se densifie vers le centre. Ces différences donnent à la peau une histoire visible, sans permettre de la dater ni d’en préciser les causes. La beauté du fruit comprend ses aspérités.",
+      "focus": [
+        37,
+        49
+      ],
+      "zoom": 2.1
+    },
+    {
+      "title": "Le bois et la ligne",
+      "text": "Dans la partie supérieure droite de la toile, le sarment présente des bandes brunes, rouges et sombres. La ligne grise qui le traverse introduit une direction plus stable. À leur rencontre, la composition change de rythme : les courbes des grains trouvent un contrepoint ferme, presque construit, qui rend leur souplesse encore plus sensible.",
+      "focus": [
+        59,
+        37
+      ],
+      "zoom": 2.1
+    }
+  ],
+  "process_title": "Donner une structure à la lumière",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Du grain à son attache",
+      "text": "Le regard ne s’arrête pas à l’éclat du raisin. Il remonte les tiges vertes, rencontre le bois et suit les différences de surface. Cette proximité rejoint l’attention portée par Patricia Lustre aux détails des vignes qu’elle photographie en macrophotographie."
+    },
+    {
+      "label": "Composer",
+      "title": "Croiser les directions",
+      "text": "L’arrondi des fruits, la diagonale brune et la ligne grise organisent trois mouvements distincts. Le vide de lin situé au-dessus des grains les rend lisibles. La composition offre ainsi une structure au sujet, tout en laissant sa partie basse sembler se prolonger au-delà du cadre."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire varier les surfaces",
+      "text": "Réalisée à l’huile sur toile de lin, l’œuvre mesure 116 × 81 cm. Les passages clairs du raisin et les stries visibles du bois produisent des sensations différentes. La précision repose ici sur cette variété de rendus autant que sur le dessin des contours."
+    }
+  ],
+  "context_title": "La vigne comme ensemble vivant",
+  "context": [
+    "Le titre Cœur de vendange place le fruit dans un horizon viticole, mais la peinture ne représente ni récolte ni scène de travail. Elle rapproche le raisin de ce qui le porte. Dans l’univers jurassien de Patricia Lustre, cette attention au détail permet de regarder autrement un motif familier : le fruit apparaît à la fois lumineux, vulnérable et solidement relié à la structure de la plante."
+  ],
+  "palette": [
+    {
+      "name": "Jaune de lumière",
+      "hex": "#DACC41"
+    },
+    {
+      "name": "Brun du sarment",
+      "hex": "#624235"
+    },
+    {
+      "name": "Vert de tige",
+      "hex": "#9BB238"
+    }
+  ],
+  "related": [
+    "lumiere-de-vigne",
+    "veraison"
+  ],
+  "visual_notes": "Photographie de présentation : le mur de pierres et la végétation extérieure ne font pas partie de la peinture. Toile approximativement x23–74 %, y25–79 % du fichier complet. Détails situés uniquement dans la toile ; raisins jaunes, sarment brun diagonal et ligne grise horizontale.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

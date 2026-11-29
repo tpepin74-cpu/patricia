@@ -1,0 +1,76 @@
+{
+  "slug": "lappel-du-majestueux",
+  "kicker": "Une voix dans le silence",
+  "deck": "Le cerf lève la tête et ouvre la bouche. Ses bois, chargés de végétaux, élargissent la silhouette au-dessus du corps : une scène sonore semble se former sur le silence du lin.",
+  "statement": "La posture fait entendre ce que la toile retient.",
+  "reading_title": "Donner une ampleur au cri",
+  "reading": [
+    "Le mouvement part de l’épaule, monte le long de l’encolure et se prolonge jusqu’au museau relevé. Cette diagonale donne son énergie à toute la composition. À l’inverse, les bois étendent leurs ramifications vers la gauche et occupent le haut du tableau. Le corps et la ramure se répondent : l’un pousse vers l’avant, l’autre déploie une présence plus large, presque suspendue au-dessus du portrait.",
+    "Le fond de lin reste largement visible autour de l’animal. Cette surface calme met en valeur les changements de matière, depuis le pelage doré de l’épaule jusqu’aux pointes lisses des bois. Des végétaux accrochés à la ramure apportent des verts et des ocres plus fins. Ils empêchent la silhouette de devenir un simple emblème : quelque chose du milieu naturel accompagne encore ce cerf isolé devant nous."
+  ],
+  "details": [
+    {
+      "title": "La bouche et l’encolure",
+      "text": "La bouche ouverte dessine une petite forme claire au bout de la grande diagonale du cou. La tension du contour suffit à rendre la posture intelligible. Sous la gorge, les poils plus sombres et plus longs donnent du poids à l’encolure ; ils font sentir l’écart entre la douceur du pelage et l’énergie de l’appel.",
+      "focus": [
+        71,
+        55
+      ],
+      "zoom": 1.7
+    },
+    {
+      "title": "Une ramure habitée",
+      "text": "Les bois ne sont pas seuls dans la partie haute. Des frondes et des tiges s’y mêlent, avec des teintes vertes et dorées. Leurs lignes souples contrastent avec les pointes fermes de la ramure. Ce petit réseau végétal apporte au portrait une mémoire visuelle du sous-bois, sans qu’un paysage entier ait besoin d’être peint.",
+      "focus": [
+        28,
+        21
+      ],
+      "zoom": 1.7
+    }
+  ],
+  "process_title": "De la silhouette au détail vivant",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Lire une attitude",
+      "text": "Avant le détail du pelage, la posture donne le sujet : tête levée, bouche ouverte, cou tendu. Ces rapports de direction permettent de reconnaître l’appel. La proximité du portrait rend ensuite visibles les signes plus discrets, comme les végétaux retenus dans les bois."
+    },
+    {
+      "label": "Composer",
+      "title": "Laisser le lin respirer",
+      "text": "L’animal n’occupe pas uniformément le format. Une réserve de toile accompagne le museau et entoure la ramure. Ce vide apparent donne de l’ampleur au geste représenté. Il correspond aussi à la place que Patricia accorde au lin visible dans sa démarche."
+    },
+    {
+      "label": "Peindre",
+      "title": "Séparer les matières",
+      "text": "La fiche décrit une huile sur toile de lin de 116 × 81 cm. La reproduction montre des traitements distincts pour le pelage, les bois et les feuilles. C’est leur voisinage qui compte : chaque matière devient plus sensible lorsqu’elle rencontre une surface d’une autre nature."
+    }
+  ],
+  "context_title": "Le paysage retenu dans la ramure",
+  "context": [
+    "Ce tableau rapproche deux dimensions de la peinture animalière : le portrait d’un individu et les traces de son environnement. Le cerf est isolé sur le lin, mais les végétaux qui l’accompagnent relient sa présence au monde forestier. Le titre amplifie le geste déjà visible. La majesté se lit ici dans l’équilibre d’une silhouette, dans son ouverture et dans l’espace qui lui est laissé."
+  ],
+  "palette": [
+    {
+      "name": "Lin naturel",
+      "hex": "#A6987F"
+    },
+    {
+      "name": "Ocre du pelage",
+      "hex": "#A16B2B"
+    },
+    {
+      "name": "Brun de ramure",
+      "hex": "#393630"
+    }
+  ],
+  "related": [
+    "lapparition",
+    "lascension-silencieuse"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Image locale inspectée : cerf de profil tourné vers la droite, bouche ouverte, ramure avec frondes/tiges, lin visible. Aucune saison, localisation ou histoire de prise de vue affirmée."
+}

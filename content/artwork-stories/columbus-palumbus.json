@@ -1,0 +1,27 @@
+{
+  "slug": "columbus-palumbus",
+  "kicker": "Le calme des couleurs",
+  "deck": "Sur un fond presque noir, le pigeon ramier présente un profil aux couleurs délicates. Le bleu du cou, le rose de la poitrine et l’orange du bec transforment cette rencontre rapprochée en un portrait lumineux.",
+  "statement": "Le silence du fond donne toute sa mesure à l’oiseau.",
+  "reading_title": "Un profil dans l’espace sombre",
+  "reading": [
+    "L’oiseau occupe surtout la moitié basse de la composition. Au-dessus de sa tête, une large zone sombre reste libre. Ce choix donne de l’air à un portrait pourtant très proche et détache la rondeur du crâne avec netteté. Le bec pointe vers la droite ; l’œil clair, entouré de plumes bleutées, constitue une petite forme circulaire au milieu de courbes plus amples.",
+    "La palette se révèle par voisinages. Le bleu ardoise de la tête rencontre la zone blanche du cou, puis les roses assourdis de la poitrine. Le bec apporte un orange plus vif, posé à l’extrémité du profil. Les plumes ne sont pas détaillées partout de la même manière : certaines zones forment des masses douces, d’autres s’animent de lignes fines. Cette variation préserve la rondeur et la simplicité de l’ensemble."
+  ],
+  "details": [
+    {"title": "L’œil clair et le bec orange", "text": "Le petit cercle de l’œil et la pointe colorée du bec forment deux accents distincts. Le premier arrête le regard ; le second le dirige vers le bord droit. Entre eux, le plumage bleu décrit doucement le volume de la tête. Les touches blanches près de l’œil et à la naissance du bec relient ces éléments sans durcir leurs contours.", "focus": [58, 47], "zoom": 1.8},
+    {"title": "Le passage du bleu au rose", "text": "Sous le cou, les plumes bleues se prolongent en pointes fines sur la poitrine rosée. La zone blanche latérale apporte une interruption lumineuse. Ce détail rend perceptible la superposition des matières sans produire un effet rigide. Les quelques lignes claires sur la poitrine suivent son arrondi et donnent à cette grande masse colorée une surface souple, légèrement vibrante.", "focus": [30, 64], "zoom": 1.7}
+  ],
+  "process_title": "Trouver la lumière dans le peu",
+  "process": [
+    {"label": "Observer", "title": "Voir la richesse d’un plumage", "text": "L’attention de Patricia Lustre au vivant peut aussi se lire dans les nuances d’un oiseau familier. Le portrait révèle des bleus, des roses et des verts très retenus, loin d’une couleur unique. L’œil et le bec fournissent des repères précis au sein de ces transitions plus discrètes."},
+    {"label": "Composer", "title": "Donner une place au vide", "text": "Dans le format de 24 × 30 cm, l’espace sombre au-dessus de la tête joue un rôle actif. Il isole le profil et ralentit la lecture. La masse de la poitrine occupe le bas gauche, tandis que l’avancée du bec ouvre la composition vers la droite."},
+    {"label": "Peindre", "title": "Accorder des couleurs éloignées", "text": "L’huile sur papier rapproche un bleu froid, une poitrine rosée et l’orange du bec sans rompre l’unité de l’oiseau. Leurs intensités sont hiérarchisées : les grandes surfaces restent mesurées, les petits accents plus vifs. Quelques traits de plume suffisent alors à préciser la matière et le volume."}
+  ],
+  "context_title": "Un autre regard sur la palombe",
+  "context": ["Columbus Palumbus offre un contrepoint aux compositions de Patricia Lustre consacrées au vol de la palombe. Ici, aucune décomposition du mouvement : un seul oiseau, un profil, une gamme colorée. Ce resserrement permet d’accorder aux nuances du plumage toute notre attention. Le portrait rappelle qu’un sujet familier peut demeurer visuellement surprenant dès que le cadrage, la lumière et le temps du regard lui donnent une présence entière."],
+  "palette": [{"name": "Bleu ardoise", "hex": "#426675"}, {"name": "Rose du poitrail", "hex": "#986B6B"}, {"name": "Orange du bec", "hex": "#E98620"}],
+  "related": ["anatomie-du-vol-de-la-palombe", "fierte"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée en détail : pigeon ramier de profil droit, large fond sombre au-dessus, œil pâle, tête bleue, collier blanc, poitrine rose, bec rouge orangé. Titre catalogue conservé tel quel."
+}

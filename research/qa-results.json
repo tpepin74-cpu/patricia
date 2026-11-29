@@ -1,0 +1,25 @@
+{
+  "srcset_checked": 516,
+  "errors": [],
+  "browser_checks": {
+    "desktop_width": 1363,
+    "phone_frames": [
+      360,
+      390
+    ],
+    "tablet_frame": 768,
+    "horizontal_overflow": false,
+    "filters": {
+      "animal": 28,
+      "vigne": 12
+    },
+    "search": {
+      "chrome": 1,
+      "oeil": 6
+    },
+    "empty_and_reset": true,
+    "dialog_open_close": true,
+    "contact_prefill_and_mailto": true,
+    "real_message_sent": false
+  }
+}

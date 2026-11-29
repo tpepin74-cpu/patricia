@@ -1,0 +1,76 @@
+{
+  "slug": "les-courbes-du-vivant",
+  "kicker": "La ligne et le volume",
+  "deck": "Des tiges souples traversent un ensemble de grains jaunes agrandis. Dans ce format vertical, la lumière révèle autant les courbes de la plante que les ombres qu’une forme dépose sur une autre.",
+  "statement": "Une courbe relie ce que la lumière fait avancer.",
+  "reading_title": "Le vivant comme mouvement de formes",
+  "reading": [
+    "Les courbes du vivant fait entrer le visiteur dans une proximité inhabituelle avec la vigne. Une tige dessine une boucle dans la partie haute, puis se prolonge en diagonale. Les grains jaunes occupent le reste du champ, avec un fruit particulièrement ample au premier plan, en bas à droite. Les limites du tableau coupent plusieurs formes : le motif donne l’impression de continuer autour de nous, au-delà de ce fragment choisi.",
+    "Le jeu des tailles renouvelle sans cesse le parcours. Un petit grain vert, placé en haut à droite, projette une ombre arrondie sur le grand fruit situé derrière lui. Plus bas, le jaune s’éclaircit autour d’un reflet blanc, puis s’approfondit vers les marques brunes de la peau. La lumière ne fait pas qu’éclairer les objets ; elle décrit leurs distances, leurs attaches et la manière dont ils se rencontrent."
+  ],
+  "details": [
+    {
+      "title": "Une ombre à l’échelle du fruit",
+      "text": "Le petit grain situé sur la droite se détache devant un volume beaucoup plus large. Son ombre forme une tache ronde et prolongée sur la surface jaune. Ce détail rend la profondeur très concrète : une forme se place devant une autre, intercepte la lumière et transforme ce que l’on voit. Le volume devient une relation entre les fruits.",
+      "focus": [
+        78,
+        39
+      ],
+      "zoom": 1.9
+    },
+    {
+      "title": "La souplesse de la tige",
+      "text": "Dans le haut du tableau, la tige se replie en une large courbe. Ses passages verts, jaunes et bruns accompagnent ce mouvement ; quelques petites marques interrompent sa surface. Le lin visible à l’intérieur de la boucle aide à lire son dessin. Cette ligne souple organise les volumes voisins sans se confondre avec leur rondeur.",
+      "focus": [
+        46,
+        17
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Relier le dessin à la lumière",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Regarder les relations",
+      "text": "La proximité révèle plus que des détails isolés : elle montre comment un fruit ombrage son voisin et comment une tige relie plusieurs volumes. Cette attention aux rapports entre les éléments enrichit la lecture du raisin, au-delà de sa seule apparence brillante."
+    },
+    {
+      "label": "Composer",
+      "title": "Faire circuler une ligne",
+      "text": "La tige traverse le format vertical et conduit le regard entre les grains. Le grand fruit du bas donne une assise à l’ensemble. Les espaces de lin, surtout dans la partie haute, permettent de distinguer la courbe végétale de la masse des raisins."
+    },
+    {
+      "label": "Peindre",
+      "title": "Donner une échelle au détail",
+      "text": "L’huile sur toile de lin naturel est référencée au format 146 × 89 cm. Cet agrandissement rend les petits accidents de peau particulièrement présents. Les reflets, les ombres portées et les changements de jaune construisent un relief lisible à plusieurs distances du tableau."
+    }
+  ],
+  "context_title": "Une architecture qui reste souple",
+  "context": [
+    "Dans la série de Patricia Lustre, Les courbes du vivant donne une place majeure aux lignes qui portent le fruit. Le sujet viticole se prête ici à une lecture presque sculpturale : les grains ont du poids, les tiges dessinent des passages, le vide contribue à l’équilibre. Cette impression résulte des rapports visibles dans le tableau. Elle prolonge le plaisir de reconnaître la vigne par celui de découvrir une organisation de formes."
+  ],
+  "palette": [
+    {
+      "name": "Jaune de grain",
+      "hex": "#DBCC65"
+    },
+    {
+      "name": "Vert de tige",
+      "hex": "#99953C"
+    },
+    {
+      "name": "Lin grisé",
+      "hex": "#8A7D69"
+    }
+  ],
+  "related": [
+    "veraison",
+    "lumiere-de-vigne"
+  ],
+  "visual_notes": "Image locale inspectée en grand : tige en boucle dans la partie haute, raisins jaunes sur lin gris, gros grain au premier plan en bas à droite. Le rond sombre sur le fruit supérieur droit est l’ombre du petit grain vert placé devant ; aucun œil ni pigment spécifique inventé.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

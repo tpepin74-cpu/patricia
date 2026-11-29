@@ -1,0 +1,76 @@
+{
+  "slug": "lelue",
+  "kicker": "L’intensité d’une présence",
+  "deck": "Un grain rouge se détache parmi des raisins sombres et nacrés. À droite, une grande feuille presque blanche déploie son réseau de nervures : deux présences différentes organisent une même attention.",
+  "statement": "La couleur distingue un fruit, la feuille lui répond.",
+  "reading_title": "Deux manières de retenir le regard",
+  "reading": [
+    "L’Elue distribue son espace entre une grappe dense à gauche et une feuille largement déployée à droite. Le grain rouge, légèrement allongé, s’avance au milieu de valeurs noires, grises et crème. Cette différence lui donne une présence immédiate. La feuille, presque blanche par endroits, agit autrement : elle attire par son étendue et par le dessin de ses nervures, qui relient le centre du tableau à ses bords.",
+    "La tension de l’œuvre ne tient donc pas seulement à l’isolement du rouge. Elle naît aussi de la rencontre entre les volumes arrondis et cette grande surface ramifiée. Les petits défauts des peaux, les ombres et les changements de teinte préservent la précision du motif. Sur le lin brun, chaque élément semble gagner en netteté. Le titre peut alors ouvrir une lecture de la singularité, sans réduire le tableau à une allégorie unique."
+  ],
+  "details": [
+    {
+      "title": "Le rouge dans son entourage",
+      "text": "Le grain coloré occupe la partie gauche, sous un raisin très pâle et au-dessus de fruits presque noirs. Son rouge s’assombrit au centre, tandis qu’un petit reflet blanc marque le bord droit. Cette profondeur lui permet de rester un volume crédible. La couleur le distingue, mais les ombres et les attaches le gardent dans la continuité de la grappe.",
+      "focus": [
+        28,
+        68
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Le dessin intérieur de la feuille",
+      "text": "Sur la moitié droite, les nervures claires se divisent en un réseau de plus en plus fin. Des zones crème, grises et presque blanches se succèdent entre elles. Le bord découpé fait varier la rencontre avec le lin. Cette feuille apporte une autre échelle de détail : après les reflets des fruits, le regard peut suivre des chemins ramifiés.",
+      "focus": [
+        78,
+        61
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Faire dialoguer une couleur et un réseau",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Le détail change de forme",
+      "text": "La peau du raisin se lit par ses reflets et ses marques ; la feuille se révèle par ses nervures. Le tableau rapproche ces deux façons de voir. Il donne à chacun des éléments une précision adaptée à sa propre surface."
+    },
+    {
+      "label": "Composer",
+      "title": "Équilibrer deux présences",
+      "text": "Le fruit rouge forme un foyer resserré sur la gauche. La feuille claire lui répond par une présence beaucoup plus étendue. Le fond de lin reste visible autour du motif et entre les tiges, ce qui aide les deux ensembles à dialoguer."
+    },
+    {
+      "label": "Peindre",
+      "title": "Accorder le clair et le sombre",
+      "text": "Réalisée à l’huile sur toile de lin naturel, L’Elue mesure 130 × 97 cm. Les noirs des raisins, les nuances pâles du feuillage et le rouge central construisent des intensités différentes. Leur accord donne une force particulière au seul fruit vivement coloré."
+    }
+  ],
+  "context_title": "La singularité à l’intérieur d’un ensemble",
+  "context": [
+    "L’Elue peut se regarder en relation avec Equinoxe et Chrome, où une couleur vive se détache également d’un entourage plus retenu. Ici, la grande feuille ajoute une seconde présence et élargit la question de l’équilibre. Dans la série viticole de Patricia Lustre, un motif quotidien devient ainsi le lieu d’une recherche visuelle : l’attention se déplace selon la couleur, la lumière et la place accordée à chaque forme."
+  ],
+  "palette": [
+    {
+      "name": "Rouge profond",
+      "hex": "#BD1237"
+    },
+    {
+      "name": "Crème de feuille",
+      "hex": "#D9D5BF"
+    },
+    {
+      "name": "Noir de raisin",
+      "hex": "#303438"
+    }
+  ],
+  "related": [
+    "equinoxe",
+    "chrome"
+  ],
+  "visual_notes": "Image complète inspectée en grand : grain rouge allongé au tiers gauche inférieur, raisins gris et noirs, grande feuille presque blanche à droite avec nervures très dessinées, lin brun visible. Focus rouge corrigé à [28,68] après inspection de l’image entière.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

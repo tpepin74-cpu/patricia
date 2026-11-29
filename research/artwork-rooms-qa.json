@@ -1,0 +1,36 @@
+{
+  "html_pages": 57,
+  "artwork_rooms": 40,
+  "wide_details": 80,
+  "word_count_range": [
+    448,
+    503
+  ],
+  "words_total": 19058,
+  "missing_assets_or_links": 0,
+  "duplicate_ids": 0,
+  "date": "2026-11-29",
+  "guide_checks": 32,
+  "favorites_checks": 7,
+  "browser_checked": [
+    "catalogue to Vigilance",
+    "fullscreen viewer and close",
+    "contextual guide details and process",
+    "contact prefilled with Vigilance",
+    "Véraison desktop scroll focus",
+    "390x844 portrait with bottom app navigation",
+    "360x800 long title",
+    "740x390 landscape fallback",
+    "manual reduced motion restores all content",
+    "Reflets d’horizon paper format ratio"
+  ],
+  "mobile_document_overflow": false,
+  "app_console_errors": 0,
+  "physical_devices_tested": false,
+  "publication_verified_separately": true,
+  "artwork_sources": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

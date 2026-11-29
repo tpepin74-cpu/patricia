@@ -1,0 +1,76 @@
+{
+  "slug": "entre-force-et-douceur",
+  "kicker": "La chaleur du proche",
+  "deck": "Un œil de cheval surgit d’une étendue de cuivre et de brun. La puissance du visage s’exprime par ses volumes ; sa douceur, par un reflet froid et la finesse des lignes.",
+  "statement": "Le cuivre du pelage accueille la lumière froide.",
+  "reading_title": "Une proximité sans geste spectaculaire",
+  "reading": [
+    "La composition privilégie l’étendue du visage plutôt que son contour. Une large zone cuivrée traverse le tableau, puis s’infléchit autour de l’œil, placé au-dessus du centre. Le cheval reste identifiable, mais le cadrage nous prive de ses attributs habituels : crinière, encolure, silhouette en mouvement. Tout se joue dans la relation entre cette masse chaude et le petit espace brillant qui l’interrompt.",
+    "Le regard associe un brun rouge profond à un reflet clair presque bleu. Autour, les paupières dessinent des lignes tendues, tandis que le pelage passe de petites ponctuations à des traits plus allongés. Cette diversité donne au visage sa présence tactile. Le titre prend alors un sens visuel précis : la force tient à l’ampleur des volumes, la douceur à la finesse de leurs transitions."
+  ],
+  "details": [
+    {
+      "title": "Le froid dans la couleur chaude",
+      "text": "Le reflet pâle occupe un côté de l’œil et se prolonge en traits fins. Il tranche avec le brun rouge de l’iris sans rompre l’unité de l’ensemble. Cette petite surface froide rend les tons cuivrés plus intenses. Elle donne aussi au regard sa forme bombée : la lumière paraît glisser sur une courbe, plutôt que remplir une tache.",
+      "focus": [
+        57,
+        34
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "Une matière qui change d’écriture",
+      "text": "La partie gauche du visage se compose de petites marques serrées, mêlées de brun, de cuivre et de clair. Vers le bord droit, les poils deviennent plus longs et plus orientés. La différence n’est pas seulement descriptive : elle conduit l’attention d’une masse dense vers une surface plus souple, en accompagnant les changements de volume.",
+      "focus": [
+        30,
+        58
+      ],
+      "zoom": 1.7
+    }
+  ],
+  "process_title": "Rapprocher la couleur et la sensation",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Distinguer les qualités de surface",
+      "text": "La brillance de l’œil et le caractère plus mat du pelage produisent deux sensations très différentes. Le portrait tire sa richesse de leur voisinage. Les nuances de la peau et la direction des poils donnent des repères là où le cadrage retire les contours habituels."
+    },
+    {
+      "label": "Composer",
+      "title": "Installer un centre décalé",
+      "text": "L’œil n’occupe pas exactement le milieu du tableau. La large étendue qui le précède fait sentir le poids du visage et ménage un temps d’approche. Le regard du visiteur traverse d’abord la couleur, puis rencontre une forme nettement dessinée, resserrée et lumineuse."
+    },
+    {
+      "label": "Peindre",
+      "title": "Articuler cuivre et reflets",
+      "text": "L’œuvre est cataloguée comme une huile sur papier de 24 × 30 cm. Sa palette réunit des bruns rouges, des tons cuivrés et quelques accents très clairs. Le modelé visible repose sur leurs écarts, ainsi que sur la transition entre touches ponctuées et lignes fines."
+    }
+  ],
+  "context_title": "Un portrait à distance de la silhouette",
+  "context": [
+    "Les représentations du cheval s’appuient souvent sur l’élan ou la stature. Ici, la lecture se concentre sur un fragment de visage, suffisamment vaste pour exprimer une masse, suffisamment proche pour rendre perceptible une fragilité. Cette œuvre peut dialoguer avec Reflets d’horizon : dans les deux tableaux, l’œil réfléchissant crée une ouverture. Mais aux rayures très contrastées du zèbre répond ici une continuité de tons chauds, charnelle et enveloppante."
+  ],
+  "palette": [
+    {
+      "name": "Cuivre du pelage",
+      "hex": "#A55C32"
+    },
+    {
+      "name": "Brun rouge",
+      "hex": "#5E2F22"
+    },
+    {
+      "name": "Bleu argent",
+      "hex": "#B5C5C9"
+    }
+  ],
+  "related": [
+    "reflets-dhorizon",
+    "force-silencieuse"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : gros plan horizontal d’un œil de cheval, centre de l’œil vers 57/34, pelage cuivré, reflet bleu argent. Format repris du catalogue sans déduire orientation du support."
+}

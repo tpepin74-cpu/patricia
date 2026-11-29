@@ -1,0 +1,76 @@
+{
+  "slug": "regard-daltitude",
+  "kicker": "À hauteur de rencontre",
+  "deck": "La girafe apparaît par un fragment de visage. Son œil bordé de longs cils, ses taches cuivrées et la verticale du museau rapprochent un animal que l’on regarde souvent de loin.",
+  "statement": "La hauteur s’efface devant la proximité du regard.",
+  "reading_title": "Ramener l’altitude dans l’intime",
+  "reading": [
+    "Le titre évoque la hauteur ; le cadrage choisit la proximité. Ni le long cou ni la silhouette entière ne sont nécessaires pour reconnaître la girafe. Une oreille déborde en haut à gauche, l’œil se détache sous une plage claire et le visage descend le long du bord droit. La grande zone sombre qui l’accompagne renforce cette verticalité, tout en isolant délicatement la ligne du profil.",
+    "Le pelage associe des taches brunes, des tons cuivrés et des passages crème. Leur dessin change autour de l’œil : les grands motifs cèdent la place à une texture plus fine et à de longues lignes de cils. L’image se resserre ainsi autour d’un détail sensible sans perdre son impact graphique. La reconnaissance de l’espèce et la rencontre avec un regard se produisent presque simultanément."
+  ],
+  "details": [
+    {
+      "title": "Une frange devant la lumière",
+      "text": "Les cils sombres découpent le reflet clair situé dans la partie haute de l’œil. Certains s’étirent vers l’extérieur, d’autres forment une succession serrée. Leur finesse répond aux petits éclats qui soulignent la paupière inférieure. Ce jeu de lignes rend le regard précis, tandis que le brun doré de l’iris lui conserve une profondeur chaude.",
+      "focus": [
+        48,
+        38
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "Le motif épouse le visage",
+      "text": "Les taches du pelage ne flottent pas sur une surface plane. Elles suivent l’allongement de la face, se resserrent, changent de largeur et rencontrent des zones plus claires. Dans la partie basse, cette alternance accompagne la descente du museau. Le motif caractéristique de la girafe devient ainsi un moyen de dessiner les volumes, au-delà de sa valeur décorative.",
+      "focus": [
+        72,
+        68
+      ],
+      "zoom": 1.7
+    }
+  ],
+  "process_title": "Rapprocher une silhouette familière",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Chercher ce qui suffit à reconnaître",
+      "text": "Quelques caractères visuels portent l’identité de la girafe : le dessin du pelage, la forme de l’oreille, l’allongement du visage et les cils. En les rassemblant dans un fragment, le tableau déplace l’attention de la taille de l’animal vers la singularité de sa présence."
+    },
+    {
+      "label": "Composer",
+      "title": "Accompagner une verticale",
+      "text": "Le visage se développe sur la droite, face à une large zone sombre. L’oreille introduit un mouvement transversal dans la partie haute ; l’œil retient l’attention avant la longue descente du museau. Ces directions complémentaires donnent un rythme à une composition volontairement très resserrée."
+    },
+    {
+      "label": "Peindre",
+      "title": "Relier les taches et les filaments",
+      "text": "L’huile sur papier, au format de 24 × 30 cm, associe des masses colorées bien identifiables et des marques beaucoup plus fines. La reproduction montre le passage des taches cuivrées aux poils clairs, puis aux cils sombres. Chaque échelle de touche précise une qualité différente du visage."
+    }
+  ],
+  "context_title": "La distance renversée",
+  "context": [
+    "L’altitude suggérée par le titre n’est pas représentée comme un paysage ou un point de vue spectaculaire. Elle devient le contrepoint d’une rencontre rapprochée. L’œil, presque à portée du visiteur, donne une autre mesure à l’animal. Cette manière d’approcher la girafe dialogue avec Petit prince : deux visages partiellement montrés, deux fonds sombres, mais des structures de pelage et des rythmes de lumière qui rendent chaque présence immédiatement distincte."
+  ],
+  "palette": [
+    {
+      "name": "Cuivre du pelage",
+      "hex": "#A5693E"
+    },
+    {
+      "name": "Crème du visage",
+      "hex": "#D9CBA7"
+    },
+    {
+      "name": "Brun sombre",
+      "hex": "#28221A"
+    }
+  ],
+  "related": [
+    "petit-prince",
+    "reflets-dhorizon"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Reproduction HD inspectée : demi-visage de girafe, œil vers 48/38, oreille en haut à gauche, pelage cuivré et crème, grand fond sombre. Aucun lieu ni angle de photographie attribué."
+}

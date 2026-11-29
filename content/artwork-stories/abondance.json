@@ -1,0 +1,76 @@
+{
+  "slug": "abondance",
+  "kicker": "Le rouge en expansion",
+  "deck": "De grands grains rouges débordent d’une toile haute et étroite. Une ligne végétale fine traverse leur présence dense : l’intensité de la couleur rencontre la légèreté d’un mouvement presque suspendu.",
+  "statement": "Le rouge déborde, une ligne fine lui donne son rythme.",
+  "reading_title": "L’ampleur dans un espace étroit",
+  "reading": [
+    "Abondance assume un contraste entre l’étroitesse du format et la générosité des volumes. Les raisins rouges se superposent et franchissent visuellement les limites du cadre, surtout à gauche et en haut. Le lin clair reste perceptible dans une bande sur la droite. Cette réserve donne une mesure à l’occupation de la toile : la grappe paraît d’autant plus ample qu’elle dispose de peu d’espace pour se déployer.",
+    "Les rouges n’ont rien d’uniforme. Ils deviennent orange dans les passages lumineux, pourpres sur certains côtés et presque sombres au cœur de plusieurs grains. De petits reflets blancs ponctuent ces variations. Une tige fine dessine une boucle devant les fruits, puis descend près du bord droit. Sa légèreté change la sensation de l’ensemble : à la densité des masses répond un tracé mobile, que l’œil peut suivre sans se presser."
+  ],
+  "details": [
+    {
+      "title": "La boucle devant le rouge",
+      "text": "Dans la partie supérieure, une ligne végétale brune contourne un grain et revient vers le bord droit. Son épaisseur reste faible face aux fruits agrandis. Elle se détache tantôt sur le rouge, tantôt sur le lin, ce qui rend son parcours particulièrement lisible. Ce détail introduit un mouvement léger dans une composition dominée par de grandes surfaces arrondies.",
+      "focus": [
+        67,
+        29
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Plusieurs profondeurs de rouge",
+      "text": "Au centre, le grain de droite reçoit une clarté rose vers son bord supérieur, puis retrouve un rouge plus intense. Ses voisins passent au pourpre ou à l’orange. Les chevauchements font alterner des contours nets et des zones absorbées par l’ombre. La couleur devient ainsi un espace de variations, dans lequel chaque fruit conserve son propre poids.",
+      "focus": [
+        66,
+        47
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Donner du rythme à l’intensité",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Suivre la profondeur du rouge",
+      "text": "La proximité permet de séparer des nuances qu’un regard rapide pourrait réunir. Le rouge lumineux, le pourpre et les petits reflets blancs n’occupent pas les mêmes endroits. Leur répartition fait sentir des surfaces orientées différemment, même lorsque les grains sont très serrés."
+    },
+    {
+      "label": "Composer",
+      "title": "Accepter le débordement",
+      "text": "Le cadrage coupe les fruits et refuse une silhouette complète de la grappe. La bande de lin sur la droite et la ligne fine qui la longe préservent pourtant une respiration. Ce rapport entre saturation et réserve soutient la puissance du format vertical."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire tenir la couleur",
+      "text": "Abondance est une huile sur toile de lin naturel de 60 × 120 cm. La présence du rouge dépend de ses écarts de lumière et de profondeur. Les zones plus sombres et les reflets maintiennent les volumes, tandis que le fond clair accompagne leur intensité."
+    }
+  ],
+  "context_title": "Une abondance qui se lit dans le cadrage",
+  "context": [
+    "Le titre trouve un écho direct dans l’occupation de la surface : les fruits semblent trop grands pour le champ qui les accueille. Cette lecture reste visuelle et n’impose pas de récit de récolte particulier. En relation avec Au delà du rouge, l’œuvre permet de comparer deux façons de donner de l’ampleur au même motif. Le carré développe une masse ; ce format vertical organise une montée et une descente de couleur."
+  ],
+  "palette": [
+    {
+      "name": "Rouge intense",
+      "hex": "#D11825"
+    },
+    {
+      "name": "Pourpre de raisin",
+      "hex": "#7F164C"
+    },
+    {
+      "name": "Lin clair",
+      "hex": "#CDB394"
+    }
+  ],
+  "related": [
+    "au-dela-du-rouge",
+    "les-joyaux-du-cep"
+  ],
+  "visual_notes": "Image locale inspectée en grand : grappe rouge serrée dans un format vertical, grains coupés sur le bord gauche, boucle végétale brune dans la moitié haute et ligne descendante à droite sur lin clair. Les stries apparentes du fichier ne sont pas attribuées à un procédé pictural.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

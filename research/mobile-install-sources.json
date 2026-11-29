@@ -1,0 +1,45 @@
+{
+  "verifiedOn": "2026-11-27",
+  "references": [
+    {
+      "title": "MDN — beforeinstallprompt",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeinstallprompt_event",
+      "use": "Le bouton d’installation natif n’est présenté qu’après réception de l’événement du navigateur. Support limité ; aucune disponibilité n’est présumée. L’événement retenu est consommé une seule fois."
+    },
+    {
+      "title": "MDN — display manifest member",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/display",
+      "use": "Le manifeste demande standalone. Le navigateur peut choisir un repli. L’état de lancement réel est lu via display-mode, avec le repli navigator.standalone pour Safari."
+    },
+    {
+      "title": "Apple — Add a website icon to your Home Screen",
+      "url": "https://support.apple.com/en-lamr/guide/iphone/iph42ab2f3a7/27/ios/27",
+      "use": "Le menu Partager de Safari permet d’ajouter un site à l’écran d’accueil ; une option d’ouverture comme web app est disponible sur les versions récentes. L’action reste faite par le visiteur."
+    },
+    {
+      "title": "MDN — @view-transition",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@view-transition",
+      "use": "Les transitions entre documents sont une amélioration progressive same-origin. Les deux pages doivent opter pour navigation:auto. La navigation classique reste disponible dans les navigateurs sans support."
+    },
+    {
+      "title": "MDN — Web application manifest",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest",
+      "use": "Le lien rel=manifest utilise crossorigin=use-credentials lorsque le manifeste est servi avec authentification, même depuis la même origine."
+    }
+  ],
+  "implementation": {
+    "serviceWorker": false,
+    "offlineCache": false,
+    "networkRequired": true,
+    "installationStorage": false,
+    "automaticInstallPrompt": "Seulement si beforeinstallprompt a été fourni par le navigateur.",
+    "successSignal": "Seul appinstalled ou le lancement en standalone donne un état confirmé. L’acceptation du prompt est présentée comme une demande d’ajout.",
+    "icon": "Monogramme PL, contours de Manrope Medium locale, fond blanc opaque et éléments dans la zone centrale de sécurité."
+  },
+  "checks": {
+    "syntax": "node --check src/app-install.js : réussi",
+    "manifestJSON": true,
+    "iconSizes": [192, 512, 180],
+    "nativeInstall": "Non testé sur appareil physique ; dépend du navigateur et de l’accès à l’aperçu."
+  }
+}

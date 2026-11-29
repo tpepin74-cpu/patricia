@@ -1,0 +1,1649 @@
+{
+  "checkedAt": "2026-11-24",
+  "scope": "Static HTML, CSS, local images/fonts, links/anchors, IDs, h1/title/description, srcset descriptors, JSON-LD, sitemap; no browser or network checks.",
+  "counts": {
+    "html_files": 56,
+    "jsonld_blocks": 55,
+    "content_pages": 54,
+    "img_elements": 300,
+    "css_files": 2,
+    "internal_references": 2755,
+    "sitemap_urls": 53,
+    "referenced_valid_images": 81,
+    "referenced_valid_fonts": 9,
+    "srcset_candidates": 516,
+    "production_content_pages": 53
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "type": "srcset_width_mismatch",
+      "page": "artiste/index.html",
+      "image": "/assets/artworks/loeil-de-la-terre-small.webp",
+      "declared": 700,
+      "actual": 565
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "contact/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "index.html",
+      "image": "/assets/artworks/les-joyaux-du-cep-small.webp",
+      "declared": 700,
+      "actual": 528
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "index.html",
+      "image": "/assets/artworks/reflets-dhorizon-small.webp",
+      "declared": 700,
+      "actual": 576
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/abondance/index.html",
+      "image": "/assets/artworks/abondance-small.webp",
+      "declared": 700,
+      "actual": 345
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/abondance/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/abondance/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/anatomie-du-vol/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/anatomie-du-vol/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/anatomie-du-vol-de-la-palombe/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/anatomie-du-vol-de-la-palombe/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/ancrage/index.html",
+      "image": "/assets/artworks/ancrage-small.webp",
+      "declared": 700,
+      "actual": 570
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/ancrage/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/ancrage/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/au-dela-du-rouge/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/au-dela-du-rouge/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/chrome/index.html",
+      "image": "/assets/artworks/chrome-small.webp",
+      "declared": 700,
+      "actual": 695
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/chrome/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/chrome/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/coeur-de-vendange/index.html",
+      "image": "/assets/artworks/coeur-de-vendange-small.webp",
+      "declared": 700,
+      "actual": 525
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/coeur-de-vendange/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/coeur-de-vendange/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/columbus-palumbus/index.html",
+      "image": "/assets/artworks/columbus-palumbus-small.webp",
+      "declared": 700,
+      "actual": 553
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/columbus-palumbus/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/columbus-palumbus/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/discretion/index.html",
+      "image": "/assets/artworks/discretion-small.webp",
+      "declared": 700,
+      "actual": 561
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/discretion/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/discretion/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/entre-force-et-douceur/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/entre-force-et-douceur/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/equinoxe/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/equinoxe/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/fierte/index.html",
+      "image": "/assets/artworks/fierte-small.webp",
+      "declared": 700,
+      "actual": 583
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/fierte/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/fierte/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/force-silencieuse/index.html",
+      "image": "/assets/artworks/force-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 556
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/force-silencieuse/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/force-silencieuse/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/impulsion/index.html",
+      "image": "/assets/artworks/impulsion-small.webp",
+      "declared": 700,
+      "actual": 527
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/impulsion/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/impulsion/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/les-joyaux-du-cep-small.webp",
+      "declared": 700,
+      "actual": 528
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/regard-de-feu-small.webp",
+      "declared": 700,
+      "actual": 572
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/reflets-dhorizon-small.webp",
+      "declared": 700,
+      "actual": 576
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/coeur-de-vendange-small.webp",
+      "declared": 700,
+      "actual": 525
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/vendange-en-lumiere-small.webp",
+      "declared": 700,
+      "actual": 563
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/force-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 556
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/loeil-de-la-terre-small.webp",
+      "declared": 700,
+      "actual": 565
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/discretion-small.webp",
+      "declared": 700,
+      "actual": 561
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/petit-prince-small.webp",
+      "declared": 700,
+      "actual": 562
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/regard-daltitude-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/loeil-de-lynx-small.webp",
+      "declared": 700,
+      "actual": 551
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/chrome-small.webp",
+      "declared": 700,
+      "actual": 695
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/lapparition-small.webp",
+      "declared": 700,
+      "actual": 573
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/ancrage-small.webp",
+      "declared": 700,
+      "actual": 570
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/impulsion-small.webp",
+      "declared": 700,
+      "actual": 527
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/fierte-small.webp",
+      "declared": 700,
+      "actual": 583
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/vision-nocturne-small.webp",
+      "declared": 700,
+      "actual": 547
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/predation-small.webp",
+      "declared": 700,
+      "actual": 440
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/predateur-small.webp",
+      "declared": 700,
+      "actual": 564
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/le-temoin-invisible-small.webp",
+      "declared": 700,
+      "actual": 557
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/columbus-palumbus-small.webp",
+      "declared": 700,
+      "actual": 553
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/lumiere-de-vigne-small.webp",
+      "declared": 700,
+      "actual": 274
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/les-courbes-du-vivant-small.webp",
+      "declared": 700,
+      "actual": 417
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/index.html",
+      "image": "/assets/artworks/abondance-small.webp",
+      "declared": 700,
+      "actual": 345
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lapparition/index.html",
+      "image": "/assets/artworks/lapparition-small.webp",
+      "declared": 700,
+      "actual": 573
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lapparition/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lapparition/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lappel-du-majestueux/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lappel-du-majestueux/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lascension-silencieuse/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lascension-silencieuse/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/le-temoin-invisible/index.html",
+      "image": "/assets/artworks/le-temoin-invisible-small.webp",
+      "declared": 700,
+      "actual": 557
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/le-temoin-invisible/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/le-temoin-invisible/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lelue/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lelue/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/les-courbes-du-vivant/index.html",
+      "image": "/assets/artworks/les-courbes-du-vivant-small.webp",
+      "declared": 700,
+      "actual": 417
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/les-courbes-du-vivant/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/les-courbes-du-vivant/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/les-joyaux-du-cep/index.html",
+      "image": "/assets/artworks/les-joyaux-du-cep-small.webp",
+      "declared": 700,
+      "actual": 528
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/les-joyaux-du-cep/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/les-joyaux-du-cep/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-la-terre/index.html",
+      "image": "/assets/artworks/loeil-de-la-terre-small.webp",
+      "declared": 700,
+      "actual": 565
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-la-terre/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-la-terre/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-linstinct/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-linstinct/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-lynx/index.html",
+      "image": "/assets/artworks/loeil-de-lynx-small.webp",
+      "declared": 700,
+      "actual": 551
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-lynx/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-de-lynx/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-du-predateur/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-du-predateur/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-du-silence/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-du-silence/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-sauvage/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/loeil-sauvage/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lumiere-de-vigne/index.html",
+      "image": "/assets/artworks/lumiere-de-vigne-small.webp",
+      "declared": 700,
+      "actual": 274
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lumiere-de-vigne/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/lumiere-de-vigne/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/palette-naturelle/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/palette-naturelle/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/patience/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/patience/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/petit-prince/index.html",
+      "image": "/assets/artworks/petit-prince-small.webp",
+      "declared": 700,
+      "actual": 562
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/petit-prince/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/petit-prince/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/predateur/index.html",
+      "image": "/assets/artworks/predateur-small.webp",
+      "declared": 700,
+      "actual": 564
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/predateur/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/predateur/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/predation/index.html",
+      "image": "/assets/artworks/predation-small.webp",
+      "declared": 700,
+      "actual": 440
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/predation/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/predation/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/reflets-dhorizon/index.html",
+      "image": "/assets/artworks/reflets-dhorizon-small.webp",
+      "declared": 700,
+      "actual": 576
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/reflets-dhorizon/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/reflets-dhorizon/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/regard-daltitude/index.html",
+      "image": "/assets/artworks/regard-daltitude-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/regard-daltitude/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/regard-daltitude/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/regard-de-feu/index.html",
+      "image": "/assets/artworks/regard-de-feu-small.webp",
+      "declared": 700,
+      "actual": 572
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/regard-de-feu/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/regard-de-feu/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vendange-en-lumiere/index.html",
+      "image": "/assets/artworks/vendange-en-lumiere-small.webp",
+      "declared": 700,
+      "actual": 563
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vendange-en-lumiere/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vendange-en-lumiere/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/veraison/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/veraison/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vigilance/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vigilance/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vision-nocturne/index.html",
+      "image": "/assets/artworks/vision-nocturne-small.webp",
+      "declared": 700,
+      "actual": 547
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vision-nocturne/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "oeuvres/vision-nocturne/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/regard-de-feu-small.webp",
+      "declared": 700,
+      "actual": 572
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/lascension-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 520
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/loeil-du-predateur-small.webp",
+      "declared": 700,
+      "actual": 550
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/force-silencieuse-small.webp",
+      "declared": 700,
+      "actual": 556
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/loeil-de-la-terre-small.webp",
+      "declared": 700,
+      "actual": 565
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/reflets-dhorizon-small.webp",
+      "declared": 700,
+      "actual": 576
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/discretion-small.webp",
+      "declared": 700,
+      "actual": 561
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/petit-prince-small.webp",
+      "declared": 700,
+      "actual": 562
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/regard-daltitude-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/loeil-de-lynx-small.webp",
+      "declared": 700,
+      "actual": 551
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/lapparition-small.webp",
+      "declared": 700,
+      "actual": 573
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/ancrage-small.webp",
+      "declared": 700,
+      "actual": 570
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/impulsion-small.webp",
+      "declared": 700,
+      "actual": 527
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/fierte-small.webp",
+      "declared": 700,
+      "actual": 583
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/regard-de-feu-small.webp",
+      "declared": 700,
+      "actual": 572
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/vision-nocturne-small.webp",
+      "declared": 700,
+      "actual": 547
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/predation-small.webp",
+      "declared": 700,
+      "actual": 440
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/predateur-small.webp",
+      "declared": 700,
+      "actual": 564
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/le-temoin-invisible-small.webp",
+      "declared": 700,
+      "actual": 557
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/regards-animaliers/index.html",
+      "image": "/assets/artworks/columbus-palumbus-small.webp",
+      "declared": 700,
+      "actual": 553
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/les-joyaux-du-cep-small.webp",
+      "declared": 700,
+      "actual": 528
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/palette-naturelle-small.webp",
+      "declared": 700,
+      "actual": 558
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/equinoxe-small.webp",
+      "declared": 700,
+      "actual": 691
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/coeur-de-vendange-small.webp",
+      "declared": 700,
+      "actual": 525
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/vendange-en-lumiere-small.webp",
+      "declared": 700,
+      "actual": 563
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/chrome-small.webp",
+      "declared": 700,
+      "actual": 695
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/lumiere-de-vigne-small.webp",
+      "declared": 700,
+      "actual": 274
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/les-courbes-du-vivant-small.webp",
+      "declared": 700,
+      "actual": 417
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/abondance-small.webp",
+      "declared": 700,
+      "actual": 345
+    },
+    {
+      "type": "srcset_width_mismatch",
+      "page": "univers/vigne-et-lumiere/index.html",
+      "image": "/assets/artworks/les-joyaux-du-cep-small.webp",
+      "declared": 700,
+      "actual": 528
+    },
+    {
+      "type": "search_ligature_normalization",
+      "file": "assets/site.js",
+      "detail": "normalize() does not replace œ with oe. Queries oeil and coeur cannot match titles containing œ."
+    }
+  ],
+  "pages": [
+    {
+      "path": "404/index.html",
+      "title": "Cette page n’existe pas | Patricia Lustre",
+      "h1": [
+        "Cette pages’est échappée."
+      ],
+      "description": "Retrouvez la galerie de Patricia Lustre."
+    },
+    {
+      "path": "404.html",
+      "title": "Cette page n’existe pas | Patricia Lustre",
+      "h1": [
+        "Cette pages’est échappée."
+      ],
+      "description": "Retrouvez la galerie de Patricia Lustre."
+    },
+    {
+      "path": "acquerir/index.html",
+      "title": "Acquérir une œuvre | Patricia Lustre",
+      "h1": [
+        "Une émotion.Une place chez vous."
+      ],
+      "description": "Vous souhaitez acquérir une peinture de Patricia Lustre ? Découvrez comment échanger avec l’artiste sur la disponibilité, le prix et les modalités."
+    },
+    {
+      "path": "artiste/index.html",
+      "title": "L’artiste · Parcours et démarche | Patricia Lustre",
+      "h1": [
+        "Peindre cequi nousrelie."
+      ],
+      "description": "Rencontrez Patricia Lustre, peintre autodidacte à Arbois. Son parcours, la peinture à l’huile sur lin naturel et son regard sur le vivant."
+    },
+    {
+      "path": "confidentialite/index.html",
+      "title": "Confidentialité | Patricia Lustre",
+      "h1": [
+        "Une visiteen toute simplicité."
+      ],
+      "description": "Informations sur le formulaire de contact, la navigation et les services externes de cette proposition de site."
+    },
+    {
+      "path": "contact/index.html",
+      "title": "Contact · Échanger avec Patricia | Patricia Lustre",
+      "h1": [
+        "Et si l’on parlaitde votre rencontre ?"
+      ],
+      "description": "Contactez Patricia Lustre à Arbois : une œuvre, une exposition ou un projet. Téléphone, e-mail et préparation de votre message."
+    },
+    {
+      "path": "expositions/animal-art-bruxelles-2027/index.html",
+      "title": "Animal Art Bruxelles · 12–14 mars 2027 | Patricia Lustre",
+      "h1": [
+        "Animal Art Bruxelles"
+      ],
+      "description": "Patricia Lustre fait partie de la sélection officielle de l’édition 2027 du salon Animal Art Bruxelles. Une occasion de découvrir sa peinture au milieu d’un ensemble d’artistes consacrant leur travail au monde animal."
+    },
+    {
+      "path": "expositions/fina-2027/index.html",
+      "title": "Festival Inter’Nature du Haut-Jura · 2–4 avril 2027 | Patricia Lustre",
+      "h1": [
+        "Festival Inter’Naturedu Haut-Jura"
+      ],
+      "description": "Pour son édition 2027, le Festival Inter’Nature du Haut-Jura met Patricia Lustre à l’honneur comme « Coup de cœur ». Son exposition de peinture animalière propose une rencontre avec le vivant, à travers des œuvres nées de ses promenades et de ses voyages."
+    },
+    {
+      "path": "expositions/index.html",
+      "title": "Expositions · Agenda et archives | Patricia Lustre",
+      "h1": [
+        "Sortir de l’atelier.Partager le regard."
+      ],
+      "description": "Les prochaines expositions de Patricia Lustre : Animal Art Bruxelles et Festival Inter’Nature du Haut-Jura en 2027. Retrouvez aussi les archives."
+    },
+    {
+      "path": "index.html",
+      "title": "Artiste peintre · Le vivant, à fleur de toile | Patricia Lustre",
+      "h1": [
+        "Le vivant,à fleurde toile."
+      ],
+      "description": "Découvrez les peintures à l’huile de Patricia Lustre, artiste à Arbois. Regards animaliers, raisin et lumière sur toile de lin."
+    },
+    {
+      "path": "informations/index.html",
+      "title": "Informations et crédits | Patricia Lustre",
+      "h1": [
+        "L’artiste &les références."
+      ],
+      "description": "Informations sur Patricia Lustre, sources du catalogue, crédits des œuvres et présentation de cette proposition de refonte."
+    },
+    {
+      "path": "oeuvres/abondance/index.html",
+      "title": "Abondance | Patricia Lustre",
+      "h1": [
+        "Abondance"
+      ],
+      "description": "Abondance, huile sur toile de lin naturel, 60 × 120 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/anatomie-du-vol/index.html",
+      "title": "Anatomie du vol | Patricia Lustre",
+      "h1": [
+        "Anatomie du vol"
+      ],
+      "description": "Anatomie du vol, huile sur toile de lin naturel, 80 × 80 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/anatomie-du-vol-de-la-palombe/index.html",
+      "title": "Anatomie du vol de la Palombe | Patricia Lustre",
+      "h1": [
+        "Anatomie du vol de la Palombe"
+      ],
+      "description": "Anatomie du vol de la Palombe, huile sur toile de lin naturel, 80 × 80 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/ancrage/index.html",
+      "title": "Ancrage | Patricia Lustre",
+      "h1": [
+        "Ancrage"
+      ],
+      "description": "Ancrage, huile sur toile de lin naturel, 73 × 60 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/au-dela-du-rouge/index.html",
+      "title": "Au delà du rouge | Patricia Lustre",
+      "h1": [
+        "Au delà du rouge"
+      ],
+      "description": "Au delà du rouge, huile sur toile de lin, 120 × 120 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/chrome/index.html",
+      "title": "Chrome | Patricia Lustre",
+      "h1": [
+        "Chrome"
+      ],
+      "description": "Chrome, huile sur toile de lin naturel, 70 × 70 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/coeur-de-vendange/index.html",
+      "title": "Cœur de vendange | Patricia Lustre",
+      "h1": [
+        "Cœur de vendange"
+      ],
+      "description": "Cœur de vendange, huile sur toile de lin, 116 × 81 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/columbus-palumbus/index.html",
+      "title": "Columbus Palumbus | Patricia Lustre",
+      "h1": [
+        "Columbus Palumbus"
+      ],
+      "description": "Columbus Palumbus, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/discretion/index.html",
+      "title": "Discrétion | Patricia Lustre",
+      "h1": [
+        "Discrétion"
+      ],
+      "description": "Discrétion, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/entre-force-et-douceur/index.html",
+      "title": "Entre force et douceur | Patricia Lustre",
+      "h1": [
+        "Entre force et douceur"
+      ],
+      "description": "Entre force et douceur, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/equinoxe/index.html",
+      "title": "Equinoxe | Patricia Lustre",
+      "h1": [
+        "Equinoxe"
+      ],
+      "description": "Equinoxe, huile sur toile de lin, 120 × 120 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/fierte/index.html",
+      "title": "Fierté | Patricia Lustre",
+      "h1": [
+        "Fierté"
+      ],
+      "description": "Fierté, huile sur toile de lin naturel, 65 × 54 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/force-silencieuse/index.html",
+      "title": "Force silencieuse | Patricia Lustre",
+      "h1": [
+        "Force silencieuse"
+      ],
+      "description": "Force silencieuse, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/impulsion/index.html",
+      "title": "Impulsion | Patricia Lustre",
+      "h1": [
+        "Impulsion"
+      ],
+      "description": "Impulsion, huile sur toile de lin naturel, 130 × 97 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/index.html",
+      "title": "Les œuvres · Galerie | Patricia Lustre",
+      "h1": [
+        "À chaque toile,une rencontre."
+      ],
+      "description": "Explorez 40 œuvres de Patricia Lustre. Filtrez les peintures animalières et les œuvres consacrées au raisin et découvrez chaque tableau."
+    },
+    {
+      "path": "oeuvres/lapparition/index.html",
+      "title": "L’apparition | Patricia Lustre",
+      "h1": [
+        "L’apparition"
+      ],
+      "description": "L’apparition, huile sur toile de lin naturel, 81 × 100 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/lappel-du-majestueux/index.html",
+      "title": "L’appel du majestueux | Patricia Lustre",
+      "h1": [
+        "L’appel du majestueux"
+      ],
+      "description": "L’appel du majestueux, huile sur toile de lin, 116 × 81 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/lascension-silencieuse/index.html",
+      "title": "L’ascension silencieuse | Patricia Lustre",
+      "h1": [
+        "L’ascension silencieuse"
+      ],
+      "description": "L’ascension silencieuse, huile sur toile de lin, 130 × 97 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/le-temoin-invisible/index.html",
+      "title": "Le témoin invisible | Patricia Lustre",
+      "h1": [
+        "Le témoin invisible"
+      ],
+      "description": "Le témoin invisible, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/lelue/index.html",
+      "title": "L’Elue | Patricia Lustre",
+      "h1": [
+        "L’Elue"
+      ],
+      "description": "L’Elue, huile sur toile de lin naturel, 130 × 97 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/les-courbes-du-vivant/index.html",
+      "title": "Les courbes du vivant | Patricia Lustre",
+      "h1": [
+        "Les courbes du vivant"
+      ],
+      "description": "Les courbes du vivant, huile sur toile de lin naturel, 146 × 89 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/les-joyaux-du-cep/index.html",
+      "title": "Les joyaux du cep | Patricia Lustre",
+      "h1": [
+        "Les joyaux du cep"
+      ],
+      "description": "Les joyaux du cep, huile sur toile de lin naturel, 120 × 90 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/loeil-de-la-terre/index.html",
+      "title": "L’œil de la terre | Patricia Lustre",
+      "h1": [
+        "L’œil de la terre"
+      ],
+      "description": "L’œil de la terre, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/loeil-de-linstinct/index.html",
+      "title": "L’œil de l’instinct | Patricia Lustre",
+      "h1": [
+        "L’œil de l’instinct"
+      ],
+      "description": "L’œil de l’instinct, huile sur toile de lin, 120 × 120 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/loeil-de-lynx/index.html",
+      "title": "L’œil de lynx | Patricia Lustre",
+      "h1": [
+        "L’œil de lynx"
+      ],
+      "description": "L’œil de lynx, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/loeil-du-predateur/index.html",
+      "title": "L’œil du prédateur | Patricia Lustre",
+      "h1": [
+        "L’œil du prédateur"
+      ],
+      "description": "L’œil du prédateur, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/loeil-du-silence/index.html",
+      "title": "L’œil du silence | Patricia Lustre",
+      "h1": [
+        "L’œil du silence"
+      ],
+      "description": "L’œil du silence, huile sur toile de lin, 130 × 97 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/loeil-sauvage/index.html",
+      "title": "L’œil sauvage | Patricia Lustre",
+      "h1": [
+        "L’œil sauvage"
+      ],
+      "description": "L’œil sauvage, huile sur toile de lin naturel, 73 × 60 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/lumiere-de-vigne/index.html",
+      "title": "Lumière de vigne | Patricia Lustre",
+      "h1": [
+        "Lumière de vigne"
+      ],
+      "description": "Lumière de vigne, huile sur toile de lin naturel, 40 × 120 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/palette-naturelle/index.html",
+      "title": "Palette naturelle | Patricia Lustre",
+      "h1": [
+        "Palette naturelle"
+      ],
+      "description": "Palette naturelle, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/patience/index.html",
+      "title": "Patience | Patricia Lustre",
+      "h1": [
+        "Patience"
+      ],
+      "description": "Patience, huile sur toile de lin naturel, 81 × 60 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/petit-prince/index.html",
+      "title": "Petit prince | Patricia Lustre",
+      "h1": [
+        "Petit prince"
+      ],
+      "description": "Petit prince, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/predateur/index.html",
+      "title": "Prédateur | Patricia Lustre",
+      "h1": [
+        "Prédateur"
+      ],
+      "description": "Prédateur, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/predation/index.html",
+      "title": "Prédation | Patricia Lustre",
+      "h1": [
+        "Prédation"
+      ],
+      "description": "Prédation, huile sur toile de lin naturel, 81 × 130 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/reflets-dhorizon/index.html",
+      "title": "Reflets d’horizon | Patricia Lustre",
+      "h1": [
+        "Reflets d’horizon"
+      ],
+      "description": "Reflets d’horizon, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/regard-daltitude/index.html",
+      "title": "Regard d’altitude | Patricia Lustre",
+      "h1": [
+        "Regard d’altitude"
+      ],
+      "description": "Regard d’altitude, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/regard-de-feu/index.html",
+      "title": "Regard de feu | Patricia Lustre",
+      "h1": [
+        "Regard de feu"
+      ],
+      "description": "Regard de feu, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/vendange-en-lumiere/index.html",
+      "title": "Vendange en lumière | Patricia Lustre",
+      "h1": [
+        "Vendange en lumière"
+      ],
+      "description": "Vendange en lumière, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/veraison/index.html",
+      "title": "Véraison | Patricia Lustre",
+      "h1": [
+        "Véraison"
+      ],
+      "description": "Véraison, huile sur toile de lin naturel, 130 × 97 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/vigilance/index.html",
+      "title": "Vigilance | Patricia Lustre",
+      "h1": [
+        "Vigilance"
+      ],
+      "description": "Vigilance, huile sur toile de lin naturel, 120 × 120 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "oeuvres/vision-nocturne/index.html",
+      "title": "Vision nocturne | Patricia Lustre",
+      "h1": [
+        "Vision nocturne"
+      ],
+      "description": "Vision nocturne, huile sur papier, 24 × 30 cm. Une œuvre originale de Patricia Lustre à découvrir en détail."
+    },
+    {
+      "path": "qa/index.html",
+      "title": "Contrôle responsive",
+      "h1": [],
+      "description": ""
+    },
+    {
+      "path": "univers/index.html",
+      "title": "Les univers artistiques | Patricia Lustre",
+      "h1": [
+        "Une nature.Mille présences."
+      ],
+      "description": "Les deux univers de Patricia Lustre : la peinture animalière et les détails du raisin, réunis par une attention à la lumière et au vivant."
+    },
+    {
+      "path": "univers/regards-animaliers/index.html",
+      "title": "Regards animaliers | Patricia Lustre",
+      "h1": [
+        "Regardsanimaliers."
+      ],
+      "description": "Les yeux racontent ce que les mots ne saisissent pas. Une présence, une force, parfois une douceur. Chaque toile invite à regarder l’animal autrement."
+    },
+    {
+      "path": "univers/vigne-et-lumiere/index.html",
+      "title": "Vigne & lumière | Patricia Lustre",
+      "h1": [
+        "Vigne &lumière."
+      ],
+      "description": "Tout commence dans les vignes du Jura. Un reflet traverse la peau du fruit, une couleur change, une grappe devient un paysage. L’huile en révèle chaque nuance."
+    }
+  ],
+  "nonProductionFiles": [
+    "qa/index.html"
+  ],
+  "qaOnlyFindings": [
+    {
+      "type": "h1_count",
+      "page": "qa/index.html",
+      "count": 0
+    },
+    {
+      "type": "missing_description",
+      "page": "qa/index.html"
+    }
+  ]
+}
