@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-28",
+  "version": "V9",
+  "status": "passed-before-publication",
+  "baseline": "V7 restored before the V9 changes; rejected V8 painting sequence removed",
+  "build": "npm run build: 54 content pages, 40 artwork pages, guide corpus with 40 artwork readings, six compiled interaction bundles",
+  "automated": {
+    "guide_functional_checks": 22,
+    "favorites_storage_checks": 7,
+    "specific_artwork_readings_checked_in_memory": 40,
+    "git_diff_check": "passed",
+    "html_documents_excluding_qa_harness": 56,
+    "internal_links": 2869,
+    "internal_anchors": 172,
+    "html_local_media_references": 1942,
+    "embedded_catalog_image_references": 1640,
+    "valid_json_blocks": 153,
+    "h1": "one per page",
+    "titles_and_descriptions": "present and unique except the two 404 aliases",
+    "duplicate_html_attributes": 0,
+    "v8_references_in_html": 0
+  },
+  "visual_environment": {
+    "browser": "Chrome cloud browser, local managed preview",
+    "desktop_viewport": "1363 x 936",
+    "mobile_method": "Same-origin iframe at 390 x 844 and 360 x 640; desktop scrollbars reduce the inner CSS width",
+    "physical_device_test": false
+  },
+  "observed": [
+    "Desktop opening shows the authentic painted feline eyes, then the complete uncropped painting and cartel while scrolling",
+    "Mobile opening fills the stage without a white top gap; completed reveal separates painting, cartel and bottom navigation",
+    "Short mobile viewport uses the static composition",
+    "Mobile has no top menu and keeps five bottom navigation destinations",
+    "Artwork page, full-screen viewer, next work and scrollable notice work on desktop and the short mobile viewport",
+    "Saving Petit prince in the viewer updates the mobile favorites count",
+    "Opening the guide from the viewer uses the displayed artwork rather than the underlying page",
+    "Closing the guide restores focus and its expanded state",
+    "Mobile menu resumes the last viewed painting",
+    "Manual reduced-motion mode restores a readable static opening and persists across navigation",
+    "Artwork contact link preselects the correct work, message, thumbnail, format and return link",
+    "No Site JavaScript errors observed; one unrelated browser extension metadata error was excluded"
+  ],
+  "media": {
+    "authentic_sources": "research/curation-v9.json",
+    "artist_video_or_voice_available": false,
+    "fabricated_artist_media": false
+  },
+  "limitations": [
+    "Native share sheets, installation prompts and actual touch gestures were not exercised on a physical phone",
+    "Cross-document transitions are progressive and depend on browser support"
+  ],
+  "delivery_cleanup": "Temporary __gallery-qa.html removed before final build and packaging"
+}

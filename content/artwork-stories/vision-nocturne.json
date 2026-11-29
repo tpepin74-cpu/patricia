@@ -1,0 +1,27 @@
+{
+  "slug": "vision-nocturne",
+  "kicker": "Le cercle et l’éclat",
+  "deck": "L’œil orange d’un rapace nocturne domine un entrelacs de plumes brunes et crème. À côté, le bec sombre introduit une autre courbe. Le portrait transforme un fragment de visage en un monde de directions et de lumière.",
+  "statement": "Un cercle lumineux organise toute la densité du plumage.",
+  "reading_title": "Autour d’un centre incandescent",
+  "reading": [
+    "La rondeur de l’œil s’impose d’abord. Son iris orange entoure une pupille noire, ponctuée de petits reflets clairs. Autour de ce centre, le plumage change de direction en nappes serrées. Les marques fines décrivent un volume plus complexe qu’un simple disque : elles se resserrent près de la paupière, puis s’étirent vers le bord du visage. La précision garde ainsi une sensation de mouvement intérieur.",
+    "Le bec, à gauche, descend en une courbe brillante. Sa matière presque lisse contraste avec la profusion de petites lignes voisines. L’image est intensément rapprochée, mais conserve plusieurs foyers : la couleur de l’œil, le noir du bec et les passages crème du plumage. Le titre évoque la nuit sans que celle-ci soit représentée comme un paysage. C’est la présence du regard qui porte cette résonance."
+  ],
+  "details": [
+    {"title": "L’orange et le noir", "text": "La limite entre l’iris et la pupille forme un cercle très lisible, tandis que le contour extérieur se mêle davantage aux plumes. De petits reflets blancs ponctuent le noir et donnent à l’œil une sensation de profondeur. L’orange devient d’autant plus intense qu’il est entouré d’une gamme retenue de bruns, de gris et de crème.", "focus": [58, 29], "zoom": 1.9},
+    {"title": "La courbe du bec", "text": "Le bec descend comme une forme sombre, légèrement brillante, entre les plumes claires. Quelques reflets étroits en indiquent la courbure. À proximité, les traits du plumage se multiplient et changent de sens. Le contraste ne repose donc pas seulement sur la couleur : il confronte une surface continue à une matière fragmentée, patiemment rendue dans ses variations visibles.", "focus": [14, 65], "zoom": 1.8}
+  ],
+  "process_title": "Articuler le calme et la densité",
+  "process": [
+    {"label": "Observer", "title": "Suivre le sens des plumes", "text": "L’observation du vivant, au cœur du travail de Patricia Lustre, prend ici la forme d’une attention aux directions. Les plumes ne sont pas réparties uniformément : leurs orientations construisent le relief autour de l’œil. Ce détail relie la richesse du plumage à la structure générale du visage."},
+    {"label": "Composer", "title": "Décaler le point central", "text": "Dans le format de 24 × 30 cm, l’œil occupe la partie haute, décalé vers la droite. Le bec sombre lui répond sur la gauche. Cette disposition donne de l’espace au plumage sous le regard et évite que toute la composition se réduise à une cible parfaitement centrée."},
+    {"label": "Peindre", "title": "Préserver la lisibilité", "text": "L’huile sur papier juxtapose une grande densité de petites marques et quelques formes immédiatement reconnaissables. Le cercle de l’œil et la courbe du bec restent lisibles à distance. En s’approchant, les bruns et les crèmes révèlent une multitude de passages qui différencient les zones du plumage."}
+  ],
+  "context_title": "La nuit comme évocation",
+  "context": ["Vision nocturne ne décrit ni un vol ni une chasse nocturne. Le titre ouvre un imaginaire que le portrait laisse volontairement sans scène précise. Cette réserve donne toute son importance à la rencontre : nous regardons un œil et une matière de plumes avant de construire un récit. Dans l’univers animalier de Patricia Lustre, cette concentration sur le visage permet d’approcher une présence tout en gardant une part d’étrangeté et de distance."],
+  "palette": [{"name": "Orange de l’iris", "hex": "#D39312"}, {"name": "Crème des plumes", "hex": "#B9B39B"}, {"name": "Noir du bec", "hex": "#151C20"}],
+  "related": ["regard-de-feu", "columbus-palumbus"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : rapace nocturne en très gros plan, un œil orange et rond, bec noir à gauche, plumage brun et crème ; pas de paysage nocturne."
+}

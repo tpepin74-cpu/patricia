@@ -1,0 +1,27 @@
+{
+  "slug": "predation",
+  "kicker": "La force des gris",
+  "deck": "Un œil pâle, une narine, quelques moustaches : le visage du félin se dévoile par fragments dans une gamme presque monochrome. L’ampleur du cadrage donne aux nuances les plus fines une présence saisissante.",
+  "statement": "La tension naît de ce que le cadre retient.",
+  "reading_title": "Un portrait au bord de l’apparition",
+  "reading": [
+    "Une seule moitié du visage est offerte au regard. L’œil occupe la partie haute ; le nez arrive par le bord droit et les moustaches traversent la zone inférieure. Le cadre ne permet pas de reconstituer immédiatement une tête entière. Il organise plutôt une succession de rencontres avec des matières : le brillant de l’œil, la densité du pelage, la surface sombre de la narine et les filaments clairs.",
+    "La gamme presque grise retire à la couleur son pouvoir de reconnaissance immédiate. L’attention se déplace vers les valeurs et les directions des poils. Des passages doux donnent du relief à la joue ; des lignes plus nettes définissent la paupière et le museau. Malgré son titre, l’œuvre ne représente aucune capture. La tension demeure contenue dans la proximité d’un regard et dans la part du visage laissée hors champ."
+  ],
+  "details": [
+    {"title": "L’œil pâle dans l’ombre", "text": "Le contour noir de la paupière entoure un iris très clair. Un petit reflet blanc y introduit une forme irrégulière dont l’origine reste indéterminée. Autour, les poils s’orientent en courbes serrées. L’œil possède ainsi deux qualités simultanées : il paraît profondément inscrit dans le visage et se détache comme une zone lumineuse presque autonome dans la composition.", "focus": [46, 18], "zoom": 1.9},
+    {"title": "La finesse des moustaches", "text": "En bas, de longues lignes blanches se détachent sur des gris plus sombres. Elles passent devant la masse de la joue et laissent entre elles de grands intervalles. Leur finesse répond à la densité du pelage voisin. Ce simple écart de rythme donne une sensation d’espace : les moustaches semblent quitter le visage et avancer vers le spectateur.", "focus": [39, 83], "zoom": 1.7}
+  ],
+  "process_title": "Faire parler les valeurs",
+  "process": [
+    {"label": "Observer", "title": "Voir au-delà de la couleur", "text": "La précision du regard animalier peut s’exercer dans une gamme très restreinte. Ici, la différence entre une zone claire et une zone sombre devient aussi importante que le dessin d’un contour. Le pelage, l’œil et les moustaches restent distincts grâce à leurs structures et à leur manière de recevoir la lumière."},
+    {"label": "Composer", "title": "Retenir une partie du visage", "text": "Le format de 81 × 130 cm donne de l’ampleur à un cadrage fragmentaire. L’œil en haut et le museau sur le côté dessinent une diagonale intérieure. Le visage continue hors du tableau : cette coupe contribue à l’intensité du portrait sans nécessiter de décor ni d’action visible."},
+    {"label": "Peindre", "title": "Construire la douceur par écarts", "text": "Cette huile sur toile de lin naturel multiplie les passages entre gris clairs, gris moyens et noirs. Les transitions du pelage sont plus douces que les limites de la paupière ou de la narine. Le rendu dépend de cette hiérarchie, qui distingue le volume, le détail et la profondeur."}
+  ],
+  "context_title": "Un titre qui laisse l’image ouverte",
+  "context": ["Prédation nomme une relation du vivant, mais le tableau s’arrête avant toute scène qui l’illustrerait. Cette distance entre le mot et l’image mérite d’être conservée. Nous pouvons ressentir une force ou une vigilance sans attribuer à l’animal une action précise. Dans la série des regards de Patricia Lustre, cette œuvre se distingue par sa retenue chromatique et par la manière dont l’absence de couleur vive intensifie l’attention aux surfaces."],
+  "palette": [{"name": "Gris argent", "hex": "#AAA9A2"}, {"name": "Graphite", "hex": "#373B38"}, {"name": "Blanc crayeux", "hex": "#DDDCD0"}],
+  "related": ["predateur", "loeil-du-silence"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : moitié de visage de félin en gris, un œil clair en haut, nez à droite, moustaches en bas. Pas de scène de chasse ; espèce non affirmée."
+}

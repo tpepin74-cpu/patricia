@@ -1,0 +1,76 @@
+{
+  "slug": "veraison",
+  "kicker": "Sous la peau du fruit",
+  "deck": "De grands grains clairs entourent un fragment de feuille sèche et une tige courbe. Véraison rapproche le regard jusqu’à faire de la peau du raisin un véritable paysage de lumière.",
+  "statement": "La lumière rend visible ce que la peau retient.",
+  "reading_title": "Une proximité qui change l’échelle",
+  "reading": [
+    "Véraison donne aux raisins une ampleur inhabituelle. Les grains occupent presque tout le champ et se prolongent au-delà du cadre. Leurs nuances vont du jaune chaud à un vert légèrement grisé. À cette douceur répond une feuille brune repliée, dont les angles traversent le centre. Une tige plus épaisse arrive par le haut à droite et décrit un arc. Ces lignes interrompent la répétition des rondeurs et organisent la profondeur.",
+    "Les petites taches, les marques brunes et les reflets ne viennent pas corriger une forme idéale : ils font la présence de ces fruits. La lumière semble parfois pénétrer leur enveloppe ; ailleurs, elle se pose en un éclat sur la surface. Le format de 130 × 97 cm transforme cette observation intime en rencontre à l’échelle du corps. Le visiteur passe de la reconnaissance immédiate à l’exploration d’un détail presque autonome."
+  ],
+  "details": [
+    {
+      "title": "Une peau marquée par la lumière",
+      "text": "Le grain situé dans la partie supérieure gauche montre un centre nuancé et quelques marques plus sombres. Des passages de jaune, de vert et de brun donnent une profondeur à sa surface claire. Ces écarts évitent l’effet d’une sphère parfaite : la forme garde quelque chose de particulier, d’irrégulier, qui retient longtemps le regard.",
+      "focus": [
+        26,
+        29
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "La feuille au cœur des rondeurs",
+      "text": "Au centre, les plis bruns de la feuille introduisent des arêtes et des ombres plus nettes. La tige courbe passe à proximité et relie cette zone aux fruits voisins. Le contraste est aussi tactile : les raisins paraissent lisses, tandis que le végétal replié suggère une matière plus sèche et plus cassante.",
+      "focus": [
+        54,
+        58
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Du détail photographié à la présence peinte",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "S’approcher du fruit",
+      "text": "Patricia évoque dans son entretien ses photographies de détails dans les vignes. Véraison se prête à cette lecture de proximité : les infimes accidents de surface prennent une importance comparable à celle du grain entier, sans perdre leur lien avec l’ensemble."
+    },
+    {
+      "label": "Composer",
+      "title": "Croiser courbes et plis",
+      "text": "La répétition des fruits pourrait fermer l’image sur elle-même. La tige et la feuille y ouvrent un chemin plus anguleux. Leur position centrale fait circuler le regard, puis le ramène vers les volumes clairs qui les entourent."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire dialoguer deux surfaces",
+      "text": "L’œuvre est réalisée à l’huile sur toile de lin naturel. Le fond neutre demeure perceptible dans les intervalles. Il met en regard le support réel et les textures représentées : une peau de fruit, une tige, les replis d’une feuille."
+    }
+  ],
+  "context_title": "Un changement d’échelle dans la série",
+  "context": [
+    "Véraison partage avec Les courbes du vivant l’attention portée aux raisins clairs et aux formes végétales qui les soutiennent. La première composition déploie les fruits sur un champ large ; la seconde les conduit dans une montée verticale. Les regarder ensemble permet de sentir combien le format transforme une même famille de sujets. La peinture ne montre pas seulement un détail : elle choisit l’espace dans lequel nous allons le rencontrer."
+  ],
+  "palette": [
+    {
+      "name": "Jaune de peau",
+      "hex": "#C5B16A"
+    },
+    {
+      "name": "Vert grisé",
+      "hex": "#989A68"
+    },
+    {
+      "name": "Brun de feuille",
+      "hex": "#8B6146"
+    }
+  ],
+  "related": [
+    "les-courbes-du-vivant",
+    "lumiere-de-vigne"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ],
+  "visual_notes": "Image locale inspectée : macro de raisins clairs, feuille brune repliée au centre, tige courbe venant du haut à droite, petites marques brunes sur les fruits. Pas de cépage ni état de maturité exact affirmé."
+}

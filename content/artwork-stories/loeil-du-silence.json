@@ -1,0 +1,76 @@
+{
+  "slug": "loeil-du-silence",
+  "kicker": "La peau comme paysage",
+  "deck": "L’œil de l’éléphant affleure dans un réseau de plis. Les gris, les creux et les reliefs composent un paysage rapproché où le regard devient une ouverture discrète, presque abritée par la matière.",
+  "statement": "Un regard discret donne une échelle à toute la peau.",
+  "reading_title": "Une géographie autour de l’œil",
+  "reading": [
+    "La surface est presque entièrement occupée par la peau de l’éléphant. Des plis larges croisent des stries plus fines ; certaines zones semblent granuleuses, d’autres s’étirent en volumes souples. L’œil apparaît dans la moitié droite, au cœur de cette topographie. Sa présence est d’autant plus forte qu’elle reste contenue : il ne domine pas la matière par la couleur, mais par son ouverture sombre et son éclat discret.",
+    "La gamme resserrée des gris déplace l’attention vers les valeurs et les rythmes. Une arête claire fait avancer un pli, un creux noir l’enfonce, une série de petites rides conduit vers la paupière. Le grand format donne à ces détails une ampleur inhabituelle. Ce qui pourrait tenir dans un fragment de visage devient un espace à parcourir, où la reconnaissance de l’animal et la contemplation de la surface se répondent."
+  ],
+  "details": [
+    {
+      "title": "Sous l’abri de la paupière",
+      "text": "La paupière forme une succession de bourrelets au-dessus de l’œil. Les cils prolongent cette limite en traits fins, presque fragiles à côté des volumes de peau. Le regard se tient dans cet abri sombre. Sa petitesse relative fait ressentir la différence d’échelle entre la sensibilité de l’œil et la masse du visage.",
+      "focus": [
+        65,
+        38
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Des plis qui se croisent",
+      "text": "À gauche et sous le regard, le réseau des rides devient plus serré. Les lignes changent d’épaisseur, se divisent, se rejoignent. L’intérêt du détail tient à cette irrégularité : la peau ne ressemble jamais à un motif répété mécaniquement. Chaque interruption fait varier la lumière et maintient l’impression d’une surface vivante.",
+      "focus": [
+        31,
+        66
+      ],
+      "zoom": 1.9
+    }
+  ],
+  "process_title": "Faire apparaître un relief sans le sculpter",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Distinguer les échelles",
+      "text": "Le portrait réunit des plis très larges, de fines stries et des cils presque filaires. Les regarder séparément permet de comprendre la richesse de la surface. Leur réunion autour d’un seul œil donne au détail sa cohérence et évite qu’il devienne une texture abstraite."
+    },
+    {
+      "label": "Composer",
+      "title": "Décentrer le regard",
+      "text": "L’œil n’est pas installé au milieu du tableau. Son décalage laisse une grande place au parcours de la peau, notamment sur la gauche. La composition fait donc durer la rencontre : l’identification du regard se prolonge dans les lignes qui l’entourent."
+    },
+    {
+      "label": "Peindre",
+      "title": "Accorder les valeurs",
+      "text": "Cette huile sur toile de lin mesure 130 × 97 cm. Dans la reproduction, le relief repose sur les écarts entre les gris, du presque blanc au noir profond. Le pinceau fait coexister ces valeurs sur une surface plane, et le regard du visiteur en reconstitue les volumes."
+    }
+  ],
+  "context_title": "Une autre forme de monumentalité",
+  "context": [
+    "L’animal entier n’apparaît jamais, pourtant l’œuvre conserve une impression d’ampleur. Elle la trouve dans le rapport entre un fragment du corps et la taille de la toile. Le titre invite à entendre ce retrait comme un silence. L’œil de la terre, autre regard d’éléphant peint sur papier, propose un rapprochement fécond : le même motif y change de température colorée et d’échelle de rencontre."
+  ],
+  "palette": [
+    {
+      "name": "Gris argent",
+      "hex": "#B8B5AD"
+    },
+    {
+      "name": "Gris de peau",
+      "hex": "#77756F"
+    },
+    {
+      "name": "Ombre profonde",
+      "hex": "#292925"
+    }
+  ],
+  "related": [
+    "loeil-de-la-terre",
+    "regard-daltitude"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Image locale inspectée : gros plan horizontal de peau d’éléphant en gris, œil dans moitié droite, nombreuses rides. HD disponible dans exhibition.py."
+}

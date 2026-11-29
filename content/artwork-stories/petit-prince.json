@@ -1,0 +1,76 @@
+{
+  "slug": "petit-prince",
+  "kicker": "Une noblesse sans apparat",
+  "deck": "Une moitié de visage, une grande oreille claire et l’amorce des bois émergent du noir. Le chevreuil impose une présence délicate, tenue par l’éclat de l’œil et la précision du pelage.",
+  "statement": "Le noir donne toute sa place à la délicatesse.",
+  "reading_title": "Un visage confié au noir",
+  "reading": [
+    "Le visage du chevreuil est coupé par le bord droit. Il nous manque une partie de la tête, mais l’oreille lumineuse, l’œil sombre et le nez brillant suffisent à installer une présence complète. Le vaste espace noir à gauche n’est pas un simple retrait : il donne du poids à chaque contour. Quelques poils clairs sur la joue deviennent ainsi des événements visuels à part entière.",
+    "La grande oreille apporte au portrait une douceur particulière. Ses longs poils pâles s’organisent en courbes autour d’une cavité rosée, tandis que le front associe des touches plus courtes et plus serrées. Les bois introduisent encore une autre texture, plus irrégulière. Ce voisinage de matières enrichit le fragment. L’animal ne se résume pas à son regard ; il apparaît comme un ensemble de sensibilités visuellement distinctes."
+  ],
+  "details": [
+    {
+      "title": "Un éclat dans l’œil sombre",
+      "text": "L’œil se confond presque avec le fond par sa couleur, mais son contour et son reflet l’en séparent nettement. Une ligne claire accompagne sa courbe ; une lumière plus large occupe sa partie haute. La profondeur ne vient donc pas d’un iris coloré. Elle se construit par quelques différences de brillance au milieu des noirs.",
+      "focus": [
+        65,
+        53
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "L’oreille comme volume de lumière",
+      "text": "Dans l’oreille, les poils clairs se déploient en séries de courbes. Des bruns rosés restent visibles entre eux et donnent une profondeur à cette forme très lumineuse. Le contour extérieur demeure fin, parfois interrompu par des filaments. Cette précision fait sentir une matière souple, dont la légèreté contraste avec les bois plus denses, proches du bord supérieur.",
+      "focus": [
+        42,
+        21
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Faire exister une présence incomplète",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Distinguer trois textures",
+      "text": "Le pelage du front, les poils de l’oreille et les bois ne répondent pas à la lumière de la même façon. Le portrait rend ces différences lisibles à très courte distance. Cette attention aux matières permet de reconnaître l’animal malgré le cadrage qui retranche une partie de sa tête."
+    },
+    {
+      "label": "Composer",
+      "title": "Donner une fonction au vide",
+      "text": "La zone sombre à gauche amplifie le dessin du visage. Elle laisse respirer l’oreille, puis accompagne la descente vers l’œil et le museau. Le fragment ne paraît pas accidentel : il installe une proximité et invite le regard à compléter mentalement ce que l’image ne montre pas."
+    },
+    {
+      "label": "Peindre",
+      "title": "Nuancer les blancs",
+      "text": "Cette huile sur papier de 24 × 30 cm distingue les blancs de l’oreille, ceux du visage et les éclats du nez. Les zones claires ne jouent pas toutes le même rôle : certaines décrivent le pelage, d’autres indiquent une surface brillante ou précisent un bord."
+    }
+  ],
+  "context_title": "Un titre comme inflexion du regard",
+  "context": [
+    "Petit prince propose une tonalité affective, sans donner d’information certaine sur l’âge de l’animal. Les bois sont bien visibles dans la peinture. Le titre peut plutôt se lire comme une manière de reconnaître une dignité à cette présence fragile dans le cadre. Par rapport à L’apparition, où le chevreuil se montre frontalement, cette œuvre mise sur le fragment et sur l’espace sombre pour rendre la rencontre plus intime."
+  ],
+  "palette": [
+    {
+      "name": "Ivoire de l’oreille",
+      "hex": "#D9CEAB"
+    },
+    {
+      "name": "Fauve clair",
+      "hex": "#A67B4C"
+    },
+    {
+      "name": "Noir du fond",
+      "hex": "#10110F"
+    }
+  ],
+  "related": [
+    "lapparition",
+    "regard-daltitude"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Reproduction HD inspectée : chevreuil au visage coupé à droite, œil 65/53, grande oreille claire, bois visibles. Ne pas utiliser faon ni attribuer un âge à partir du titre."
+}

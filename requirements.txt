@@ -1,0 +1,3 @@
+# Python 3.11+ — required by the static site generator.
+Pillow==13.0.0
+# Rebuilding the optional custom font also requires fonttools; see README.md.

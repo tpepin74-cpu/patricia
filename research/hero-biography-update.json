@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-11-29",
+  "scope": "Film de 22 secondes en hero plein écran et intégration du parcours biographique",
+  "site": {
+    "content_pages": 55,
+    "production_html_files": 57,
+    "artworks": 40,
+    "guide_topics": 31,
+    "new_page": "/atelier/",
+    "content_locations": ["/", "/artiste/", "/atelier/", "/univers/", "/oeuvres/", "/acquerir/", "/informations/", "guide de galerie"]
+  },
+  "film": {
+    "source_file": "/workspace/scratch/86247da6d70e/film-delivery/Patricia-Lustre-Hero-22s.mp4",
+    "provenance": "Montage créé pour le projet à partir de séquences animées avec Runway et des reproductions originales de Vigilance et Véraison ; ne constitue pas un reportage tourné dans l’atelier.",
+    "duration_seconds": 22,
+    "frames_per_second": 24,
+    "audio_streams": 0,
+    "codec": "H.264",
+    "faststart": true,
+    "desktop": {"path": "dist/assets/video/patricia-hero-22s.mp4", "width": 1920, "height": 1080, "bytes": 7613477},
+    "portrait": {"path": "dist/assets/video/patricia-hero-22s-mobile.mp4", "width": 720, "height": 1280, "bytes": 3816558},
+    "posters": [
+      {"path": "dist/assets/video/patricia-hero-poster.webp", "bytes": 33984},
+      {"path": "dist/assets/video/patricia-hero-poster-mobile.webp", "bytes": 15726}
+    ],
+    "behavior": ["signature monumentale centrée Patricia Lustre / ARTISTE PEINTRE / Peintures originales à l’huile, sans ombre ni voile, lettrage noir de 16,125 à 21,25 s et blanc ailleurs, avec flèche de défilement en bas", "lecture muette en boucle", "sélection selon l’orientation", "pause hors écran et dans un onglet masqué", "affiche de repli", "préférence de mouvement réduit", "défilement natif vers #creation"]
+  },
+  "biography_sources": [
+    {
+      "title": "Jura. L’invitée de la rédaction : Patricia Lustre",
+      "author": "Odile Rigaud",
+      "publication": "Hebdo39",
+      "published_at": "2025-01-07",
+      "url": "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+    },
+    {"title": "Édition 2027 – Patricia Lustre", "publication": "Festival Inter’Nature du Haut-Jura", "url": "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"},
+    {"title": "Patricia LUSTRE, artiste peintre certifiée", "publication": "i-CAC", "url": "https://www.i-cac.fr/artiste/lustre-patricia.html"}
+  ],
+  "editorial_checks": [
+    "Le déclic de 2024 est la fresque de la Percée du Vin Jaune et l’accueil des habitants ; aucune première exposition n’est inventée.",
+    "L’initiation à la soie par la grand-mère et l’huile à 15 ans sont documentées ; aucune identité ou profession familiale n’est ajoutée.",
+    "La réduction de l’activité en crèche reste un fait rapporté dans l’entretien de janvier 2025, pas un emploi du temps actuel.",
+    "Lin naturel pour les grands formats et papier adapté à l’huile pour les petits formats sont distingués.",
+    "Chrome représente des raisins ; le défi automobile évoqué par Hebdo39 n’a pas de titre identifié.",
+    "Le coup de cœur FINA 2027 demeure une annonce ; aucune garantie de prix, de revente ou de durabilité absolue n’est ajoutée."
+  ],
+  "validation": {
+    "guide_tests_passed": 28,
+    "favorites_tests_passed": 7,
+    "html_audit": {"production_files_checked": 57, "one_h1_per_page": true, "missing_local_links_anchors_or_assets": 0},
+    "desktop_preview": ["film de 22 secondes en lecture muette", "hero plein écran", "flèche et défilement", "pause hors écran", "navigation et guide après la hero", "réponses grand-mère et fresque dans le guide", "inspection de la page Atelier"],
+    "mobile_preview": {
+      "environment": "viewports de navigateur, pas appareils physiques",
+      "frames": [{"width": 390, "height": 844, "usable_width": 375}, {"width": 360, "height": 800, "usable_width": 345}],
+      "passed": ["film portrait 720×1280 de 22 secondes chargé et en lecture muette", "hero aux hauteurs de 844 et 800 px", "flèche vers le contenu", "pause vidéo hors écran", "barre de navigation inférieure après la hero", "aucun menu supérieur", "pages Atelier et Artiste sans débordement aux deux largeurs", "liens entre les pages Atelier et Artiste fonctionnels"]
+    },
+    "physical_phone_test": "non effectué",
+    "deployment": "à confirmer par le résultat de publication"
+  }
+}

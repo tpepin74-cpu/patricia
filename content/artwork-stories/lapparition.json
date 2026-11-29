@@ -1,0 +1,76 @@
+{
+  "slug": "lapparition",
+  "kicker": "Du fond à la présence",
+  "deck": "Un chevreuil nous fait face. Ses bois s’élèvent dans un espace dépouillé, tandis que le bas du corps se mêle aux tons du fond : la précision du visage rencontre une disparition progressive.",
+  "statement": "Le visage se précise là où le corps s’efface.",
+  "reading_title": "La netteté d’une rencontre fragile",
+  "reading": [
+    "La tête se présente frontalement, encadrée par deux oreilles largement ouvertes et prolongée par des bois élancés. Les yeux et le nez portent les noirs les plus intenses. Cette netteté concentre immédiatement la rencontre dans le visage. Plus bas, le pelage du cou s’allonge, puis ses contours deviennent moins affirmés. L’animal paraît gagner en présence à mesure que le regard remonte depuis la partie inférieure du tableau.",
+    "Le fond reste volontairement peu descriptif. Quelques tiges fines suffisent à introduire un environnement, sans situer la scène dans un lieu reconnaissable. Leurs obliques accompagnent la verticale des bois et du cou. La gamme du lin, des gris clairs et des ocres évite toute rupture spectaculaire. L’apparition s’appuie sur une gradation : de la douceur des marges à la précision presque saisissante des traits du visage."
+  ],
+  "details": [
+    {
+      "title": "Les points sombres du face-à-face",
+      "text": "Les deux yeux et le nez forment trois accents qui organisent le visage. Les reflets clairs leur donnent une brillance distincte de celle du pelage. Autour, les poils courts changent progressivement de direction et dessinent le front, les joues et le museau. Le réalisme se concentre dans ces relations précises entre quelques volumes proches, plutôt que dans une accumulation de détails séparés.",
+      "focus": [
+        54,
+        51
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Les bois comme lignes d’élévation",
+      "text": "Les bois prolongent la tête en deux formes hautes et resserrées. Leurs bases sombres sont ponctuées de petits reliefs clairs ; leurs extrémités s’éclaircissent et se détachent du fond. Cette évolution donne un mouvement ascendant à la composition. Les oreilles, plus larges et plus souples, tempèrent la rigueur de ces verticales en ouvrant le portrait de chaque côté.",
+      "focus": [
+        51,
+        23
+      ],
+      "zoom": 1.7
+    }
+  ],
+  "process_title": "Organiser une apparition par degrés",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Associer visage et silhouette",
+      "text": "Le portrait relie les particularités du visage à la structure générale de la tête. Les yeux, le museau, les oreilles et les bois restent immédiatement lisibles. Le cou apporte une continuité plus souple, qui permet de passer de ces formes précises à une présence moins délimitée."
+    },
+    {
+      "label": "Composer",
+      "title": "Resserrer l’attention au centre",
+      "text": "La frontalité établit un axe stable. Les tiges végétales introduisent de petites obliques autour de lui, tandis que les zones claires du fond allègent les contours inférieurs. Le contraste devient plus fort en remontant vers le visage, ce qui donne au regard du visiteur une progression naturelle."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire dialoguer précision et effacement",
+      "text": "L’œuvre est une huile sur toile de lin naturel de 81 × 100 cm. Le fond et le pelage partagent des tons proches, alors que les traits du visage sont plus contrastés. Cette différence de netteté fait coexister un portrait très défini et des passages plus ouverts."
+    }
+  ],
+  "context_title": "L’apparition comme expérience du regard",
+  "context": [
+    "Le titre peut se comprendre comme un événement visuel : une présence se distingue peu à peu de son environnement. Aucun récit supplémentaire n’est nécessaire pour éprouver cette rencontre. Les parties atténuées donnent davantage de force au visage, et le regard frontal semble interrompre notre propre mouvement. Par rapport au cadrage fragmentaire de Petit prince, cette œuvre offre une figure plus entière, tout en laissant sa limite avec le fond volontairement indécise."
+  ],
+  "palette": [
+    {
+      "name": "Lin grisé",
+      "hex": "#A79D89"
+    },
+    {
+      "name": "Ocre du cou",
+      "hex": "#A97B3F"
+    },
+    {
+      "name": "Noir du museau",
+      "hex": "#151B1C"
+    }
+  ],
+  "related": [
+    "petit-prince",
+    "loeil-de-linstinct"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : photographie de la toile entière avec mur clair périphérique et légère perspective. Chevreuil frontal, bois, tiges espacées, cou aux contours adoucis en bas. Ne pas présenter les marges du mur comme peinture ni attribuer une brume ou un lieu de création."
+}

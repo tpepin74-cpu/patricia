@@ -1,0 +1,76 @@
+{
+  "slug": "au-dela-du-rouge",
+  "kicker": "L’intensité d’un fruit",
+  "deck": "Une grappe rouge se détache sur le lin, traversée par des tiges vertes. L’image révèle moins une couleur unique qu’un passage continu du vermillon lumineux aux ombres presque noires.",
+  "statement": "Le rouge change de profondeur à chaque grain.",
+  "reading_title": "Une couleur, plusieurs intensités",
+  "reading": [
+    "Au delà du rouge place la grappe très près de nous. Certains fruits sont coupés par les bords ; la feuille occupe l’angle supérieur gauche et les tiges traversent le centre comme une petite architecture. Le cadrage refuse la vue distante d’une grappe entière. Il installe le visiteur à l’intérieur d’un réseau de volumes, de creux et de passages lumineux, dans un format carré de 120 × 120 cm.",
+    "Le rouge n’est jamais une surface égale. Il peut devenir orange au bord d’un fruit, rouge sombre dans sa partie centrale, puis presque noir lorsqu’un grain avance devant un autre. En regard, le vert des tiges semble vif et tendu. Le fond de lin calme cette opposition. Sa teinte régulière laisse les fruits prendre leur place sans ajouter de décor ni expliquer leur environnement."
+  ],
+  "details": [
+    {
+      "title": "Une tige au milieu des volumes",
+      "text": "Les tiges vertes se ramifient entre les grains, avec des coudes et de petits renflements. Leur minceur contraste avec la masse des fruits. Elles ne sont pas un simple accessoire botanique : elles organisent la lecture, ouvrent des intervalles et conduisent le regard d’une zone claire vers les parties plus denses de la grappe.",
+      "focus": [
+        43,
+        45
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Le bord qui s’allume",
+      "text": "Sur le côté droit, le fruit rouge présente un bord plus clair que son centre. Ce passage lumineux fait percevoir sa rondeur sans un contour appuyé. Les grains sombres placés plus bas prolongent le contraste : leur opacité apparente donne d’autant plus d’éclat aux rouges qui semblent laisser passer la lumière.",
+      "focus": [
+        79,
+        49
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Construire le relief avec la couleur",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Distinguer les rouges",
+      "text": "Le tableau rend perceptibles des écarts que le mot rouge résume trop vite. La lumière sur un bord, une partie ombrée ou une marque de peau modifient la couleur. Ces différences constituent la matière même de cette lecture rapprochée."
+    },
+    {
+      "label": "Composer",
+      "title": "Ouvrir des passages",
+      "text": "Les tiges et les espaces entre les fruits donnent une respiration au cadrage serré. Leurs diagonales empêchent la composition de devenir un simple empilement. L’œil peut circuler entre la feuille, les grains et les petites plages de fond laissées visibles."
+    },
+    {
+      "label": "Peindre",
+      "title": "Garder le lin présent",
+      "text": "L’œuvre est une huile sur toile de lin. Autour des fruits, la surface neutre conserve une présence discrète. Elle permet de distinguer l’illusion de rondeur peinte et le plan réel du support, deux sensations que le regard peut éprouver successivement."
+    }
+  ],
+  "context_title": "La vigne à très courte distance",
+  "context": [
+    "La démarche de Patricia Lustre accorde une place importante aux détails du raisin. Au delà du rouge en offre une expression particulièrement physique : le grand format et le cadrage rapproché changent notre rapport à un fruit ordinaire. La grappe devient un espace à parcourir. Abondance prolongera cette intensité rouge dans un format étroit, tandis que Les joyaux du cep ouvrira davantage la composition autour des tiges."
+  ],
+  "palette": [
+    {
+      "name": "Rouge carmin",
+      "hex": "#A81D2A"
+    },
+    {
+      "name": "Vert des tiges",
+      "hex": "#A9AE45"
+    },
+    {
+      "name": "Lin brun",
+      "hex": "#95846B"
+    }
+  ],
+  "related": [
+    "abondance",
+    "les-joyaux-du-cep"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ],
+  "visual_notes": "Image locale inspectée : feuille verte en haut à gauche, charpente verte centrale, grains rouges et presque noirs sur fond lin ; bords de la grappe coupés par le cadre."
+}

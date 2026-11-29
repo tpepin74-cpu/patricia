@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-27",
+  "scope": "V5 — ajout du guide de galerie local sans IA, direction V4 conservée",
+  "automated": {
+    "command": "npm run test:guide",
+    "passed": 22,
+    "failed": 0,
+    "coverage": [
+      "53 pages et 40 œuvres présentes dans le corpus",
+      "Reconnaissance des 40 titres, accents, apostrophes et fautes simples",
+      "Contexte, formats, comparaisons et titres ambigus",
+      "Sujets animaliers et formats fondés sur le catalogue",
+      "Progression et fin des trois visites guidées",
+      "Questions suggérées, identité du guide et informations absentes",
+      "Calendrier, dates et horaires documentés",
+      "Réinitialisation et liens internes"
+    ]
+  },
+  "browser": {
+    "preview": "http://127.0.0.1:4173/",
+    "desktop": {
+      "viewport": [1363, 936],
+      "panel": [512, 888],
+      "horizontalOverflow": false,
+      "verified": [
+        "Ouverture depuis le bouton Discuter des œuvres",
+        "Mention Guide de galerie · sans IA",
+        "Question libre Parlez-moi de Vigilance, lecture et carte correctes",
+        "Relance Quel est son format : 120 × 120 cm",
+        "Comparer avec une autre œuvre puis Reflets d’horizon : les deux œuvres sont conservées",
+        "Échap ferme le dialogue, rend le focus au lanceur et remet aria-expanded à false",
+        "Nouvelle conversation efface l’historique et restaure l’accueil",
+        "Parcours du regard : Reflets d’horizon puis Vigilance"
+      ]
+    },
+    "mobile": {
+      "frameWidths": [390, 360],
+      "frameHeight": 851,
+      "panel360": {"width": 360, "height": 851, "clientWidth": 360, "scrollWidth": 360},
+      "verified": [
+        "Panneau plein cadre, textes lisibles, fermeture et champ de saisie visibles",
+        "Question libre sur le lin et réponse thématique avec œuvres liées",
+        "Aucun débordement horizontal du panneau de 360 px",
+        "Bouton Parler de cette œuvre sur la fiche Vigilance",
+        "Accueil contextualisé sur Vigilance et liens vers sa fiche"
+      ],
+      "limitation": "Contrôles responsives dans des cadres navigateur ; clavier virtuel sur appareil physique non testé."
+    },
+    "console": "Les erreurs observées concernent le script de l’extension du navigateur ; aucune erreur applicative observée pendant les scénarios."
+  },
+  "privacy": {
+    "aiService": false,
+    "questionTransmission": false,
+    "persistentConversationStorage": false,
+    "implementation": "Le seul fetch du guide charge le corpus JSON local à la première ouverture. Les réponses sont sélectionnées côté navigateur. Les messages sont insérés avec textContent."
+  },
+  "content": {
+    "pages": 53,
+    "works": 40,
+    "topics": 26,
+    "artworkReadings": 16,
+    "journeys": 3,
+    "policy": "Les commentaires sont présentés comme des lectures possibles. Aucun prix, statut de disponibilité ou propos personnel non documenté n’est attribué à Patricia."
+  }
+}

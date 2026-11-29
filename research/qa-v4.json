@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-27",
+  "version": "V4 — parcours de création",
+  "content_pages": 53,
+  "artworks": 40,
+  "category_counts": {
+    "animal": 28,
+    "vigne": 12
+  },
+  "static_audit": {
+    "local_references_checked": 2992,
+    "missing_targets": 0,
+    "single_h1_per_page": true,
+    "em_inside_headings": 0,
+    "original_images_unchanged": 81
+  },
+  "browser": {
+    "title_font": "Manrope, Arial, sans-serif",
+    "title_style": "normal",
+    "tested_content_widths": [
+      345,
+      375,
+      753,
+      1009,
+      1348
+    ],
+    "horizontal_overflow_in_tested_templates": false,
+    "journey_desktop_steps": [
+      "Observer",
+      "Peindre",
+      "Rencontrer"
+    ],
+    "journey_active_step_and_inert_verified": true,
+    "short_landscape": {
+      "width": 1009,
+      "height": 390,
+      "pinned": false,
+      "hidden_chapters": 0
+    },
+    "reduced_motion": {
+      "pinned": false,
+      "invisible_reveals": 0,
+      "inert_chapters": 0
+    },
+    "gallery": {
+      "vigne_count": 12,
+      "empty_count": 0,
+      "empty_state_visible": true,
+      "reset_count": 40
+    },
+    "lightbox_open_close": true,
+    "mobile_menu_open_escape": true,
+    "contact_work_prefill": "Vigilance",
+    "contact_prepare_mailto": true,
+    "test_email_sent": false,
+    "observed_application_errors": 0
+  },
+  "media": {
+    "authentic_paintings": true,
+    "authentic_studio_portrait": true,
+    "video_integrated": false,
+    "reason": "Candidate source downloads blocked; no video playback claimed."
+  }
+}

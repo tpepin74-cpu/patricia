@@ -1,0 +1,76 @@
+{
+  "slug": "chrome",
+  "kicker": "L’or dans le gris",
+  "deck": "Une grappe se déploie dans des gris argentés et des ombres profondes. Un seul grain jaune, relié à une attache verte, ouvre une brèche lumineuse dans cet équilibre presque monochrome.",
+  "statement": "Un grain doré change la température de toute l’image.",
+  "reading_title": "La couleur devient un événement",
+  "reading": [
+    "Chrome remplit le carré d’un ensemble de raisins agrandis, coupés par plusieurs bords du cadre. Les gris passent d’une clarté presque nacrée à des valeurs sombres, avec des reflets qui font tourner les volumes. Dans la partie inférieure gauche, un grain jaune attire immédiatement le regard. Son attache verte prolonge cette exception colorée et la relie au réseau de tiges, lui-même largement traité dans des nuances retenues.",
+    "Le titre peut inviter à une association avec l’éclat du métal. Pourtant, les surfaces gardent de petites taches, des accidents et une douceur qui appartiennent au fruit. Ce déplacement entre deux sensations fait l’intérêt de la rencontre : la grappe demeure reconnaissable tout en devenant étrangère à son apparence habituelle. Le fond brun du lin réchauffe les intervalles et évite que les gris ne composent un espace entièrement froid."
+  ],
+  "details": [
+    {
+      "title": "L’exception dorée",
+      "text": "En bas à gauche, le fruit jaune possède son propre modelé, ses petits points sombres et une trace brune près du bord supérieur. Le blanc du reflet n’efface pas ces particularités. Sa couleur l’isole du groupe, mais son attache verte maintient une continuité très concrète avec la grappe. L’exception reste liée à l’ensemble.",
+      "focus": [
+        22,
+        73
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Un gris qui garde sa profondeur",
+      "text": "Le gros grain central porte un reflet blanc légèrement décalé. Autour de cette zone claire, le gris s’assombrit progressivement ; le bas devient plus pâle avant de rencontrer l’ombre du fruit voisin. Ces changements rendent la surface bombée sans avoir besoin de couleur vive. Quelques points bruns réintroduisent la singularité organique dans cet aspect argenté.",
+      "focus": [
+        61,
+        39
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Réduire la couleur, enrichir la perception",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "La forme avant la teinte",
+      "text": "Les imperfections restent lisibles malgré la réduction de la palette. Elles empêchent les volumes de devenir abstraits. La proximité du cadrage rejoint l’attention au détail présente dans le travail de Patricia Lustre, où la peau du fruit constitue un véritable sujet de regard."
+    },
+    {
+      "label": "Composer",
+      "title": "Placer une différence",
+      "text": "Le jaune se situe hors du centre, assez bas pour faire circuler l’œil à travers toute la grappe. Les répétitions grises rendent sa présence plus intense. Le brun visible entre les formes assure une transition discrète entre les valeurs froides et ce foyer chaud."
+    },
+    {
+      "label": "Peindre",
+      "title": "Construire les nuances",
+      "text": "Cette huile sur toile de lin naturel mesure 70 × 70 cm. Le jeu de valeurs claires et sombres différencie les fruits malgré leur palette commune. La couleur vive n’occupe qu’une petite partie de l’œuvre, mais elle modifie la lecture de toute la surface."
+    }
+  ],
+  "context_title": "Le raisin entre présence et transformation",
+  "context": [
+    "Chrome appartient au dialogue que la série viticole entretient entre fidélité au motif et liberté de couleur. La matière du raisin reste minutieusement observée, tandis que son apparence générale change. Equinoxe et L’Elue proposent d’autres rapports entre un fruit vivement coloré et un entourage plus retenu. Ces rapprochements permettent de suivre une même question picturale : comment une différence localisée peut-elle donner sa tension à l’ensemble d’un tableau ?"
+  ],
+  "palette": [
+    {
+      "name": "Gris argenté",
+      "hex": "#A5A59B"
+    },
+    {
+      "name": "Gris profond",
+      "hex": "#414747"
+    },
+    {
+      "name": "Jaune doré",
+      "hex": "#E5C34F"
+    }
+  ],
+  "related": [
+    "equinoxe",
+    "lelue"
+  ],
+  "visual_notes": "Image locale inspectée en grand : raisins gris, noirs et argentés ; un seul grain jaune en bas à gauche avec attache verte ; fond de lin brun. Le titre Chrome n’est pas associé à une voiture ni à un matériau métallique réel.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

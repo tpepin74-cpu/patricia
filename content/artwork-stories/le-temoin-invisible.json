@@ -1,0 +1,27 @@
+{
+  "slug": "le-temoin-invisible",
+  "kicker": "Un instant vivant",
+  "deck": "Les oreilles dressées et l’œil doré donnent au lynx une présence attentive. Puis un détail modifie tout le portrait : la langue rose passe sur le museau. Ce geste infime introduit une temporalité dans la pose.",
+  "statement": "Un geste fugitif suffit à ouvrir le temps du portrait.",
+  "reading_title": "L’attention traversée par un geste",
+  "reading": [
+    "Le lynx se tourne vers la gauche, laissant le corps hors du cadre. Ses deux oreilles montent très haut et se terminent par des pinceaux de poils noirs. L’œil clair suit la direction du museau. Sur le fond brun violacé, les blancs et les gris du pelage se détachent nettement, tandis que quelques touches d’ocre réchauffent la joue et la partie basse du cou.",
+    "La langue recourbée devant la truffe change la lecture de cette pose. Son rose vif rompt la gamme mesurée du portrait et introduit un mouvement très bref. L’animal n’est plus seulement une présence qui regarde : il accomplit un geste. Rien ne permet de raconter ce qui le précède ou le suit. Cette petite ouverture temporelle rend le face-à-face plus concret, plus proche d’un instant rencontré que d’une figure figée."
+  ],
+  "details": [
+    {"title": "L’oreille comme silhouette", "text": "Les oreilles associent une grande forme triangulaire à des poils très fins qui en prolongent les bords. Les touffes noires au sommet se détachent sur le fond sombre grâce à de petits écarts de valeur. À l’intérieur, les lignes blanches se croisent et divergent. Ce détail donne une mesure de la finesse du rendu tout en construisant la silhouette reconnaissable du lynx.", "focus": [69, 27], "zoom": 1.6},
+    {"title": "La ponctuation rose", "text": "La langue se replie sur le bord du museau en une courbe rose, avec un creux plus sombre. Autour, les moustaches restent longues, blanches et presque immobiles. Le contraste entre cette surface colorée et le réseau fin des poils crée une petite accélération visuelle. C’est un détail discret par sa taille, mais déterminant pour le caractère singulier de ce portrait.", "focus": [31, 78], "zoom": 1.9}
+  ],
+  "process_title": "Accueillir l’instant dans le détail",
+  "process": [
+    {"label": "Observer", "title": "Reconnaître un moment singulier", "text": "La photographie et l’observation nourrissent la démarche générale de l’artiste. Ce tableau donne à voir un geste fugitif, sans que sa référence précise soit connue. L’œil, les oreilles et la langue composent un instant complexe : plusieurs signes de vie coexistent, sans se résumer à une seule expression."},
+    {"label": "Composer", "title": "Étirer puis ponctuer", "text": "Le format de 24 × 30 cm laisse aux oreilles une place importante au-dessus de l’œil. Leur verticalité équilibre l’avancée du museau vers la gauche. Plus bas, le rose de la langue constitue une petite ponctuation colorée qui fait circuler l’attention entre le sommet et la base du portrait."},
+    {"label": "Peindre", "title": "Différencier les longueurs de poil", "text": "Cette huile sur papier rend visibles les poils courts du museau, les longues mèches des joues et les lignes fines à l’intérieur des oreilles. Le blanc domine sans devenir uniforme. Des gris froids, des noirs et des passages dorés décrivent les changements de direction et l’épaisseur du pelage."}
+  ],
+  "context_title": "Une présence qui garde son mystère",
+  "context": ["Le témoin invisible porte un titre qui laisse une question ouverte : qui regarde qui, et depuis quel endroit ? La peinture ne donne aucun indice de lieu ou de scène observée. Elle offre seulement un profil attentif et un geste passager. Cette réserve s’accorde avec une approche du vivant qui reconnaît sa part d’autonomie. Le lynx peut être décrit avec précision sans que son expérience soit traduite en une histoire humaine."],
+  "palette": [{"name": "Gris du pelage", "hex": "#BEC7C5"}, {"name": "Fond prune", "hex": "#55454C"}, {"name": "Rose de la langue", "hex": "#A52D6A"}],
+  "related": ["loeil-de-lynx", "predateur"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée en détail : lynx de profil gauche, oreilles à pinceaux noirs, iris doré, langue rose sur le museau, fond brun violacé ; pas de récit de chasse."
+}

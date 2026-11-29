@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Patricia Lustre//Expositions//FR
+BEGIN:VEVENT
+UID:animal-art-bruxelles-2027@patricialustre.fr
+DTSTAMP:20261124T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Patricia Lustre - Animal Art Bruxelles
+LOCATION:Bruxelles\, Belgique
+URL:https://animalartbruxelles.com/venir-au-salon-bruxelles
+END:VEVENT
+END:VCALENDAR

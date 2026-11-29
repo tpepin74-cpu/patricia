@@ -1,0 +1,27 @@
+{
+  "slug": "regard-de-feu",
+  "kicker": "Le foyer du regard",
+  "deck": "Un œil de tigre devient le centre d’un paysage de fourrure. L’ambre de l’iris, les blancs éclatants et les noirs profonds concentrent l’attention. Le petit format accueille une rencontre d’une intensité presque monumentale.",
+  "statement": "Toute la lumière semble se rassembler dans un œil.",
+  "reading_title": "L’ambre au cœur des contrastes",
+  "reading": [
+    "Le cadrage exclut presque tout le visage pour retenir un œil et les directions du pelage qui l’entourent. Une grande zone blanche descend du haut, puis rejoint le contour sombre de la paupière. Sous l’œil, les poils orangés reprennent la couleur de l’iris dans une matière différente. Ce système de correspondances rend le regard central sans l’isoler : il demeure pris dans l’organisation vivante du visage.",
+    "L’iris associe des jaunes, des ors et des zones plus sombres. Un reflet pâle traverse sa partie haute et lui donne une profondeur humide. Autour, les poils vont dans plusieurs directions, tantôt serrés, tantôt séparés en lignes claires. Le titre suggère le feu par la couleur et l’intensité, mais aucun élément extérieur n’est nécessaire à cette impression. La tension naît entièrement des rapports entre lumière, texture et cadrage."
+  ],
+  "details": [
+    {"title": "La surface lumineuse de l’iris", "text": "L’ambre n’est pas une plage uniforme. Des variations claires et sombres apparaissent autour de la pupille, tandis qu’un reflet plus froid recouvre une partie de l’œil. Son origine ne peut pas être déterminée à partir de la peinture. Sa présence suffit cependant à distinguer la transparence du regard de l’opacité souple des poils qui l’encadrent.", "focus": [56, 42], "zoom": 2.0},
+    {"title": "L’ivoire, le noir, le fauve", "text": "Sous et autour de l’œil, trois familles de couleurs se rencontrent selon des contours irréguliers. Les poils blancs semblent passer devant les zones sombres ; les orangés se prolongent en lignes fines. Leurs directions font sentir la courbure du visage. Le réalisme se joue dans ces petites ruptures, qui empêchent les grandes bandes de couleur de devenir des aplats.", "focus": [39, 68], "zoom": 1.7}
+  ],
+  "process_title": "Concentrer l’intensité",
+  "process": [
+    {"label": "Observer", "title": "Distinguer le reflet et la matière", "text": "Le regard animal est un motif central pour Patricia Lustre. Cette œuvre en explore une proximité extrême : la surface de l’œil, son contour et les poils voisins deviennent des sujets complémentaires. L’attention se porte autant sur leurs différences de texture que sur la couleur spectaculaire de l’iris."},
+    {"label": "Composer", "title": "Couper pour rapprocher", "text": "Le format de 24 × 30 cm ne contient qu’un fragment de visage. Le cadrage transforme cette limite en force : les bandes blanches et sombres continuent mentalement au-delà des bords, tandis que l’œil reste pleinement présent. Le spectateur reconstitue une tête plus vaste que la surface montrée."},
+    {"label": "Peindre", "title": "Faire coexister deux brillances", "text": "Cette huile sur papier oppose la lumière concentrée de l’iris aux éclats diffus du pelage. Les poils clairs gardent des ombres ; les zones noires gardent des nuances. Ce travail de valeurs permet à l’œil de rayonner sans rompre la continuité de la matière qui l’entoure."}
+  ],
+  "context_title": "Une présence dans le fragment",
+  "context": ["Regard de feu montre combien un portrait peut se resserrer sans perdre sa force de rencontre. L’animal n’est presque plus décrit par sa silhouette ; il devient sensible à travers un seul foyer d’attention. Cette proximité rejoint le rôle que l’artiste accorde aux yeux dans sa peinture animalière. Le titre apporte une résonance poétique à la chaleur de l’ambre, sans imposer de colère, de menace ou d’autre émotion précise à l’animal."],
+  "palette": [{"name": "Ambre de l’iris", "hex": "#D2A333"}, {"name": "Ivoire lumineux", "hex": "#E2E0CB"}, {"name": "Noir profond", "hex": "#171D1C"}],
+  "related": ["vision-nocturne", "loeil-de-linstinct"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : gros plan d’un œil de tigre, iris ambre, reflet clair non identifié, pelage noir, orange et ivoire ; aucun décor de feu."
+}

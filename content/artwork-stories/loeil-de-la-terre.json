@@ -1,0 +1,76 @@
+{
+  "slug": "loeil-de-la-terre",
+  "kicker": "Une peau comme relief",
+  "deck": "Les ocres donnent à la peau de l’éléphant une chaleur presque minérale. Entre les grands plis et les cils légers, l’œil apparaît comme une profondeur protégée au cœur de la matière.",
+  "statement": "La lumière suit les plis et rejoint le regard.",
+  "reading_title": "Un visage devenu paysage",
+  "reading": [
+    "Le cadrage serre la peau au point de faire oublier la silhouette de l’éléphant. À droite, des plis puissants descendent en courbes serrées ; à gauche, une zone plus douce laisse respirer la composition. L’œil occupe leur rencontre. Il est partiellement enveloppé par la paupière, et de longs cils clairs se détachent sur son obscurité. La présence animale se révèle au milieu d’un relief presque abstrait.",
+    "La gamme chaude rapproche le brun de la peau, l’ocre des arêtes et les tons sable des parties éclairées. Cette continuité colorée donne son unité à une surface pourtant très accidentée. Les plis les plus larges orientent d’abord le regard ; les petites cassures retiennent ensuite l’attention. L’image propose deux distances de lecture : reconnaître un éléphant, puis s’attarder sur la géographie singulière de son visage."
+  ],
+  "details": [
+    {
+      "title": "La légèreté des cils",
+      "text": "Les cils forment un petit éventail irrégulier devant l’œil sombre. Leurs lignes fines, presque bleutées par endroits, contrastent avec l’épaisseur apparente de la paupière. Ce changement d’échelle est décisif : un détail fragile suffit à rendre sensible la masse qui l’entoure. Le regard acquiert sa présence par ce dialogue entre finesse et densité.",
+      "focus": [
+        49,
+        30
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "Les arêtes et leurs ombres",
+      "text": "Dans la partie droite, la lumière paraît courir le long des plis. Chaque arête claire est voisine d’un creux brun, parfois presque noir. Ces voisinages construisent un relief sans l’uniformiser. Les directions changent, les sillons se divisent, certaines lignes s’interrompent : la peau conserve une irrégularité vivante, bien éloignée d’un simple motif décoratif.",
+      "focus": [
+        82,
+        62
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Passer de la masse au signe délicat",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Lire une surface complexe",
+      "text": "La peau offre ici des plis de tailles très différentes. Distinguer leurs rythmes permet de comprendre le visage sans en montrer les contours. L’œil n’est pas isolé comme un emblème ; il appartient à un ensemble de volumes qui l’encadrent et le prolongent."
+    },
+    {
+      "label": "Composer",
+      "title": "Équilibrer deux densités",
+      "text": "Une zone relativement souple à gauche répond au réseau serré des rides à droite. Entre elles, le regard joue le rôle d’articulation. Ce déséquilibre maîtrisé donne une direction à l’image : on passe d’une étendue calme à une matière de plus en plus précise."
+    },
+    {
+      "label": "Peindre",
+      "title": "Moduler les tons de terre",
+      "text": "Le catalogue indique une huile sur papier de 24 × 30 cm. La reproduction révèle des variations fines à l’intérieur d’une palette chaude. La profondeur vient de l’écart entre les ombres brunes, les passages ocrés et les traits clairs qui soulignent les reliefs."
+    }
+  ],
+  "context_title": "La terre comme analogie",
+  "context": [
+    "Le titre autorise une lecture minérale : cette peau peut évoquer un sol sillonné, une roche ou une paroi érodée. Il s’agit d’une association suscitée par les formes et les couleurs, sans effacer le sujet vivant. Les cils et l’ouverture de l’œil ramènent constamment à l’animal. À côté de L’œil du silence, plus gris et plus ample, cette œuvre propose une approche chaude, resserrée et intime du même motif."
+  ],
+  "palette": [
+    {
+      "name": "Ocre sable",
+      "hex": "#BC995B"
+    },
+    {
+      "name": "Brun des plis",
+      "hex": "#60452D"
+    },
+    {
+      "name": "Crème lumineux",
+      "hex": "#DFD2AC"
+    }
+  ],
+  "related": [
+    "loeil-du-silence",
+    "reflets-dhorizon"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : œil d’éléphant à 49/30, longs cils clairs orientés à gauche, grands plis ocre à droite, palette chaude. Analogie terrestre présentée comme lecture curatoriale."
+}

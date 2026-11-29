@@ -1,0 +1,76 @@
+{
+  "slug": "loeil-du-predateur",
+  "kicker": "La puissance du cadrage",
+  "deck": "Un seul œil suffit à soutenir le portrait. Le visage du félin entre dans l’image par la droite, tandis qu’une large zone sombre donne aux taches et aux moustaches une intensité graphique.",
+  "statement": "Le regard occupe la place que le cadre lui abandonne.",
+  "reading_title": "Une présence au bord de l’image",
+  "reading": [
+    "Le cadrage tranche dans le visage sans amoindrir sa présence. Une partie du museau et du front se poursuit hors de l’image ; l’œil visible devient le point où se rassemble tout ce qui reste. À gauche, le fond presque noir ménage un silence visuel. Entre cette réserve et le bord droit, le pelage organise une succession dense de courbes, de taches et de plages dorées.",
+    "La peinture joue sur deux lectures simultanées. De loin, le visage s’impose comme une forme claire devant l’obscurité. De près, sa cohérence se décompose en signes : noirs du pelage, accents blancs autour de l’œil, lignes souples des moustaches. Ces dernières traversent plusieurs zones de couleur et relient les fragments du portrait. L’impression de vigilance naît de cette organisation précise, sans qu’il soit nécessaire de raconter une action."
+  ],
+  "details": [
+    {
+      "title": "L’anneau clair du regard",
+      "text": "L’iris doré est contenu par une bordure sombre, elle-même soulignée de poils clairs. Ces cercles et ces interruptions donnent à l’œil sa profondeur. Le petit éclat à la surface du regard agit comme un point d’arrêt : au milieu du motif très animé du pelage, une forme minuscule retient l’attention.",
+      "focus": [
+        73,
+        41
+      ],
+      "zoom": 1.9
+    },
+    {
+      "title": "Les lignes des moustaches",
+      "text": "Sur le bas du visage, les moustaches dessinent de longues courbes blanches. Elles ne suivent pas le rythme des taches ; elles le traversent. Leur finesse fait sentir une autre qualité de matière et d’espace. Le museau paraît ainsi avancer vers le visiteur, malgré le cadrage qui en laisse une partie hors champ.",
+      "focus": [
+        65,
+        78
+      ],
+      "zoom": 1.75
+    }
+  ],
+  "process_title": "Faire tenir une présence dans un fragment",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Choisir ce qui demeure",
+      "text": "Le fragment de visage concentre les indices de reconnaissance : un œil, une oreille, une partie du museau et le dessin du pelage. La lecture du tableau montre combien le choix du cadre peut compter. Tout n’a pas besoin d’être représenté pour que l’animal soit présent."
+    },
+    {
+      "label": "Composer",
+      "title": "Garder une réserve sombre",
+      "text": "La zone noire à gauche constitue un contrepoids au visage détaillé. Elle évite que chaque portion de l’image demande la même attention. Le regard peut revenir de cet espace calme vers l’œil, puis repartir dans le réseau plus complexe des marques du pelage."
+    },
+    {
+      "label": "Peindre",
+      "title": "Articuler masses et traits",
+      "text": "Le catalogue indique une huile sur papier de 24 × 30 cm. À cette échelle, les grandes oppositions de valeur restent essentielles. Les traits fins des moustaches et des poils prennent leur place à l’intérieur de masses déjà lisibles, entre le fond obscur et les zones éclairées du visage."
+    }
+  ],
+  "context_title": "Le portrait comme face-à-face",
+  "context": [
+    "L’œuvre appartient à l’ensemble des regards animaliers, mais choisit une rencontre oblique plutôt qu’une frontalité complète. Son titre laisse attendre la puissance ; la peinture la fait passer par une économie de cadrage. La proximité de l’œil nous place dans une relation attentive avec le félin. Cette lecture peut se prolonger avec L’œil de l’instinct, où les deux yeux et la symétrie du visage construisent un autre face-à-face."
+  ],
+  "palette": [
+    {
+      "name": "Or du pelage",
+      "hex": "#BB8C43"
+    },
+    {
+      "name": "Noir profond",
+      "hex": "#191B1C"
+    },
+    {
+      "name": "Blanc ivoire",
+      "hex": "#E0DDCB"
+    }
+  ],
+  "related": [
+    "loeil-de-linstinct",
+    "predateur"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Image locale inspectée : félin tacheté, un œil doré à droite, fond noir à gauche, longues moustaches blanches. Espèce volontairement non précisée."
+}

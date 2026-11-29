@@ -1,0 +1,76 @@
+{
+  "slug": "les-joyaux-du-cep",
+  "kicker": "Les couleurs en suspens",
+  "deck": "Rouges profonds, bleu sombre et rose lumineux se répartissent entre des tiges vertes. Le lin visible ouvre des intervalles autour des fruits, donnant à cette grappe la présence d’un assemblage précieux et vivant.",
+  "statement": "Les couleurs brillent parce que le vide les laisse respirer.",
+  "reading_title": "Une grappe tenue par ses lignes",
+  "reading": [
+    "Les joyaux du cep ne se présente pas comme un bloc compact. Les grains sont séparés par des passages de lin et par un réseau de tiges vertes qui traverse la toile. Un gros fruit rouge occupe la partie gauche ; un grain bleu sombre pèse plus bas. À droite, le rose jaune d’un raisin plus clair introduit une transparence différente. Chaque couleur dispose d’assez d’espace pour affirmer sa présence.",
+    "Le titre évoque naturellement la préciosité, mais l’œuvre conserve les irrégularités du végétal. Les tiges portent des traces, les grains des points sombres et des variations de peau. Les reflets blancs soulignent certaines bordures sans uniformiser les surfaces. Ce sont précisément ces différences qui rendent l’ensemble vivant : les fruits ne sont pas interchangeables. Leur rapprochement crée une harmonie faite de contrastes, soutenue par la tonalité calme du lin."
+  ],
+  "details": [
+    {
+      "title": "Le rouge et ses profondeurs",
+      "text": "À gauche, le grand grain rouge est coupé par le cadre. Son centre lumineux s’entoure de passages plus sombres, tandis qu’un reflet clair souligne sa partie supérieure droite. Cette circulation donne de l’épaisseur à la couleur. Le fruit voisin, plus petit et plus sombre, empêche le rouge de se lire seul : il en révèle l’intensité par proximité.",
+      "focus": [
+        23,
+        40
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "L’armature verte",
+      "text": "Une longue tige verte descend en courbe devant les fruits de droite, reliée à un embranchement visible dans le haut du tableau. Elle présente des zones claires, de fines lignes et quelques marques brunes. Sa continuité relie des couleurs très différentes. À travers elle, la grappe se lit comme un ensemble attaché, où chaque volume trouve une place.",
+      "focus": [
+        71,
+        35
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Laisser les couleurs garder leur singularité",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Le fruit et ce qui le porte",
+      "text": "La précision accordée aux tiges compte autant que celle des raisins. Les petites marques et les changements de vert donnent à l’ensemble une cohérence végétale. Le regard retrouve ainsi les attaches concrètes derrière l’éclat des couleurs suggéré par le titre."
+    },
+    {
+      "label": "Composer",
+      "title": "Ouvrir des intervalles",
+      "text": "Les passages de lin séparent les silhouettes et évitent que les couleurs ne forment une masse indistincte. Le bleu placé bas à gauche équilibre plusieurs rouges plus hauts ou plus à droite. Les tiges assurent la circulation entre ces présences nettement différenciées."
+    },
+    {
+      "label": "Peindre",
+      "title": "Accorder l’éclat et la matière",
+      "text": "L’œuvre est réalisée à l’huile sur toile de lin naturel, au format 120 × 90 cm. Les reflets clairs accompagnent un rendu précis des surfaces. Le lin laissé visible offre une tonalité commune aux fruits, tout en conservant la différence entre le fond et les volumes peints."
+    }
+  ],
+  "context_title": "La préciosité d’un motif familier",
+  "context": [
+    "Dans le travail viticole de Patricia Lustre, le raisin peut devenir une occasion de ralentir devant ce que l’habitude rend discret. Les joyaux du cep donne à cette attention une expression colorée et ouverte. Le titre invite à considérer le fruit comme précieux, tandis que les détails le maintiennent dans le monde du vivant. Le rapprochement avec Chrome montre combien une même famille de formes peut produire des sensations différentes selon la palette."
+  ],
+  "palette": [
+    {
+      "name": "Rouge framboise",
+      "hex": "#A32640"
+    },
+    {
+      "name": "Bleu de raisin",
+      "hex": "#272E55"
+    },
+    {
+      "name": "Vert de tige",
+      "hex": "#A8B65D"
+    }
+  ],
+  "related": [
+    "au-dela-du-rouge",
+    "chrome"
+  ],
+  "visual_notes": "Image locale inspectée en grand : gros raisin rouge coupé à gauche, bleu sombre en bas à gauche, rouge à droite en bas, grain rose-jaune derrière la tige droite ; réseau vert arqué sur fond de lin gris. Métaphore de préciosité présentée comme lecture du titre, pas intention attribuée.",
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ]
+}

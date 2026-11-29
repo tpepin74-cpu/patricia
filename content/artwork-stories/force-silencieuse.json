@@ -1,0 +1,76 @@
+{
+  "slug": "force-silencieuse",
+  "kicker": "Le calme sous tension",
+  "deck": "Un œil d’or retient toute la lumière. Autour de lui, les mèches claires du loup dessinent un mouvement ample, tandis que le cadrage rapproche sa présence jusqu’au seuil du face-à-face.",
+  "statement": "Toute la force tient dans un regard immobile.",
+  "reading_title": "La densité d’une présence",
+  "reading": [
+    "Le visage entre par le bord droit et se déploie en longues mèches vers la gauche. Le nez est partiellement coupé, la bouche reste fermée : aucun geste spectaculaire ne vient expliquer cette force. Elle naît du rapprochement, de la masse du museau et surtout de cet œil jaune, placé haut dans l’image. Le petit format devient ainsi le lieu d’une rencontre singulièrement intense.",
+    "La fourrure n’est pas une enveloppe uniforme. Des traits sombres traversent les plages ivoire ; les poils changent de direction autour de la paupière et s’allongent vers la joue. Des ponctuations blanches interrompent leurs courbes. Cette diversité de marques donne de la mobilité à une tête pourtant immobile. Le contraste entre le regard compact et la chevelure animale presque fluide constitue le véritable ressort du tableau."
+  ],
+  "details": [
+    {
+      "title": "Un cercle d’or, un arrêt",
+      "text": "L’iris lumineux est entouré d’un contour noir qui en renforce la netteté. Quelques éclats clairs se concentrent dans sa partie supérieure, tandis que la pupille demeure dense. Les poils proches de l’œil changent de direction, comme si les lignes du portrait se rassemblaient autour de ce petit centre. La couleur suffit ici à organiser toute la lecture.",
+      "focus": [
+        69,
+        25
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "Des lignes qui deviennent pelage",
+      "text": "Sur la joue, les touches longues et effilées se croisent sans se confondre. Les blancs ne couvrent pas les bruns : ils laissent apparaître des intervalles sombres qui donnent de l’épaisseur. Ce passage est essentiel pour comprendre le réalisme du tableau. La sensation de douceur dépend autant de ces ombres étroites que des poils les plus lumineux.",
+      "focus": [
+        31,
+        55
+      ],
+      "zoom": 1.7
+    }
+  ],
+  "process_title": "Donner du mouvement à l’immobile",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Repérer des directions",
+      "text": "Le pelage fournit plusieurs informations à la fois : longueur, densité, orientation et lumière. Dans ce portrait, la différence entre les poils courts du museau et les mèches de la joue rend la tête lisible avant même que l’on considère sa silhouette entière."
+    },
+    {
+      "label": "Composer",
+      "title": "Garder un seul point brûlant",
+      "text": "L’iris porte la couleur la plus franche. Le reste de la composition articule des gris, des beiges et des blancs. Ce rapport crée une hiérarchie très précise : la matière occupe presque toute la surface, mais l’attention revient toujours au cercle jaune."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire coexister plusieurs écritures",
+      "text": "Cette huile sur papier de 24 × 30 cm associe des traits fins, de petites ponctuations et des zones plus continues. Le résultat visible repose sur leur contraste : les mèches conduisent l’œil, les éclats l’arrêtent, les masses sombres maintiennent le volume du visage."
+    }
+  ],
+  "context_title": "La puissance à hauteur de regard",
+  "context": [
+    "Le titre peut évoquer une autorité contenue ; l’image lui donne une traduction très concrète. Le loup n’est accompagné d’aucun paysage et ne manifeste aucune action menaçante. Son caractère se construit par la proximité et la tenue du regard. Dans l’ensemble animalier de Patricia Lustre, cette œuvre invite ainsi à considérer la force comme une qualité de présence, perceptible dans un fragment aussi bien que dans une silhouette complète."
+  ],
+  "palette": [
+    {
+      "name": "Or de l’iris",
+      "hex": "#BD912C"
+    },
+    {
+      "name": "Ivoire du pelage",
+      "hex": "#DAD8C7"
+    },
+    {
+      "name": "Gris profond",
+      "hex": "#3C4140"
+    }
+  ],
+  "related": [
+    "loeil-de-lynx",
+    "loeil-du-predateur"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : fragment de visage de loup, iris jaune vers 69/25, fourrure claire et ponctuations blanches, nez coupé à droite. Aucune localisation ni météo attribuée."
+}

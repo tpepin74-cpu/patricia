@@ -1,0 +1,76 @@
+{
+  "slug": "lascension-silencieuse",
+  "kicker": "La forêt en mouvement",
+  "deck": "Deux oiseaux traversent une forêt de verticales et de lumière. Entre les fougères du premier plan et la clarté lointaine, le vol devient une manière de mesurer la profondeur du paysage.",
+  "statement": "Le mouvement des ailes ouvre un passage dans la forêt.",
+  "reading_title": "Une trouée pour prendre son envol",
+  "reading": [
+    "Les troncs installent un rythme presque architectural. Leurs lignes droites se prolongent au-delà du cadre et donnent à la forêt une hauteur que les oiseaux viennent soudain activer. Le plus proche, placé dans la moitié inférieure droite, déploie ses ailes au-dessus des fougères. Plus haut, à gauche, une seconde silhouette déplace le regard vers la lumière. Le tableau organise ainsi une circulation en diagonale dans un espace dominé par les verticales.",
+    "La profondeur se construit par différences de netteté. Devant, les frondes, les tiges et les feuilles restent distinctes ; au loin, les arbres s’allègent dans une clarté diffuse. Cette alternance donne au vol une distance à parcourir. Les ocres du plumage appartiennent à la même famille que le sol et les troncs : l’oiseau ne se détache jamais complètement de son milieu. Il y introduit un événement, bref et précis."
+  ],
+  "details": [
+    {
+      "title": "Une aile qui fend l’espace",
+      "text": "Les longues plumes de l’oiseau le plus proche s’écartent en une succession de bandes claires et sombres. Leur dessin rend sensible l’ouverture de l’aile, tandis que le bec prolonge une direction plus fine. La silhouette conserve assez d’espace autour d’elle pour que le mouvement se lise immédiatement, sans se confondre avec les branches.",
+      "focus": [
+        65,
+        56
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Le seuil des fougères",
+      "text": "Dans l’angle inférieur gauche, les fougères donnent une mesure rapprochée du sous-bois. Leurs petites divisions répétées répondent aux plumes, mais selon un rythme plus immobile. Ce détail relie le sol au passage des oiseaux : la peinture invite à entrer dans la scène avant d’en suivre l’échappée lumineuse.",
+      "focus": [
+        17,
+        79
+      ],
+      "zoom": 1.75
+    }
+  ],
+  "process_title": "Construire une profondeur habitée",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Un milieu autant qu’un sujet",
+      "text": "La démarche animalière de Patricia s’appuie sur des rencontres photographiées. Ici, la lecture porte aussi sur l’espace qui accueille les oiseaux : les troncs, les fougères et la lumière participent pleinement à leur présence. Le contexte visuel reste aussi important que le détail du plumage."
+    },
+    {
+      "label": "Composer",
+      "title": "Croiser deux directions",
+      "text": "L’équilibre repose sur la rencontre des verticales du bois et des diagonales du vol. Les silhouettes ne sont pas placées au centre : leur décalage crée un chemin pour l’œil. Les zones éclairées soutiennent ce parcours sans effacer les masses sombres du premier plan."
+    },
+    {
+      "label": "Peindre",
+      "title": "Différencier les distances",
+      "text": "Cette huile sur toile de lin, de 130 × 97 cm, associe de petits signes descriptifs à des passages plus diffus. Le résultat visible distingue la proximité des végétaux et l’éloignement des arbres. Cette variété de précision donne à la surface peinte son espace intérieur."
+    }
+  ],
+  "context_title": "L’animal dans son monde",
+  "context": [
+    "Parmi les portraits resserrés de Patricia Lustre, cette œuvre réserve une place singulière au paysage. Les oiseaux y sont reconnaissables, mais ils ne monopolisent pas la scène. Leur mouvement fait découvrir la forêt, et la forêt donne au mouvement son ampleur. Le titre peut alors se lire comme une invitation à suivre une trajectoire discrète, depuis la densité du sol jusqu’à l’ouverture de la lumière."
+  ],
+  "palette": [
+    {
+      "name": "Vert de sous-bois",
+      "hex": "#767B38"
+    },
+    {
+      "name": "Ocre lumineux",
+      "hex": "#C7A456"
+    },
+    {
+      "name": "Brun des troncs",
+      "hex": "#5A4330"
+    }
+  ],
+  "related": [
+    "discretion",
+    "anatomie-du-vol"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Image locale inspectée : deux oiseaux dans une forêt lumineuse, premier oiseau en bas à droite, seconde silhouette en haut à gauche ; fougères au premier plan. Aucune chronologie de vol attribuée aux deux silhouettes."
+}

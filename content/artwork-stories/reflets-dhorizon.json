@@ -1,0 +1,76 @@
+{
+  "slug": "reflets-dhorizon",
+  "kicker": "Un monde dans l’œil",
+  "deck": "Les rayures du zèbre imposent leur rythme noir et blanc. Au milieu de cette architecture mouvante, un reflet bleu pâle ouvre une autre profondeur : celle d’un monde aperçu dans le regard.",
+  "statement": "Le regard ouvre une brèche dans le rythme.",
+  "reading_title": "De la rayure à la profondeur",
+  "reading": [
+    "Les rayures arrivent de tous les bords. Certaines descendent presque verticalement, d’autres se courbent autour de la paupière et accompagnent le volume du visage. Leur alternance pourrait remplir l’image à elle seule. Pourtant, l’œil l’interrompt : cette forme sombre et brillante transforme une surface graphique en présence animale. Le tableau fait tenir ensemble l’impact immédiat du contraste et une attention beaucoup plus intime au regard.",
+    "Dans l’œil, une zone claire bleutée fait face à un arc brun doré. Ces deux accents colorés paraissent d’autant plus précieux que le pelage réduit presque tout le reste au noir et à l’ivoire. Le titre invite à y voir un horizon intérieur, sans que le reflet permette d’identifier un paysage. La profondeur demeure ouverte : elle appartient d’abord à cette lumière captée et peinte."
+  ],
+  "details": [
+    {
+      "title": "Un reflet qui ne se laisse pas situer",
+      "text": "La plage bleu pâle occupe le haut de l’œil et rencontre la frange des cils. Plus bas, un éclat brun accompagne sa courbure. Ces deux lumières donnent une consistance à la surface sombre : elle devient convexe, humide, presque palpable. Leur rôle est pictural avant d’être descriptif ; elles installent une profondeur dans la profondeur du regard.",
+      "focus": [
+        55,
+        46
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "Des rayures faites de poils",
+      "text": "De près, les limites entre noir et blanc cessent d’être des contours parfaitement lisses. De petites touches claires animent les zones sombres, des ponctuations noires traversent l’ivoire. Le motif reste puissant, mais il retrouve une texture. Ce sont ces irrégularités qui font passer l’image d’un dessin de rayures à la représentation d’un pelage.",
+      "focus": [
+        39,
+        24
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Animer une opposition de couleurs",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Suivre les inflexions du motif",
+      "text": "Les rayures ne se répètent pas mécaniquement : leur largeur et leur orientation changent avec les volumes. Ici, elles permettent de comprendre la forme du visage en l’absence d’une silhouette complète. Le motif devient une information anatomique autant qu’une présence visuelle très forte."
+    },
+    {
+      "label": "Composer",
+      "title": "Introduire une interruption",
+      "text": "L’œil fait obstacle au déroulement des bandes. Son contour arrondi et son reflet coloré créent une pause au milieu des lignes. Cette interruption donne au tableau son équilibre : le pelage organise le mouvement, tandis que le regard en constitue le point de concentration."
+    },
+    {
+      "label": "Peindre",
+      "title": "Faire vibrer le noir et l’ivoire",
+      "text": "Sur ce papier peint à l’huile, au format de 24 × 30 cm, les contrastes sont accompagnés d’une multitude de petits signes. La reproduction montre combien les nuances chaudes du pelage et l’accent bleuté du reflet enrichissent une opposition qui paraît d’abord binaire."
+    }
+  ],
+  "context_title": "Le visible et ce qui se reflète",
+  "context": [
+    "L’œuvre ne montre presque rien de ce qui entoure l’animal. Pourtant, quelque chose de cet extérieur semble revenir dans son œil. Cette tension entre un cadrage fermé et un reflet ouvert donne au titre sa portée poétique. Dans les portraits rapprochés de Patricia Lustre, Reflets d’horizon se distingue ainsi par une double présence : celle, immédiatement reconnaissable, du zèbre et celle, indéterminée, d’un espace que le regard accueille."
+  ],
+  "palette": [
+    {
+      "name": "Ivoire des rayures",
+      "hex": "#DBD9C9"
+    },
+    {
+      "name": "Noir brun",
+      "hex": "#222019"
+    },
+    {
+      "name": "Bleu du reflet",
+      "hex": "#B5D0DA"
+    }
+  ],
+  "related": [
+    "entre-force-et-douceur",
+    "regard-daltitude"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : zèbre en très gros plan, œil vers 55/46, reflet bleu clair supérieur et arc brun inférieur. Aucun lieu ni objet réel identifié dans le reflet."
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "impulsion",
+  "kicker": "L’énergie retenue",
+  "deck": "Le visage du guépard remplit le cadre, des yeux dorés jusqu’à la bouche entrouverte. À cette distance, la puissance tient dans quelques tensions : une ligne noire, un reflet, le contraste du souffle et du silence.",
+  "statement": "L’élan peut tenir tout entier dans un visage.",
+  "reading_title": "Avant tout mouvement",
+  "reading": [
+    "Le cadrage est si proche que l’animal dépasse les limites de la toile. L’un des yeux demeure entier, tandis que l’autre approche du bord droit. Cette dissymétrie rend la rencontre plus vive qu’un portrait parfaitement centré. Le chanfrein descend vers un nez noir et brillant ; plus bas, la bouche entrouverte ouvre un espace sombre où apparaissent la langue et une petite ligne de dents.",
+    "Les marques noires qui descendent des yeux structurent le visage avec une grande économie. Elles conduisent notre attention à travers les zones dorées et les joues claires, pendant que les taches du pelage animent les côtés. Rien dans l’image ne représente une course. L’impulsion proposée par le titre peut plutôt se lire comme une énergie disponible, concentrée dans la frontalité du regard et l’ouverture de la bouche."
+  ],
+  "details": [
+    {"title": "La ligne du regard", "text": "L’œil situé à gauche de l’image associe un iris doré, un reflet pâle et un contour sombre. La ligne noire qui le prolonge vers le bas traverse le pelage clair comme une direction nette. Autour, les poils fins rétablissent la douceur de la surface. Cette alliance de précision graphique et de matière souple donne au détail sa force.", "focus": [34, 27], "zoom": 1.9},
+    {"title": "Une ouverture dans le silence", "text": "La bouche entrouverte apporte une profondeur différente de celle des yeux. Le noir du fond, le rose discret de la langue et les petites dents claires s’inscrivent dans un contour irrégulier. Rien ne permet d’assigner un cri ou une menace à cette ouverture. Elle introduit simplement un instant corporel, une présence qui semble respirer au-delà de l’image.", "focus": [65, 83], "zoom": 1.8}
+  ],
+  "process_title": "Rapprocher sans disperser",
+  "process": [
+    {"label": "Observer", "title": "Relier les signes", "text": "Dans la démarche de Patricia Lustre, le regard constitue un accès privilégié à la présence animale. Cette œuvre associe ce foyer à d’autres indices visibles : le nez humide, les moustaches et l’ouverture de la bouche. Leur accord rend le visage vivant sans nécessiter de récit extérieur."},
+    {"label": "Composer", "title": "Assumer la proximité", "text": "Le format de 130 × 97 cm amplifie la rencontre avec un visage très serré. L’espace du paysage a entièrement disparu. Les yeux, le nez et la bouche forment un trajet vertical, tandis que le cadrage légèrement décentré préserve une tension dans l’équilibre général du portrait."},
+    {"label": "Peindre", "title": "Faire varier les noirs", "text": "L’huile sur toile de lin naturel différencie ici les taches du pelage, la ligne des yeux, le nez et l’intérieur de la bouche. Ces noirs ne produisent pas la même sensation. Leurs contours et leurs reflets distinguent une marque dans le poil, une surface brillante et une profondeur."}
+  ],
+  "context_title": "La puissance à portée de regard",
+  "context": ["Le guépard appelle facilement des images de vitesse. Impulsion retient un tout autre moment : la proximité d’un visage. Cette lecture donne au titre une valeur de tension plutôt que de description littérale. Dans l’ensemble animalier de Patricia Lustre, l’œuvre affirme la capacité du portrait à concentrer une présence. Le vivant se manifeste par de très petites différences de lumière et de matière, même lorsque le format leur donne une ampleur monumentale."],
+  "palette": [{"name": "Or du regard", "hex": "#BB9545"}, {"name": "Crème du pelage", "hex": "#DCD9C5"}, {"name": "Noir des marques", "hex": "#222B2C"}],
+  "related": ["patience", "loeil-sauvage"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Reproduction inspectée : guépard frontal serré, œil droit au bord de l’image, marques lacrymales noires, bouche entrouverte ; aucune scène de course."
+}

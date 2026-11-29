@@ -1,0 +1,118 @@
+{
+  "checkedAt": "2026-11-28",
+  "artist": "Patricia Lustre",
+  "sourceFiles": [
+    {
+      "sourcePage": "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/",
+      "sourceUrl": "https://www.fina-hautjura.fr/wp-content/uploads/2026/10/IMG_4915-scaled.jpeg",
+      "type": "portrait",
+      "description": "Patricia Lustre peignant le regard d’un zèbre à l’atelier.",
+      "credit": "Photographie publiée sur la fiche de Patricia Lustre par le Festival Inter’Nature du Haut-Jura ; photographe non indiqué.",
+      "width": 1920,
+      "height": 2560,
+      "image": "/assets/editorial/patricia-au-travail.jpeg",
+      "bytes": 653207,
+      "sha256": "4f9a3de852bbab002dae82b6d8a0da98919f639645303c01ccf49c442b4bf043",
+      "modifications": "Aucune ; fichier original téléchargé intact.",
+      "visuallyVerified": true
+    },
+    {
+      "sourcePage": "https://animalartbruxelles.com/artiste/lustre-patricia",
+      "sourceUrl": "https://cms.sofrexpo.com/uploads/Full_Size_Render_d72e0b80c4.jpeg",
+      "type": "artwork",
+      "artworkSlug": "loeil-du-silence",
+      "description": "Reproduction de L’œil du silence, regard d’éléphant ; même tableau que le catalogue i-CAC, photographie différente.",
+      "credit": "Œuvre de Patricia Lustre, publiée par Animal Art Bruxelles.",
+      "width": 1920,
+      "height": 1391,
+      "image": "/assets/editorial/loeil-du-silence-hd.jpeg",
+      "bytes": 603862,
+      "sha256": "c459b0dad978cfb936f71ff015aa7d35fd40308d6d8408f37d90afea075881cd",
+      "modifications": "Aucune ; fichier original téléchargé intact.",
+      "visuallyVerified": true
+    },
+    {
+      "sourcePage": "https://animalartbruxelles.com/artiste/lustre-patricia",
+      "sourceUrl": "https://cms.sofrexpo.com/uploads/IMG_3368_182b4949c7.jpeg",
+      "type": "artwork",
+      "artworkSlug": "petit-prince",
+      "description": "Reproduction de Petit prince, portrait de chevreuil ; correspondance visuelle avec l’image du catalogue i-CAC.",
+      "credit": "Œuvre de Patricia Lustre, publiée par Animal Art Bruxelles.",
+      "width": 1540,
+      "height": 1920,
+      "image": "/assets/editorial/petit-prince-hd.jpeg",
+      "bytes": 550754,
+      "sha256": "7d777bb762ee65eb6307155dc81e5527c2c54a64cda12593bbe4e52adb7315e2",
+      "modifications": "Aucune ; fichier original téléchargé intact.",
+      "visuallyVerified": true
+    },
+    {
+      "sourcePage": "https://animalartbruxelles.com/artiste/lustre-patricia",
+      "sourceUrl": "https://cms.sofrexpo.com/uploads/IMG_3293_b5d4029e12.jpeg",
+      "type": "artwork",
+      "artworkSlug": "regard-daltitude",
+      "description": "Reproduction de Regard d’altitude, regard de girafe ; correspondance visuelle avec l’image du catalogue i-CAC.",
+      "credit": "Œuvre de Patricia Lustre, publiée par Animal Art Bruxelles.",
+      "width": 1530,
+      "height": 1920,
+      "image": "/assets/editorial/regard-daltitude-hd.jpeg",
+      "bytes": 682861,
+      "sha256": "d5beaf1566865fc54d17de485631a81d8e038f1f5b76f892e63da75b4db49fb0",
+      "modifications": "Aucune ; fichier original téléchargé intact.",
+      "visuallyVerified": true
+    }
+  ],
+  "curation": {
+    "hero": {
+      "slug": "loeil-de-linstinct",
+      "image": "/assets/artworks/loeil-de-linstinct.webp",
+      "width": 1200,
+      "height": 1179,
+      "focalPointApproximate": {
+        "x": 0.53,
+        "y": 0.42
+      },
+      "use": "Vue entière puis détail par cadrage CSS ; ne pas remplacer l’œuvre par une image générée."
+    },
+    "material": {
+      "slug": "loeil-du-silence",
+      "image": "/assets/editorial/loeil-du-silence-hd.jpeg",
+      "use": "Détail de matière et de regard ; cadrage CSS explicitement identifié comme détail."
+    },
+    "vine": {
+      "slug": "veraison",
+      "image": "/assets/artworks/veraison.webp",
+      "width": 1200,
+      "height": 877,
+      "use": "Contraste lumière des grains / texture de lin apparent."
+    }
+  },
+  "artistQuote": {
+    "text": "Mon médium de prédilection est la peinture à l’huile sur toile de lin naturel",
+    "words": 14,
+    "isExcerpt": true,
+    "sourcePage": "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/",
+    "sourceSection": "Présentation biographique de Patricia Lustre"
+  },
+  "verifiedFacts": [
+    {
+      "fact": "Pour l’exposition animalière FINA, les peintures sont réalisées à partir de photographies prises lors de rencontres avec des animaux.",
+      "sourcePage": "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+    },
+    {
+      "fact": "FINA 2027 : 2–4 avril 2027 ; Patricia Lustre est le coup de cœur du festival.",
+      "sourcePage": "https://www.fina-hautjura.fr/edition-2027-informations-pratiques/"
+    },
+    {
+      "fact": "Animal Art Bruxelles 2027 : 12–14 mars 2027 ; avant-première le 11 mars sur invitation.",
+      "sourcePage": "https://animalartbruxelles.com/venir-au-salon-bruxelles"
+    }
+  ],
+  "limits": [
+    "Aucun film d’atelier ni enchaînement documenté des étapes d’une même toile n’a été obtenu. Ne pas présenter les images finales comme un processus réel de création.",
+    "Le portrait de Patricia est authentique mais reste une seule photographie ; ce fichier haute définition permet une présentation plus grande, sans créer de nouvelles prises de vue.",
+    "La photographie de forêt en tête de la page FINA est un habillage du festival ; elle a été exclue des médias afin de ne pas l’attribuer à Patricia.",
+    "Le site patricialustre.fr a retourné une erreur 502 dans l’outil de recherche ; Instagram n’a pas fourni de contenu exploitable. Aucune restriction d’accès n’a été contournée.",
+    "Les dates de création, prix et disponibilités des œuvres ne sont pas déduits des images."
+  ]
+}

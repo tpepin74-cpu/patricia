@@ -1,0 +1,76 @@
+{
+  "slug": "fierte",
+  "kicker": "L’éclat du profil",
+  "deck": "La crête rouge découpe une silhouette vive au-dessus d’un œil minuscule. Entre les reliefs de la peau et la cascade des plumes ivoire, ce portrait de coq donne au profil une ampleur presque cérémonielle.",
+  "statement": "La couleur dresse le portrait avant même le regard.",
+  "reading_title": "Rouge dressé, ivoire fluide",
+  "reading": [
+    "Le coq se présente de profil, tourné vers la droite. Sa crête occupe toute la partie haute avec une succession de pointes et de courbes ; les barbillons descendent devant le cou. Ce dessin rouge encadre un œil bien plus petit, puis s’interrompt au bec gris. La composition repose sur un contraste de gestes : des formes dressées en haut, une chute souple des plumes dans la partie basse.",
+    "Le fond de lin demeure visible autour de la tête et souligne la netteté de la silhouette. Aucun décor ne vient expliquer le titre. La fierté peut se lire dans l’allure du profil, mais la peinture ne réduit pas l’animal à une attitude humaine. Elle donne surtout toute leur place à ses particularités : la peau finement granuleuse, la courbe du bec, les plumes longues et les plis du rouge."
+  ],
+  "details": [
+    {
+      "title": "Un œil au milieu du rouge",
+      "text": "L’œil clair est entouré de petits reliefs rouges, presque ponctués un à un. Sa rondeur s’inscrit entre les grandes courbes de la crête et la ligne plus dure du bec. Ce changement d’échelle attire l’attention : le détail le plus petit devient un centre de présence, tandis que les formes colorées gardent toute leur amplitude autour de lui.",
+      "focus": [
+        53,
+        43
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "Deux façons de recevoir la lumière",
+      "text": "Les barbillons présentent des replis profonds et une surface grenue. Juste à côté, les plumes du cou s’étirent en fils clairs, jaunes et blancs. La lumière y produit des rythmes opposés : elle accroche les reliefs rouges, puis glisse le long des plumes. Cette opposition de matières enrichit une gamme chromatique pourtant très resserrée et immédiatement lisible.",
+      "focus": [
+        54,
+        66
+      ],
+      "zoom": 1.7
+    }
+  ],
+  "process_title": "L’intensité d’un portrait simple",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Prêter attention aux singularités",
+      "text": "Le soin porté aux détails, caractéristique de la pratique de Patricia Lustre, prend ici une forme très concrète. La peau, le bec et les plumes demandent des lectures différentes. Leur voisinage rend l’animal reconnaissable, tandis que l’œil empêche le portrait de se limiter à une étude de matières."
+    },
+    {
+      "label": "Composer",
+      "title": "Faire travailler la silhouette",
+      "text": "Le format de 65 × 54 cm accueille un profil qui remplit presque toute la hauteur. La crête et les barbillons dessinent deux mouvements complémentaires. Le bec ouvre un petit élan vers la droite, compensé par la grande masse claire des plumes qui descend sur la gauche."
+    },
+    {
+      "label": "Peindre",
+      "title": "Nuancer une couleur dominante",
+      "text": "Dans cette huile sur toile de lin naturel, le rouge n’est jamais uniforme. Il passe de l’éclat aux creux sombres, de la granulation aux replis. Les plumes ivoire introduisent des jaunes et des gris délicats qui évitent une opposition trop simple entre la peau colorée et le cou clair."
+    }
+  ],
+  "context_title": "La dignité d’une présence familière",
+  "context": [
+    "Fierté trouve sa place parmi les portraits animaliers sans recourir à une espèce lointaine ni à une scène exceptionnelle. Le coq devient un sujet à part entière par la rigueur du cadrage et l’attention à sa présence. Cette lecture élargit le dialogue avec le vivant : la richesse d’une rencontre dépend aussi du temps que nous lui accordons. Ici, une silhouette familière révèle une construction de couleurs et de textures étonnamment complexe."
+  ],
+  "palette": [
+    {
+      "name": "Rouge de la crête",
+      "hex": "#912B3C"
+    },
+    {
+      "name": "Ivoire des plumes",
+      "hex": "#E8E1B9"
+    },
+    {
+      "name": "Lin rosé",
+      "hex": "#AA9981"
+    }
+  ],
+  "related": [
+    "columbus-palumbus",
+    "vision-nocturne"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Reproduction inspectée : coq en profil droit, crête et barbillons rouges, petit œil jaune, bec gris, long plumage crème, lin apparent."
+}

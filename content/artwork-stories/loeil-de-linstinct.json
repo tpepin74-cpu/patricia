@@ -1,0 +1,76 @@
+{
+  "slug": "loeil-de-linstinct",
+  "kicker": "La frontalité du regard",
+  "deck": "Deux yeux dorés répondent au visiteur. Le grand format carré et la présence frontale du félin donnent à ce face-à-face une force architecturale, animée par l’irrégularité de chaque tache du pelage.",
+  "statement": "Deux yeux suffisent à tenir tout l’espace.",
+  "reading_title": "Face à une présence qui nous regarde",
+  "reading": [
+    "Le félin présente son visage presque de face. Le nez dessine un axe central, les deux yeux se répondent, les oreilles encadrent le sommet de la tête. Cette organisation très stable donne une force immédiate au portrait. Mais la symétrie reste vivante : les taches diffèrent d’un côté à l’autre, le corps se développe davantage à gauche et une bande sombre ouvre l’espace sur la droite.",
+    "À l’échelle de la toile de 120 × 120 cm, le regard acquiert une ampleur qui dépasse celle d’un simple détail. Les iris jaunes retiennent la lumière, tandis que les taches noires distribuent des accents sur tout le visage. Le museau clair introduit une autre intensité, plus douce. Entre ces zones, les fins poils et les moustaches empêchent les grandes formes de devenir purement graphiques."
+  ],
+  "details": [
+    {
+      "title": "La rencontre des deux iris",
+      "text": "Les yeux ne sont pas de simples répétitions. Leurs reflets, leurs contours et les marques claires qui les entourent présentent de légères différences. Pourtant, leur couleur commune les relie puissamment. Ils forment une ligne d’attention à travers le visage, plus insistante que l’axe du nez. Le face-à-face se construit dans cette relation entre deux centres lumineux.",
+      "focus": [
+        52,
+        42
+      ],
+      "zoom": 1.7
+    },
+    {
+      "title": "Le museau et ses lignes libres",
+      "text": "Sous le nez rosé, les volumes clairs du museau rencontrent une bouche sombre et fermée. De longues moustaches se déploient latéralement, en courbes très fines. Elles traversent librement les masses du pelage et leur donnent une autre échelle. Leur légèreté contraste avec la stabilité presque monumentale de la tête, sans atténuer sa présence.",
+      "focus": [
+        57,
+        74
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Construire un face-à-face monumental",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Distinguer l’ordre et les écarts",
+      "text": "La structure du visage offre une apparente symétrie ; le pelage la nuance partout. Le tableau rend perceptible cette différence entre l’organisation générale et les singularités de surface. Chaque tache participe à l’identité visuelle de l’animal, au lieu de remplir simplement une forme."
+    },
+    {
+      "label": "Composer",
+      "title": "Faire tenir le regard dans un carré",
+      "text": "Le format carré contient une tête largement déployée. La courbe du corps à gauche et l’espace sombre à droite créent un léger décalage autour de l’axe central. Cette tension évite une frontalité figée et maintient la sensation d’un animal présent dans l’espace."
+    },
+    {
+      "label": "Peindre",
+      "title": "Accorder masses et finesse",
+      "text": "L’huile sur toile de lin de 120 × 120 cm donne aux grandes zones colorées une forte présence. La reproduction montre leur articulation avec des éléments plus ténus : poils clairs, contours de paupières et moustaches. La précision du portrait dépend de ces deux échelles complémentaires."
+    }
+  ],
+  "context_title": "L’instinct comme relation au visiteur",
+  "context": [
+    "Le titre peut orienter vers l’idée de vigilance. La peinture ne décrit pourtant aucune chasse ni aucun mouvement : elle nous place devant un regard soutenu. L’instinct se lit ici comme une disponibilité de l’animal, une attention que le spectateur peut ressentir sans lui attribuer une pensée précise. En regard de L’œil du prédateur, qui concentre la présence dans un fragment, cette œuvre choisit l’ampleur et la frontalité."
+  ],
+  "palette": [
+    {
+      "name": "Jaune des iris",
+      "hex": "#B8A04D"
+    },
+    {
+      "name": "Fauve du pelage",
+      "hex": "#A78042"
+    },
+    {
+      "name": "Brun noir",
+      "hex": "#241D15"
+    }
+  ],
+  "related": [
+    "loeil-du-predateur",
+    "lapparition"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : félin tacheté frontal, deux yeux jaunes vers 36/42 et 67/41, nez rosé, museau clair, corps à gauche. Espèce volontairement non précisée au-delà de félin tacheté."
+}

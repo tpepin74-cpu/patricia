@@ -1,0 +1,76 @@
+{
+  "slug": "equinoxe",
+  "kicker": "L’équilibre des contrastes",
+  "deck": "Des grains pâles entourent deux fruits sombres et un rouge isolé. Equinoxe transforme une grappe en équilibre de masses, où la couleur la plus vive tient une place décisive.",
+  "statement": "Un seul rouge déplace l’équilibre de toute la grappe.",
+  "reading_title": "Le poids d’une seule couleur",
+  "reading": [
+    "Equinoxe s’organise autour d’une tension simple et forte. Les grains clairs occupent le haut et le pourtour ; deux volumes presque noirs avancent au premier plan. À droite, un fruit rouge rompt cette distribution sans la disperser. Sa couleur attire, mais les formes sombres retiennent le regard. La composition ne se résume donc pas à un point remarquable : elle nous fait constamment revenir d’un groupe à l’autre.",
+    "La lumière des grains pâles semble diffuse, tandis que celle des fruits sombres se rassemble en reflets plus compacts. Les tiges gris clair dessinent des liaisons fines entre ces volumes. Le fond brun, laissé calme, donne une mesure commune aux blancs, aux noirs et au rouge. Le titre peut inviter à penser un équilibre ; cette lecture naît ici de la répartition visible des formes et demeure ouverte à chacun."
+  ],
+  "details": [
+    {
+      "title": "Le rouge en contrepoint",
+      "text": "Le fruit rouge placé sur la droite présente une surface assez continue, modulée par une zone plus sombre et un reflet adouci. Il se distingue immédiatement de la gamme presque monochrome qui l’entoure. Sa position décentrée compte autant que sa couleur : le regard doit quitter l’axe de la grappe pour le rejoindre.",
+      "focus": [
+        77,
+        47
+      ],
+      "zoom": 1.8
+    },
+    {
+      "title": "Deux densités face à face",
+      "text": "Les deux grands grains sombres du centre ne reçoivent pas la lumière de la même manière. L’un porte des reflets plus affirmés ; l’autre offre une transition plus étendue entre gris et noir. À côté, les fruits clairs laissent davantage apparaître de petites marques. La proximité révèle ces différences de surface.",
+      "focus": [
+        46,
+        67
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Accorder les masses et les valeurs",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Voir avant de nommer",
+      "text": "Avant même de reconnaître les raisins, on peut distinguer des masses claires et sombres. Cette première lecture met en évidence la construction du tableau. Les petites marques et les reflets viennent ensuite rendre chaque forme plus précise, plus singulière."
+    },
+    {
+      "label": "Composer",
+      "title": "Décentrer le point vif",
+      "text": "Le grain rouge occupe un bord du groupe, alors que les fruits les plus sombres se trouvent plus bas et plus au centre. Cette différence de position entretient un mouvement visuel. Rien n’oblige le regard à se fixer définitivement au même endroit."
+    },
+    {
+      "label": "Peindre",
+      "title": "Donner une épaisseur aux gris",
+      "text": "La technique indiquée est l’huile sur toile de lin, dans un carré de 120 × 120 cm. Les nuances intermédiaires jouent un rôle essentiel : elles font passer les volumes du clair au sombre et donnent de la profondeur à cette palette volontairement resserrée."
+    }
+  ],
+  "context_title": "Une autre manière de regarder le raisin",
+  "context": [
+    "Dans l’ensemble consacré à la vigne, Equinoxe privilégie les rapports de valeur et la retenue colorée. Il peut se rapprocher de L’Elue, où un grain rouge se détache également parmi des fruits plus neutres. Les compositions restent pourtant différentes : ici, la grappe est isolée et resserrée ; dans L’Elue, une grande feuille élargit le champ. Ce dialogue rend plus sensible le rôle du cadrage."
+  ],
+  "palette": [
+    {
+      "name": "Blanc grisé",
+      "hex": "#C6C5A6"
+    },
+    {
+      "name": "Noir végétal",
+      "hex": "#292C27"
+    },
+    {
+      "name": "Rouge profond",
+      "hex": "#8C1235"
+    }
+  ],
+  "related": [
+    "lelue",
+    "chrome"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://hebdo39.net/rencontre-avec-patricia-lustre-leclosion-dune-artiste/"
+  ],
+  "visual_notes": "Image locale inspectée : raisins majoritairement blancs/gris, deux grains presque noirs au premier plan, unique fruit rouge à droite ; aucune signification saisonnière précise déduite du titre."
+}

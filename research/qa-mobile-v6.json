@@ -1,0 +1,52 @@
+{
+  "version": "V6",
+  "date": "2026-11-27",
+  "scope": "Expérience mobile de galerie, en conservant la direction blanche, les œuvres authentiques et le guide sans IA.",
+  "automated": {
+    "build": "passed",
+    "guide_engine_tests": { "passed": 22, "failed": 0 },
+    "saved_collection_tests": { "passed": 7, "failed": 0 },
+    "generated_content_pages": 54,
+    "artworks": 40,
+    "bundle_syntax": "passed",
+    "css_parse": "passed; no warnings",
+    "duplicate_ids_in_sampled_templates": 0,
+    "missing_script_style_manifest_icon_references_in_sampled_templates": 0,
+    "git_diff_check": "passed"
+  },
+  "browser": {
+    "environment": "Chrome desktop, local managed preview; mobile layouts exercised inside resizable same-origin frames",
+    "viewports": [
+      { "width": 390, "height": 844, "content_width": 375 },
+      { "width": 360, "height": 844, "content_width": 345 },
+      { "width": 768, "height": 844, "content_width": 753 },
+      { "width": 740, "height": 390 },
+      { "width": 1363, "height": 936, "content_width": 1348 }
+    ],
+    "checks": [
+      "Mobile home: compact header, artwork visible in first screen, fixed five-tab navigation, no horizontal page overflow.",
+      "Gallery: complete artworks in two columns, search and filters, Vigne filter returns 12 works.",
+      "Favorites: save from gallery and detail, count updates, persistence across page navigation, saved page and empty state.",
+      "Favorites: clear and undo restore the selection; keyboard focus returns to a visible saved artwork control.",
+      "Menu: native dialog opens and closes, links and installation control remain accessible.",
+      "Installation sheet: opens from menu, displays manual iOS/Android instructions when no native prompt exists, closes correctly.",
+      "Guide: full-screen at 360 px, free text question about Vigilance returns the correct artwork; no horizontal overflow.",
+      "Guide landscape: header, conversation, input and send control fit inside 740 x 390 px.",
+      "Vigilance detail: whole artwork, save and share controls, navigation bar and return control visible at 360 px.",
+      "Share: clipboard fallback copies the canonical artwork URL and confirms success.",
+      "Creation: Peindre and Rencontrer buttons scroll the horizontal chapter rail to the corresponding chapters; active step updates.",
+      "Creation: horizontal browser scrolling returns to Observer and updates the active step.",
+      "Reduced motion: menu preference works; chapter controls remain functional with immediate scrolling; restored afterwards.",
+      "Tablet gallery: 768 px frame, two-column artworks and fixed navigation, document width equals viewport content width.",
+      "Desktop: refreshed home retains editorial typography and composition; Peindre still selects and displays the pinned creation chapter.",
+      "Recent console error inspection found browser-extension metadata errors only; no application error in inspected entries."
+    ],
+    "limitations": [
+      "No physical iPhone or Android device was used; real touch gestures, device safe areas and virtual keyboard behaviour remain to be checked on hardware.",
+      "Home-screen installation and standalone launch were prepared but not executed on a physical device.",
+      "Native share sheet is browser-dependent; the clipboard fallback was exercised.",
+      "No offline mode or service worker is included."
+    ]
+  },
+  "publication": "Recorded before publication; the Sites deployment receipt is authoritative for deployment status."
+}

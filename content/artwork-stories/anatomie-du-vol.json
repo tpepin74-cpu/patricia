@@ -1,0 +1,27 @@
+{
+  "slug": "anatomie-du-vol",
+  "kicker": "Le corps déployé",
+  "deck": "La bécasse est envisagée à plusieurs échelles : une tête rapprochée, des silhouettes en vol, quelques plumes. Sur le lin, ces fragments composent une étude où la finesse du dessin rencontre l’espace du mouvement.",
+  "statement": "L’oiseau se révèle dans le dialogue de ses formes.",
+  "reading_title": "Du bec à l’envergure",
+  "reading": [
+    "La grande tête placée dans la partie haute donne une mesure immédiate du détail. L’œil rond et sombre, le long bec effilé et les marques du plumage y sont rapprochés. Plus loin, trois figures montrent des ailes ouvertes selon des angles différents. Ces changements d’échelle ne décrivent pas un espace réaliste continu : ils construisent un champ d’attention où chaque représentation complète les autres.",
+    "Les longues lignes du bec répondent aux pointes des ailes. À l’intérieur de ces contours, les plages brunes, crème et blanches donnent du volume aux corps. Les plumes isolées introduisent encore une autre distance, plus petite et presque tactile. Les annotations manuscrites renforcent l’allure d’une planche d’étude. La toile tient ainsi entre deux lectures : reconnaître l’animal et explorer la manière dont ses formes s’articulent."
+  ],
+  "details": [
+    {"title": "L’œil et le dessin du plumage", "text": "Dans la tête agrandie, l’œil noir forme un point presque lisse au milieu d’un réseau de petites marques. Des bandes plus claires accompagnent son contour et la naissance du bec. Cette différence de rythme est essentielle : une surface brillante et compacte se détache d’un plumage dont chaque motif semble prolonger le volume du cou et du crâne.", "focus": [49, 13], "zoom": 1.9},
+    {"title": "L’aile comme éventail", "text": "Dans la figure située en bas à droite, les plumes se séparent en longues pointes autour d’un corps plus ramassé. Des parties claires alternent avec les bruns et rendent l’ouverture lisible. Les lignes fines dépassent parfois les masses peintes : le dessin reste perceptible comme une charpente légère, qui donne au déploiement son amplitude sans l’alourdir.", "focus": [64, 74], "zoom": 1.7}
+  ],
+  "process_title": "Une étude à plusieurs distances",
+  "process": [
+    {"label": "Observer", "title": "Changer d’échelle", "text": "La pratique de Patricia Lustre s’appuie notamment sur l’observation et la photographie du vivant. Ici, la composition met en relation ce qu’un seul cadrage ne réunirait pas : le détail d’une tête, la silhouette en vol et une plume isolée. Cette diversité est visible, sans constituer un relevé chronologique."},
+    {"label": "Composer", "title": "Faire circuler l’attention", "text": "La toile de 80 × 80 cm accueille les études sans grille rigide. Le long bec ouvre une diagonale ; les ailes en déploient d’autres. Les réserves de lin entre les motifs empêchent leur superposition et laissent au regard le temps de passer d’une échelle à l’autre."},
+    {"label": "Peindre", "title": "Garder la force du dessin", "text": "Cette huile sur toile de lin naturel associe des volumes détaillés à des contours très lisibles. Le plumage du grand portrait est dense, tandis que les ailes des petites figures conservent une structure plus graphique. La gamme restreinte de bruns et de blancs donne leur cohérence à ces traitements."}
+  ],
+  "context_title": "Comprendre par la peinture",
+  "context": ["Anatomie du vol propose une rencontre avec la bécasse par l’organisation du corps. Son titre invite à considérer l’articulation des ailes et la singularité de la silhouette, mais l’œuvre conserve pleinement sa liberté picturale. Les notes et les détails rapprochés évoquent une tradition d’étude naturaliste. Ils ne suffisent pas à établir une démonstration scientifique : ce qui nous est donné est d’abord une manière de regarder plus longtemps un même animal."],
+  "palette": [{"name": "Lin grisé", "hex": "#A29B83"}, {"name": "Brun du plumage", "hex": "#70503E"}, {"name": "Crème des ailes", "hex": "#D2CEC0"}],
+  "related": ["anatomie-du-vol-de-la-palombe", "discretion"],
+  "source_urls": ["https://www.i-cac.fr/artiste/lustre-patricia.html", "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"],
+  "visual_notes": "Image inspectée en détail : photographie du tableau sur support, avec pièce visible aux marges ; grand portrait de bécasse, trois études en vol, plumes et annotations. Coordonnées des détails situées dans la toile ; texte décrit uniquement la peinture."
+}

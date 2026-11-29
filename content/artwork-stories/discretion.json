@@ -1,0 +1,76 @@
+{
+  "slug": "discretion",
+  "kicker": "Entre plume et tige",
+  "deck": "La bécasse se tient au croisement de deux écritures : les motifs serrés de son plumage et les longues diagonales des herbes. Sur le fond clair, deux plumes isolées prolongent ce portrait.",
+  "statement": "Le plumage trouve son écho dans les herbes.",
+  "reading_title": "Un portrait à double lecture",
+  "reading": [
+    "La tête de la bécasse occupe la partie droite, tandis que son long bec descend vers le coin opposé. Les herbes croisent cette diagonale, parfois devant le bec, parfois près du plumage. Leurs tons paille, bruns et noirs reprennent ceux de l’oiseau. La discrétion annoncée par le titre se lit dans cette parenté de couleurs et de formes, même si le fond clair rend chaque élément distinct.",
+    "À gauche, deux plumes sont présentées séparément, l’une grande et arrondie, l’autre beaucoup plus fine. Leur présence introduit une seconde manière de voir : au portrait vivant répond l’attention portée au fragment. Le tableau peut ainsi évoquer une planche d’observation, sans perdre sa tension sensible. L’œil sombre reste le point le plus dense de l’image ; le bec et les herbes organisent tout ce qui rayonne autour."
+  ],
+  "details": [
+    {
+      "title": "Un œil presque sans contour de couleur",
+      "text": "L’œil forme une masse sombre, relevée d’un minuscule éclat clair. Un anneau pâle le distingue du plumage voisin, puis des marques brunes reprennent le rythme du visage. L’effet de présence naît de cette économie : peu de couleurs, une forme très nette et une lumière ponctuelle suffisent à faire exister le regard.",
+      "focus": [
+        72,
+        23
+      ],
+      "zoom": 2.0
+    },
+    {
+      "title": "La plume devenue motif autonome",
+      "text": "La grande plume isolée expose ses bandes sombres et ocrées de part et d’autre d’un axe clair. Son bord se défait légèrement en filaments, là où sa structure pourrait sembler rigide. Ce détail permet d’approcher le plumage autrement : une architecture régulière dans son ensemble, mais faite d’éléments fins, souples et jamais parfaitement identiques.",
+      "focus": [
+        16,
+        21
+      ],
+      "zoom": 1.8
+    }
+  ],
+  "process_title": "Relier le portrait à l’étude",
+  "process": [
+    {
+      "label": "Observer",
+      "title": "Reconnaître les parentés visuelles",
+      "text": "Les dessins du plumage et les tons des herbes partagent une même gamme. Le tableau rend cette proximité perceptible sans reconstituer un paysage entier. Les plumes détachées offrent un autre point d’observation, plus analytique, où la structure devient aussi importante que l’apparence générale."
+    },
+    {
+      "label": "Composer",
+      "title": "Croiser les diagonales",
+      "text": "Le bec établit une direction longue et ferme. Les herbes en proposent plusieurs autres, qui le traversent et empêchent la composition de se figer. Le fond clair ménage des intervalles entre ces lignes ; les plumes à gauche équilibrent la masse du portrait à droite."
+    },
+    {
+      "label": "Peindre",
+      "title": "Passer de la tache au filament",
+      "text": "Cette huile sur papier de 24 × 30 cm réunit des zones sombres compactes, de petites marques irrégulières et des lignes effilées. Le contraste entre ces écritures distingue la brillance de l’œil, la densité du plumage et la finesse des extrémités végétales."
+    }
+  ],
+  "context_title": "La discrétion mise en lumière",
+  "context": [
+    "Le titre paraît d’abord paradoxal : l’oiseau est présenté de très près, sur un fond qui l’expose au regard. Sa discrétion tient moins à une disparition qu’à la continuité entre son plumage et les formes qui l’entourent. Cette lecture donne au tableau sa singularité parmi les portraits animaliers. L’attention se déplace du seul visage vers un ensemble de correspondances, où un bec, une plume et une tige peuvent partager le même élan."
+  ],
+  "palette": [
+    {
+      "name": "Gris du fond",
+      "hex": "#D6DAD5"
+    },
+    {
+      "name": "Paille dorée",
+      "hex": "#B5985C"
+    },
+    {
+      "name": "Brun du plumage",
+      "hex": "#42372A"
+    }
+  ],
+  "related": [
+    "lascension-silencieuse",
+    "anatomie-du-vol-de-la-palombe"
+  ],
+  "source_urls": [
+    "https://www.i-cac.fr/artiste/lustre-patricia.html",
+    "https://www.fina-hautjura.fr/edition-2027-patricia-lustre/"
+  ],
+  "visual_notes": "Original inspecté : bécasse à droite, œil 72/23, bec diagonal vers le bas gauche, herbes croisées et deux plumes isolées à gauche. Ne pas décrire les plumes comme volant naturellement dans la scène."
+}

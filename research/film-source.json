@@ -1,0 +1,26 @@
+{
+  "candidate": "observer-zebra",
+  "status": "download_blocked_not_integrated",
+  "title": "Majestic Zebra Grazing in African Savanna",
+  "creator": "Magda Ehlers",
+  "source": "Pexels",
+  "sourcePage": "https://www.pexels.com/video/majestic-zebra-grazing-in-african-savanna-38885260/",
+  "originalMediaUrl": "https://videos.pexels.com/video-files/38885260/16533532_3840_2160_25fps.mp4",
+  "originalMediaUrlProvenance": "Redirect observed from the official Free download link https://www.pexels.com/download/video/38885260/",
+  "sourceMetadata": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 25,
+    "durationSecondsApproximate": 9,
+    "metadataVerification": "Official Pexels page; actual media file was not received or probed"
+  },
+  "licenseName": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "licenseSummary": "The official license allows free use on websites and editing. Attribution is optional. Do not imply endorsement or redistribute the clip as stock footage.",
+  "intendedCredit": "Séquence d’observation : Magda Ehlers / Pexels. Cette vidéo n’a pas été tournée par Patricia Lustre.",
+  "reviewedAt": "2026-11-27",
+  "downloadResult": "HTTP 403 Forbidden from a standard request to the official direct media URL. No bypass attempted.",
+  "visualVerification": false,
+  "localMediaFiles": [],
+  "note": "Research candidate only. Do not reference nonexistent observer-zebra media files or claim that this clip was visually verified."
+}

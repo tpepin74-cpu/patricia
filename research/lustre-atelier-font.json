@@ -1,0 +1,47 @@
+{
+  "family": "Lustre Atelier",
+  "base_family": "Manrope Medium",
+  "base_file": "dist/assets/fonts/font-7.woff",
+  "weight": 500,
+  "license": "SIL Open Font License 1.1",
+  "source_license": "https://github.com/google/fonts/blob/main/ofl/manrope/OFL.txt",
+  "modified_glyphs": [
+    "P",
+    "L",
+    "t",
+    "r",
+    "i"
+  ],
+  "palette": [
+    "#D8BC78",
+    "#CA8E9A",
+    "#8A642F",
+    "#943D55"
+  ],
+  "color_format": "COLRv0 / CPAL",
+  "foreground_color": "inherited from CSS, palette index 0xFFFF",
+  "glyph_count": 739,
+  "scope": "Homepage hero artist name only",
+  "woff_bytes": 46656,
+  "validation": {
+    "native_h1": "Patricia Lustre",
+    "viewport_sizes": [
+      "desktop",
+      "390x844",
+      "360x800",
+      "740x390"
+    ],
+    "horizontal_overflow": false,
+    "text_shadow": "none",
+    "light_scene": {
+      "observed_time": 16.3464,
+      "ink": "rgb(23, 23, 23)",
+      "palette": "--lustre-white",
+      "second_i_palette": "--lustre-white-berry"
+    },
+    "video_muted": true,
+    "pause_control_works": true,
+    "site_console_errors": 0,
+    "physical_devices_tested": false
+  }
+}

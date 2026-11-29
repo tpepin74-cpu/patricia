@@ -1,0 +1,226 @@
+[
+  {
+    "path": "/",
+    "title": "Artiste peintre · Face au vivant"
+  },
+  {
+    "path": "/oeuvres/",
+    "title": "Les œuvres · Galerie"
+  },
+  {
+    "path": "/favoris/",
+    "title": "Vos favoris · Votre galerie personnelle"
+  },
+  {
+    "path": "/univers/",
+    "title": "Les univers artistiques"
+  },
+  {
+    "path": "/univers/regards-animaliers/",
+    "title": "Regards animaliers"
+  },
+  {
+    "path": "/univers/vigne-et-lumiere/",
+    "title": "Vigne & lumière"
+  },
+  {
+    "path": "/artiste/",
+    "title": "L’artiste · Parcours et démarche"
+  },
+  {
+    "path": "/atelier/",
+    "title": "L’atelier · Du regard à la matière"
+  },
+  {
+    "path": "/expositions/",
+    "title": "Expositions · Agenda et archives"
+  },
+  {
+    "path": "/expositions/animal-art-bruxelles-2027/",
+    "title": "Animal Art Bruxelles · 12–14 mars 2027"
+  },
+  {
+    "path": "/expositions/fina-2027/",
+    "title": "Festival Inter’Nature du Haut-Jura · 2–4 avril 2027"
+  },
+  {
+    "path": "/oeuvres/palette-naturelle/",
+    "title": "Palette naturelle"
+  },
+  {
+    "path": "/oeuvres/au-dela-du-rouge/",
+    "title": "Au delà du rouge"
+  },
+  {
+    "path": "/oeuvres/equinoxe/",
+    "title": "Equinoxe"
+  },
+  {
+    "path": "/oeuvres/veraison/",
+    "title": "Véraison"
+  },
+  {
+    "path": "/oeuvres/coeur-de-vendange/",
+    "title": "Cœur de vendange"
+  },
+  {
+    "path": "/oeuvres/vendange-en-lumiere/",
+    "title": "Vendange en lumière"
+  },
+  {
+    "path": "/oeuvres/lascension-silencieuse/",
+    "title": "L’ascension silencieuse"
+  },
+  {
+    "path": "/oeuvres/loeil-du-predateur/",
+    "title": "L’œil du prédateur"
+  },
+  {
+    "path": "/oeuvres/lappel-du-majestueux/",
+    "title": "L’appel du majestueux"
+  },
+  {
+    "path": "/oeuvres/loeil-du-silence/",
+    "title": "L’œil du silence"
+  },
+  {
+    "path": "/oeuvres/force-silencieuse/",
+    "title": "Force silencieuse"
+  },
+  {
+    "path": "/oeuvres/loeil-de-la-terre/",
+    "title": "L’œil de la terre"
+  },
+  {
+    "path": "/oeuvres/reflets-dhorizon/",
+    "title": "Reflets d’horizon"
+  },
+  {
+    "path": "/oeuvres/entre-force-et-douceur/",
+    "title": "Entre force et douceur"
+  },
+  {
+    "path": "/oeuvres/discretion/",
+    "title": "Discrétion"
+  },
+  {
+    "path": "/oeuvres/loeil-de-linstinct/",
+    "title": "L’œil de l’instinct"
+  },
+  {
+    "path": "/oeuvres/petit-prince/",
+    "title": "Petit prince"
+  },
+  {
+    "path": "/oeuvres/regard-daltitude/",
+    "title": "Regard d’altitude"
+  },
+  {
+    "path": "/oeuvres/loeil-de-lynx/",
+    "title": "L’œil de lynx"
+  },
+  {
+    "path": "/oeuvres/chrome/",
+    "title": "Chrome"
+  },
+  {
+    "path": "/oeuvres/lapparition/",
+    "title": "L’apparition"
+  },
+  {
+    "path": "/oeuvres/vigilance/",
+    "title": "Vigilance"
+  },
+  {
+    "path": "/oeuvres/anatomie-du-vol-de-la-palombe/",
+    "title": "Anatomie du vol de la Palombe"
+  },
+  {
+    "path": "/oeuvres/patience/",
+    "title": "Patience"
+  },
+  {
+    "path": "/oeuvres/ancrage/",
+    "title": "Ancrage"
+  },
+  {
+    "path": "/oeuvres/impulsion/",
+    "title": "Impulsion"
+  },
+  {
+    "path": "/oeuvres/anatomie-du-vol/",
+    "title": "Anatomie du vol"
+  },
+  {
+    "path": "/oeuvres/loeil-sauvage/",
+    "title": "L’œil sauvage"
+  },
+  {
+    "path": "/oeuvres/fierte/",
+    "title": "Fierté"
+  },
+  {
+    "path": "/oeuvres/regard-de-feu/",
+    "title": "Regard de feu"
+  },
+  {
+    "path": "/oeuvres/vision-nocturne/",
+    "title": "Vision nocturne"
+  },
+  {
+    "path": "/oeuvres/predation/",
+    "title": "Prédation"
+  },
+  {
+    "path": "/oeuvres/predateur/",
+    "title": "Prédateur"
+  },
+  {
+    "path": "/oeuvres/le-temoin-invisible/",
+    "title": "Le témoin invisible"
+  },
+  {
+    "path": "/oeuvres/columbus-palumbus/",
+    "title": "Columbus Palumbus"
+  },
+  {
+    "path": "/oeuvres/lumiere-de-vigne/",
+    "title": "Lumière de vigne"
+  },
+  {
+    "path": "/oeuvres/lelue/",
+    "title": "L’Elue"
+  },
+  {
+    "path": "/oeuvres/les-courbes-du-vivant/",
+    "title": "Les courbes du vivant"
+  },
+  {
+    "path": "/oeuvres/abondance/",
+    "title": "Abondance"
+  },
+  {
+    "path": "/oeuvres/les-joyaux-du-cep/",
+    "title": "Les joyaux du cep"
+  },
+  {
+    "path": "/acquerir/",
+    "title": "Acquérir une œuvre"
+  },
+  {
+    "path": "/contact/",
+    "title": "Contact · Échanger avec Patricia"
+  },
+  {
+    "path": "/informations/",
+    "title": "Informations et crédits"
+  },
+  {
+    "path": "/confidentialite/",
+    "title": "Confidentialité"
+  },
+  {
+    "path": "/404/",
+    "title": "Cette page n’existe pas"
+  }
+]
